@@ -1,0 +1,38 @@
+# Alohida compose loyiha: /opt/vocab-bot da `docker compose up -d`.
+# Bot — long polling. Mini App (8080) tashqariga port ochmaydi: Lunch Splitter'ning
+# Caddy'si uni umumiy tarmoq orqali `vocab-bot:8080` deb topadi (vocab.tradenet.uz).
+name: vocab-bot
+
+services:
+  bot:
+    build: .
+    image: vocab-bot:latest
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_PATH: /data/vocab.db
+      BACKUP_DIR: /data/backups
+      WEB_PORT: '8080'
+    volumes:
+      - ./data:/data
+    networks:
+      caddy:
+        aliases: [vocab-bot]
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', 'http://127.0.0.1:8080/healthz']
+      interval: 60s
+      timeout: 5s
+      retries: 3
+    mem_limit: 150m
+    memswap_limit: 200m
+    cpus: 0.5
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: '3'
+
+networks:
+  caddy:
+    external: true
+    name: lunch-splitter-prod_default

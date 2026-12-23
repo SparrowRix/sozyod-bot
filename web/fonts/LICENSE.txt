@@ -1,0 +1,4 @@
+Inter (c) The Inter Project Authors — https://github.com/rsms/inter
+Space Grotesk (c) The Space Grotesk Project Authors — https://github.com/floriankarsten/space-grotesk
+Ikkalasi ham SIL Open Font License 1.1 bo'yicha: https://openfontlicense.org
+Fayllar Google Fonts'dan olingan (latin to'plami, o'zgaruvchan vazn).

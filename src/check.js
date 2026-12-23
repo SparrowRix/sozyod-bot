@@ -1,0 +1,53 @@
+// Yozilgan javobni tekshirish.
+
+/** Taqqoslash uchun normallashtirish. */
+export function normalize(s) {
+  return String(s)
+    .toLowerCase()
+    .normalize('NFC')
+    .replace(/[‘’ʻʼ`´]/g, "'") // o‘, gʻ, ’ -> '
+    .replace(/ё/g, 'е')
+    .replace(/\([^)]*\)/g, ' ') // qavs ichidagi izohlar
+    .replace(/[.!?¡¿"«»„“”]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** Tarjima variantlari: "olma, olmacha; yablaka" -> ['olma','olmacha','yablaka']. */
+export function variants(translation) {
+  return String(translation)
+    .split(/[,;/|]/)
+    .map(normalize)
+    .filter(Boolean);
+}
+
+export function levenshtein(a, b) {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/**
+ * @returns {'exact'|'typo'|'wrong'}
+ * typo — 4+ harfli so'zda bitta harf xato: to'g'ri deb hisoblanadi.
+ */
+export function checkAnswer(answer, translation) {
+  const a = normalize(answer);
+  if (!a) return 'wrong';
+  const all = variants(translation);
+  const full = normalize(translation);
+  if (a === full || all.includes(a)) return 'exact';
+  for (const v of all) {
+    if (v.length >= 4 && levenshtein(a, v) <= 1) return 'typo';
+  }
+  return 'wrong';
+}

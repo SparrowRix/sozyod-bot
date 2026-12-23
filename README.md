@@ -1,0 +1,53 @@
+# Vocab bot
+
+Telegram bot + **Mini App**: chet el so'zlarini **Leitner** usulida yodlash (20–30 foydalanuvchi uchun).
+
+Mini App (`web/`, kutubxonasiz): bosh sahifa (bugungi reja, qutilar, aniqlik), takrorlash, so'zlar (qo'shish, qidirish, o'chirish), to'plamlar, sozlamalar. Kirish — Telegram initData imzosi orqali. Chat buyruqlari ham ishlaydi.
+
+- Istalgan til juftligi: foydalanuvchi `apple - olma` yozadi (bir xabarda ko'p qator mumkin).
+- **TOG usuli** (Tarjima, Obraz, Garmonizatsiya): har so'zga ixtiyoriy obraz (tasvir) va garmonizatsiya
+  (so'z tovushini tanish so'zga bog'lovchi ibora). Format: `so'z - tarjima | obraz | garmonizatsiya`.
+  Mini App'da alohida maydonlar va tahrirlash; kartochkada ko'rsatiladi, boshqa rejimlarda «💡 Ishora».
+- Tayyor to'plamlar: admin .txt/.csv yuklaydi, foydalanuvchi `/decks` da obuna bo'ladi.
+  `decks/en-uz-top-*.txt` — 5000 ta eng ko'p ishlatiladigan inglizcha so'z (10 × 500), chastota ro'yxati
+  [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0), o'zbekcha tarjima — AI.
+- Leitner: 5 quti (1, 2, 4, 8, 16 kun), 5-qutidan keyin «o'zlashtirilgan» (30 kun). Xato → 1-quti.
+  Sessiyada xato qilingan so'z oxirida yana bir marta so'raladi (jadvalga ta'sir qilmaydi).
+- Test turlari: kartochka, 4 variant, tarjimani yozish (4+ harfli so'zda 1 harf xato kechiriladi), aralash.
+  Yangi so'z bilan birinchi tanishuv doim kartochka.
+- Kunlik yangi so'zlar limiti (5–30), kunlik eslatma (`/time 08:30`, Toshkent vaqti).
+- `/stats`: qutilar bo'yicha, o'zlashtirilganlar, streak, aniqlik (bugun / 7 kun / jami).
+- Tungi SQLite backup (`data/backups`, 14 kun), ixtiyoriy Telegram'ga yuborish.
+
+## Texnik
+
+Node.js 24, [grammY](https://grammy.dev) (yagona bog'liqlik), ichki `node:sqlite`, testlar — `node:test`.
+
+```
+src/
+  index.js      kirish nuqtasi, long polling
+  bot.js        Telegram buyruqlari va tugmalar
+  review.js     takrorlash sessiyasi (navbat, savol turi)
+  repo.js       SQL so'rovlar
+  leitner.js    qutilar va intervallar
+  parse.js      "so'z - tarjima" va to'plam fayllari
+  check.js      yozilgan javobni tekshirish
+  scheduler.js  eslatmalar va backup
+  time.js       Toshkent vaqti
+  web.js        Mini App: statik fayllar + JSON API
+  auth.js       Telegram initData tekshiruvi
+web/            Mini App interfeysi (index.html, app.js, style.css)
+scripts/dev-web.js  lokal ko'rish: npm run dev:web
+```
+
+## Lokal ishga tushirish
+
+```powershell
+cd D:\project\vocab-bot
+npm install
+copy .env.example .env   # BOT_TOKEN va ADMIN_IDS ni yozing
+npm test
+npm start
+```
+
+Serverga joylash: [DEPLOY.md](DEPLOY.md).

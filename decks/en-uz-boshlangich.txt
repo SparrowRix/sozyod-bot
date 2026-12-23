@@ -1,0 +1,62 @@
+# English: boshlang'ich 60
+## Eng ko'p ishlatiladigan inglizcha so'zlar (A1)
+apple - olma
+book - kitob
+house - uy
+water - suv
+bread - non
+milk - sut
+tea - choy
+friend - do'st
+family - oila
+mother - ona
+father - ota
+brother - aka, uka
+sister - opa, singil
+child - bola
+man - erkak
+woman - ayol
+city - shahar
+street - ko'cha
+school - maktab
+teacher - o'qituvchi
+student - talaba
+work - ish
+money - pul
+time - vaqt
+day - kun
+night - tun, kecha
+week - hafta
+year - yil
+morning - ertalab
+evening - kechqurun
+today - bugun
+tomorrow - ertaga
+yesterday - kecha
+dog - it
+cat - mushuk
+horse - ot
+bird - qush
+tree - daraxt
+flower - gul
+sun - quyosh
+moon - oy
+sky - osmon
+rain - yomg'ir
+snow - qor
+red - qizil
+white - oq
+black - qora
+green - yashil
+big - katta
+small - kichik
+good - yaxshi
+bad - yomon
+new - yangi
+old - eski, qari
+hot - issiq
+cold - sovuq
+to eat - yemoq
+to drink - ichmoq
+to go - bormoq
+to read - o'qimoq

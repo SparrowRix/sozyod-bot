@@ -1,0 +1,503 @@
+# English 0001–0500
+## Eng ko'p ishlatiladigan so'zlar 1–500 (boshlang'ich daraja)
+# Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
+to - -ga, tomon, -gacha
+and - va
+of - -ning, -dan
+in - ichida, -da
+i - men
+is - (u) ... dir, bo'ladi (be)
+for - uchun
+that - u, o'sha; -ki, deb
+you - sen, siz
+it - u (narsa), bu
+on - ustida, -da
+with - bilan
+this - bu
+was - edi, bo'ldi (be)
+be - bo'lmoq
+as - sifatida, kabi; -gan paytda
+are - (ular) ... dir, bo'ladi (be)
+have - ega bo'lmoq, bor bo'lmoq
+at - -da, yonida
+he - u (erkak)
+not - emas, yo'q
+by - tomonidan, orqali, yonida
+but - lekin, ammo
+from - -dan
+my - mening
+or - yoki
+we - biz
+your - sening, sizning
+all - hamma, barcha
+so - shuning uchun, shunday, juda
+his - uning (erkak)
+they - ular
+me - meni, menga
+if - agar
+one - bir
+can - qila olmoq, mumkin
+will - -adi (kelasi zamon); iroda, vasiyat
+just - faqat, hozirgina, shunchaki
+like - yoqtirmoq; kabi, o'xshash
+about - haqida, taxminan
+up - yuqoriga, tepaga
+out - tashqariga, tashqarida
+what - nima, qanday
+has - (u) ega, bor (have)
+when - qachon; -ganda
+more - ko'proq, yana
+do - qilmoq, bajarmoq
+no - yo'q, hech
+were - edilar, edingiz (be)
+who - kim; qaysiki
+had - ega edi, bor edi (have)
+their - ularning
+there - u yerda, o'sha yerda
+her - uni, uning (ayol)
+which - qaysi; qaysiki
+time - vaqt, marta
+get - olmoq, ega bo'lmoq, bo'lib qolmoq
+been - bo'lgan (be)
+would - -ardi, bo'lardi
+she - u (ayol)
+new - yangi
+people - odamlar, xalq
+how - qanday, qanday qilib
+some - ba'zi, bir oz
+also - ham, shuningdek
+them - ularni, ularga
+now - hozir, endi
+other - boshqa
+its - uning (narsa)
+our - bizning
+than - -dan (ko'ra)
+good - yaxshi
+only - faqat, yagona
+after - keyin, -dan so'ng
+first - birinchi; avval
+him - uni, unga (erkak)
+into - ichiga
+know - bilmoq, tanimoq
+see - ko'rmoq
+two - ikki
+make - qilmoq, yasamoq
+over - ustidan, ustida, ortiq
+think - o'ylamoq
+any - har qanday, biror
+then - keyin, o'shanda
+could - qila olardi, mumkin edi (can)
+back - orqa, bel; orqaga, qaytib
+these - bular
+us - bizni, bizga
+want - xohlamoq, istamoq
+because - chunki
+go - bormoq, ketmoq
+well - yaxshi; quduq
+said - aytdi, aytilgan (say)
+way - yo'l, usul
+most - eng, ko'pchilik
+much - ko'p, juda
+very - juda
+where - qayerda, qayerga
+even - hatto; juft
+should - kerak, lozim
+may - mumkin; may (oy)
+here - bu yerda, shu yerda
+need - kerak bo'lmoq, muhtoj bo'lmoq; ehtiyoj
+really - haqiqatan, rostdan
+did - qildi (do)
+right - o'ng, to'g'ri; huquq
+work - ishlamoq; ish
+year - yil
+being - mavjudot; bo'lish (be)
+day - kun
+too - ham, haddan tashqari
+going - ketayotgan; (going to) -moqchi (go)
+before - oldin, avval
+off - -dan (ajralib), o'chiq
+why - nega, nima uchun
+made - qildi, yasadi (make)
+still - hali ham, hamon
+take - olmoq, olib ketmoq
+got - oldi, bo'ldi (get)
+many - ko'p
+never - hech qachon
+those - o'shalar, ular
+life - hayot
+say - aytmoq
+world - dunyo
+down - pastga
+great - buyuk, ajoyib
+through - orqali, ichidan
+last - oxirgi, o'tgan; davom etmoq
+while - -ayotganda, holbuki
+best - eng yaxshi (good)
+such - bunday, shunday
+love - sevmoq; sevgi
+man - erkak, odam
+home - uy
+long - uzun, uzoq
+look - qaramoq
+something - nimadir
+use - foydalanmoq, ishlatmoq
+same - bir xil, xuddi shu
+used - ishlatilgan; odatlangan (use)
+both - ikkala, ikkalasi ham
+every - har bir
+am - (men) ... man (be)
+come - kelmoq
+part - qism, bo'lak
+state - davlat, shtat, holat
+three - uch
+around - atrofida, taxminan
+between - orasida
+always - doim, har doim
+better - yaxshiroq (good)
+find - topmoq
+help - yordam bermoq; yordam
+high - baland, yuqori
+little - kichik, oz
+old - eski, qari
+since - -dan beri, -dan buyon; chunki
+another - boshqa, yana bir
+does - qiladi (do)
+own - o'z, shaxsiy; ega bo'lmoq
+under - ostida
+during - davomida, paytida
+game - o'yin
+thing - narsa, buyum
+give - bermoq
+house - uy
+place - joy
+school - maktab
+again - yana, qayta
+next - keyingi, navbatdagi
+each - har bir
+without - -siz, holda
+against - qarshi
+end - oxir, tugash; tugamoq
+found - topdi (find); asos solmoq
+must - kerak, shart
+show - ko'rsatmoq; ko'rsatuv, shou
+big - katta
+feel - his qilmoq, sezmoq
+sure - ishonchli, aniq
+team - jamoa
+ever - hech qachon, qachondir
+family - oila
+keep - saqlamoq, ushlab turmoq
+might - balki, mumkin
+please - iltimos
+put - qo'ymoq
+money - pul
+free - bepul, ozod, bo'sh
+second - ikkinchi; soniya
+someone - kimdir
+away - uzoqda, nari
+left - chap; ketdi, qoldirdi (leave)
+number - raqam, son
+city - shahar
+lot - ko'p (a lot), qur'a
+name - ism, nom
+night - tun, kecha
+play - o'ynamoq; spektakl
+until - -gacha, qadar
+company - kompaniya, shirkat
+few - bir nechta, oz
+let - ruxsat bermoq, qo'ymoq
+real - haqiqiy, real
+different - turli, boshqacha
+set - qo'ymoq, o'rnatmoq; to'plam
+thought - fikr; o'yladi (think)
+done - qilingan, tayyor (do)
+however - biroq, ammo
+god - xudo
+government - hukumat
+group - guruh
+public - ommaviy, jamoat
+top - tepa, yuqori
+women - ayollar (woman)
+business - biznes, ish
+care - g'amxo'rlik; qayg'urmoq
+start - boshlamoq; boshlanish
+system - tizim
+times - marta, karra; zamonlar (time)
+week - hafta
+already - allaqachon
+anything - biror narsa, har narsa
+case - holat, ish (sud), quti
+nothing - hech narsa
+person - shaxs, odam
+today - bugun
+change - o'zgartirmoq; o'zgarish
+enough - yetarli
+everything - hamma narsa
+full - to'la
+live - yashamoq; jonli
+point - nuqta, ma'no; ko'rsatmoq
+read - o'qimoq
+told - aytdi (tell)
+yet - hali; lekin
+bad - yomon
+four - to'rt
+hard - qattiq, qiyin
+mean - anglatmoq, nazarda tutmoq; xasis
+once - bir marta, bir vaqtlar
+support - qo'llab-quvvatlamoq; yordam
+tell - aytmoq, gapirib bermoq
+including - shu jumladan, bilan birga
+music - musiqa
+power - kuch, quvvat, hokimiyat
+seen - ko'rilgan (see)
+stop - to'xtamoq, to'xtatmoq; bekat
+water - suv
+based - asoslangan
+believe - ishonmoq
+call - qo'ng'iroq qilmoq, chaqirmoq
+head - bosh
+men - erkaklar (man)
+national - milliy
+small - kichik
+took - oldi (take)
+white - oq
+came - keldi (come)
+far - uzoq
+job - ish
+side - tomon, yon
+though - garchi, ammo
+try - harakat qilmoq, urinmoq
+went - bordi, ketdi (go)
+yes - ha
+actually - aslida, haqiqatan
+american - amerikalik, amerika
+later - keyinroq
+less - kamroq
+line - chiziq, qator, navbat
+order - buyurtma, tartib; buyurmoq
+party - ziyofat, partiya
+run - yugurmoq, boshqarmoq
+service - xizmat
+country - mamlakat, qishloq joy
+open - ochmoq; ochiq
+season - fasl, mavsum
+thank - rahmat aytmoq
+children - bolalar (child)
+everyone - hamma, har kim
+general - umumiy; general
+united - birlashgan
+area - hudud, soha
+black - qora
+following - quyidagi, keyingi
+law - qonun, huquq
+together - birga
+war - urush
+whole - butun
+car - mashina, avtomobil
+face - yuz
+five - besh
+kind - tur, xil; mehribon
+maybe - balki
+per - har bir, -ga
+president - prezident
+story - hikoya, voqea
+course - kurs, yo'nalish
+health - sog'liq
+hope - umid qilmoq; umid
+important - muhim
+least - eng kam
+means - vosita, usul
+news - yangiliklar
+within - ichida, doirasida
+able - qodir, qila oladigan
+book - kitob
+early - erta
+information - ma'lumot, axborot
+local - mahalliy
+oh - oh, voy
+post - post, xabar; pochta
+thanks - rahmat
+video - video
+young - yosh
+ago - oldin, avval
+others - boshqalar
+social - ijtimoiy
+talk - gaplashmoq; suhbat
+court - sud, maydon (sport)
+fact - fakt, dalil
+given - berilgan (give)
+half - yarim
+hand - qo'l
+level - daraja, saviya
+mind - aql, fikr; qarshi bo'lmoq
+often - tez-tez, ko'pincha
+single - yagona, bitta; bo'ydoq
+become - bo'lmoq, aylanmoq
+body - tana
+control - nazorat; boshqarmoq
+death - o'lim
+food - ovqat, oziq-ovqat
+guy - yigit, odam
+office - ofis, idora
+pay - to'lamoq; maosh
+problem - muammo
+south - janub
+true - to'g'ri, rost
+almost - deyarli
+history - tarix
+known - ma'lum, taniqli (know)
+large - katta
+lost - yo'qotdi, yo'qolgan (lose)
+research - tadqiqot
+room - xona
+several - bir nechta
+university - universitet
+win - yutmoq, g'alaba qozonmoq
+wrong - noto'g'ri
+along - bo'ylab
+anyone - har kim, birortasi
+else - boshqa, yana
+girl - qiz
+matter - masala; ahamiyatga ega bo'lmoq
+pretty - chiroyli; ancha
+remember - eslamoq, esda tutmoq
+air - havo
+bit - bir oz, bo'lak
+friend - do'st
+hit - urmoq
+nice - yoqimli, yaxshi
+probably - ehtimol, balki
+saying - maqol, gap
+understand - tushunmoq
+yeah - ha (so'zlashuv)
+class - sinf, dars
+close - yopmoq; yaqin
+idea - g'oya, fikr
+international - xalqaro
+past - o'tmish; o'tgan
+possible - mumkin, ehtimoliy
+cause - sabab; sabab bo'lmoq
+due - tufayli; muddati kelgan
+happy - baxtli, xursand
+human - inson; insoniy
+move - harakatlanmoq, ko'chmoq
+question - savol
+series - seriya, turkum
+wait - kutmoq
+woman - ayol
+ask - so'ramoq
+community - jamiyat, jamoa
+data - ma'lumotlar
+late - kech, kechikkan
+leave - ketmoq, qoldirmoq
+north - shimol
+saw - ko'rdi (see); arra
+special - maxsus, alohida
+watch - tomosha qilmoq; soat (qo'l)
+either - ikkisidan biri; ham (inkorda)
+future - kelajak
+light - yorug'lik, chiroq; yengil
+low - past
+million - million
+morning - ertalab, tong
+police - politsiya
+short - qisqa, past
+stay - qolmoq
+taken - olingan (take)
+age - yosh, asr
+buy - sotib olmoq
+deal - kelishuv, bitim
+rather - ancha, aksincha
+reason - sabab
+red - qizil
+report - hisobot; xabar bermoq
+soon - tez orada
+third - uchinchi
+turn - burilmoq, aylantirmoq; navbat
+whether - -mi, yoki
+among - orasida
+check - tekshirmoq; chek
+development - rivojlanish
+form - shakl, anketa
+further - yanada, keyingi
+heart - yurak
+myself - o'zim
+yourself - o'zing, o'zingiz
+act - harakat qilmoq; harakat, qonun
+although - garchi
+child - bola
+fire - olov, yong'in
+fun - o'yin-kulgi; qiziqarli
+living - hayot, turmush; tirik
+major - asosiy, katta; mayor
+media - media, OAV
+phone - telefon
+art - san'at
+behind - orqasida
+building - bino
+easy - oson
+market - bozor
+near - yaqin, yonida
+plan - reja; rejalashtirmoq
+political - siyosiy
+quite - ancha, juda
+six - olti
+west - g'arb
+according - -ga ko'ra (according to)
+available - mavjud, bo'sh
+education - ta'lim
+final - yakuniy; final
+former - sobiq
+front - old, old tomon
+list - ro'yxat
+ready - tayyor
+sometimes - ba'zan
+son - o'g'il
+street - ko'cha
+bring - olib kelmoq
+college - kollej
+current - hozirgi, joriy; oqim
+example - misol
+experience - tajriba
+heard - eshitdi (hear)
+meet - uchrashmoq, tanishmoq
+program - dastur
+type - tur, xil; yozmoq (klaviaturada)
+baby - chaqaloq
+chance - imkoniyat, tasodif
+father - ota
+march - mart; yurish
+process - jarayon
+song - qo'shiq
+study - o'qimoq, o'rganmoq; tadqiqot
+word - so'z
+across - bo'ylab, orqali, narigi tomonida
+action - harakat
+clear - aniq, toza, tiniq
+gave - berdi (give)
+himself - o'zi (erkak)
+month - oy
+outside - tashqarida
+self - o'z, shaxs
+board - taxta, doska; kengash
+cost - narx; turmoq (narxi)
+cut - kesmoq
+field - dala, soha
+held - ushladi, o'tkazildi (hold)
+instead - o'rniga
+main - asosiy
+moment - lahza, on
+mother - ona
+road - yo'l
+thinking - fikrlash, tafakkur
+town - shaharcha, shahar
+department - bo'lim, vazirlik
+energy - energiya, kuch
+fight - jang qilmoq, urishmoq; jang
+fine - yaxshi; jarima
+force - kuch; majburlamoq
+hear - eshitmoq
+issue - masala, muammo; son (jurnal)
+price - narx
+rest - dam olish; qolgan qism
+space - bo'shliq, joy, koinot

@@ -1,0 +1,16 @@
+# Lunch Splitter'ning deploy/Caddyfile oxiriga qo'shiladigan blok.
+# Sertifikatni Caddy o'zi oladi: vocab.tradenet.uz A-yozuvi serverga ko'rsatishi kerak.
+vocab.tradenet.uz {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "geolocation=(), microphone=(), payment=()"
+		Content-Security-Policy "frame-ancestors 'self' https://web.telegram.org https://*.telegram.org"
+		-Server
+	}
+
+	reverse_proxy vocab-bot:8080
+}
