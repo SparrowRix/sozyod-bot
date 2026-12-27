@@ -160,18 +160,20 @@ test('yozish rejimi: to\'g\'ri, kichik xato va noto\'g\'ri javoblar', async () =
 
   h.advance(DAY_MS);
   await h.send('/review');
-  assert.match(h.lastText(), /Tarjimasini yozing/);
+  assert.match(h.lastText(), /Chet tilida yozing/);
   const word = h.lastText().match(/<b>(\w+)<\/b>/)[1];
-  const answers = { apple: 'olma', book: 'kitob', cat: 'mushuk' };
+  const answers = { olma: 'apple', kitob: 'book', mushuk: 'cat' };
+  assert.ok(answers[word]); // tarjima ko'rsatiladi, so'zning o'zi emas
+  assert.doesNotMatch(h.lastText(), /apple|book|cat/);
   await h.send(answers[word]);
   assert.match(h.calls[0].payload.text, /✅ To'g'ri/);
   assert.match(h.calls[0].payload.text, /2-quti/);
 
   const w2 = h.lastText().match(/<b>(\w+)<\/b>/)[1];
-  const typo = { apple: 'olmo', book: 'kitb', cat: 'mushk' }[w2];
+  const typo = { olma: 'aple', kitob: 'bok', mushuk: 'cat' }[w2];
   await h.send(typo);
   assert.match(h.calls[0].payload.text, /✅ To'g'ri/);
-  if (w2 !== 'apple') assert.match(h.calls[0].payload.text, /kichik xato/);
+  if (w2 !== 'mushuk') assert.match(h.calls[0].payload.text, /kichik xato/);
 
   await h.send('bilmayman');
   assert.match(h.calls[0].payload.text, /❌ Xato/);

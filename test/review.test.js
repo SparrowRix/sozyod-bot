@@ -105,3 +105,24 @@ test("buildQuestions: yangi so'z kartochkadan keyin tanlangan turda mashq sifati
     assert.ok(qs.slice(5).every((q) => q.mode === mode && q.practice && !q.isNew));
   }
 });
+
+test("checkWord: so'zning o'zi yoziladi; bir xil tarjimali so'z to'g'ri, o'xshash boshqa so'z xato", async () => {
+  const { checkWord } = await import('../src/review.js');
+  const db = openDb(':memory:');
+  repo.ensureUser(db, { id: 7, first_name: 'T' });
+  repo.addCards(db, 7, [
+    { word: 'big', translation: 'katta, ulkan' },
+    { word: 'large', translation: 'ulkan, katta' },
+    { word: 'great', translation: 'katta' },
+    { word: 'house', translation: 'uy' },
+    { word: 'horse', translation: 'ot' },
+  ]);
+  const card = (w) => repo.searchCards(db, 7, w).items.find((c) => c.word === w);
+  assert.equal(checkWord(db, 7, card('big'), 'Big'), 'exact');
+  assert.equal(checkWord(db, 7, card('big'), 'katta'), 'wrong'); // tarjimaning o'zi javob emas
+  assert.equal(checkWord(db, 7, card('big'), 'large'), 'synonym');
+  assert.equal(checkWord(db, 7, card('big'), 'great'), 'wrong'); // tarjimasi to'liq mos emas
+  assert.equal(checkWord(db, 7, card('house'), 'hous'), 'typo');
+  assert.equal(checkWord(db, 7, card('house'), 'horse'), 'wrong');
+  assert.equal(checkWord(db, 7, card('house'), ''), 'wrong');
+});

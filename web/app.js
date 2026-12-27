@@ -203,7 +203,7 @@
     } else if (q.mode === 'choice') {
       body = `<div class="options">${q.options.map((o, i) => `<button data-i="${i}">${esc(o)}</button>`).join('')}</div>`;
     } else {
-      body = `<form id="typeForm"><input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tarjimasini yozing"></form>
+      body = `<form id="typeForm"><input id="answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Chet tilida yozing"></form>
         <div class="spacer"></div>
         <div class="btns"><button class="btn secondary" id="dunno">Bilmayman</button><button class="btn" id="check">Tekshirish</button></div>`;
     }
@@ -213,7 +213,7 @@
         <div class="progress"><div style="width:${(s.pos / s.queue.length) * 100}%"></div></div>
         <div class="muted">${s.pos + 1}/${s.queue.length}</div>
       </div>
-      <div class="qcard"><div class="tag">${tag}</div><div class="word">${esc(q.word)}</div>
+      <div class="qcard"><div class="tag">${tag}</div><div class="word">${esc(q.mode === 'type' ? q.translation : q.word)}</div>
         ${q.mode !== 'card' && (q.imagery || q.mnemonic) ? `<div id="hint-area"><button class="link" id="hint">${ic('bulb', 18)} Ishora</button></div>` : ''}
         <div id="reveal-area"></div></div>
       <div id="controls">${body}</div>`;
@@ -269,7 +269,7 @@
     if (!r.correct && !s.requeued.has(q.id)) {
       s.requeued.add(q.id);
       s.queue.push({
-        id: q.id, word: q.word, translation: r.translation, imagery: r.imagery, mnemonic: r.mnemonic,
+        id: q.id, word: r.word, translation: r.translation, imagery: r.imagery, mnemonic: r.mnemonic,
         mode: 'card', practice: true, box: 1,
       });
     }
@@ -281,9 +281,9 @@
       }
       if (!r.correct) chosenBtn?.classList.add('wrong');
     }
-    const verdict = r.correct ? (r.result === 'typo' ? "To'g'ri (kichik xato bilan)" : "To'g'ri") : 'Xato';
+    const verdict = r.correct ? ({ typo: "To'g'ri (kichik xato bilan)", synonym: `«${esc(payload.text)}» ham to'g'ri` }[r.result] ?? "To'g'ri") : 'Xato';
     $app.querySelector('#reveal-area').innerHTML = `
-      ${q.mode !== 'choice' ? `<div class="tr">${esc(r.translation)}</div>` : ''}
+      ${q.mode !== 'choice' ? `<div class="tr">${esc(q.mode === 'type' ? r.word : r.translation)}</div>` : ''}
       ${q.mode === 'type' && !r.correct && payload.text ? `<div class="muted">Siz: ${esc(payload.text)}</div>` : ''}
       <div class="verdict ${r.correct ? 'ok' : 'bad'}">${verdict}</div>
       <div class="boxinfo">${q.practice ? 'mashq — jadval o\'zgarmaydi' : esc(boxInfo(r.box))}</div>

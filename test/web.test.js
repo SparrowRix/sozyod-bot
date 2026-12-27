@@ -108,18 +108,18 @@ test('API: to\'liq oqim — qo\'shish, takrorlash, javob, statistika', async () 
     assert.equal(a.data.correct, q.word !== 'dog');
   }
 
-  // Ertaga: yozish rejimi — tarjima oldindan berilmaydi
+  // Ertaga: yozish rejimi — so'zning o'zi oldindan berilmaydi
   await call('PATCH', '/api/settings', { mode: 'type' });
   clock += DAY_MS;
   r = await call('GET', '/api/review');
   assert.equal(r.data.questions.length, 4);
-  const q = r.data.questions.find((x) => x.word === 'book');
+  const q = r.data.questions.find((x) => x.translation === 'kitob');
   assert.equal(q.mode, 'type');
-  assert.equal(q.translation, undefined);
-  let a = await call('POST', '/api/answer', { cardId: q.id, mode: 'type', text: 'kitb' });
-  assert.deepEqual([a.data.result, a.data.box, a.data.translation], ['typo', 2, 'kitob']);
-  const cat = r.data.questions.find((x) => x.word === 'cat');
-  a = await call('POST', '/api/answer', { cardId: cat.id, mode: 'type', text: 'it' });
+  assert.ok(r.data.questions.every((x) => x.word === undefined));
+  let a = await call('POST', '/api/answer', { cardId: q.id, mode: 'type', text: 'bok' });
+  assert.deepEqual([a.data.result, a.data.box, a.data.word], ['typo', 2, 'book']);
+  const cat = r.data.questions.find((x) => x.translation === 'mushuk');
+  a = await call('POST', '/api/answer', { cardId: cat.id, mode: 'type', text: 'dog' });
   assert.equal(a.data.correct, false);
   assert.equal(a.data.box, 1);
   a = await call('POST', '/api/answer', { cardId: cat.id, mode: 'card', known: true, practice: true });

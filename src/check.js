@@ -36,15 +36,21 @@ export function levenshtein(a, b) {
   return prev[b.length];
 }
 
+/** Tarjimalar bir xilmi (variantlar tartibi ahamiyatsiz). */
+export function sameTranslation(a, b) {
+  const key = (t) => variants(t).sort().join('|');
+  return key(a) === key(b);
+}
+
 /**
  * @returns {'exact'|'typo'|'wrong'}
  * typo — 4+ harfli so'zda bitta harf xato: to'g'ri deb hisoblanadi.
  */
-export function checkAnswer(answer, translation) {
+export function checkAnswer(answer, expected) {
   const a = normalize(answer);
   if (!a) return 'wrong';
-  const all = variants(translation);
-  const full = normalize(translation);
+  const all = variants(expected);
+  const full = normalize(expected);
   if (a === full || all.includes(a)) return 'exact';
   for (const v of all) {
     if (v.length >= 4 && levenshtein(a, v) <= 1) return 'typo';

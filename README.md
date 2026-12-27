@@ -13,7 +13,8 @@ Mini App (`web/`, kutubxonasiz): bosh sahifa (bugungi reja, qutilar, aniqlik), t
   [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0), o'zbekcha tarjima — AI.
 - Leitner: 5 quti (1, 2, 4, 8, 16 kun), 5-qutidan keyin «o'zlashtirilgan» (30 kun). Xato → 1-quti.
   Sessiyada xato qilingan so'z oxirida yana bir marta so'raladi (jadvalga ta'sir qilmaydi).
-- Test turlari: kartochka, 4 variant, tarjimani yozish (4+ harfli so'zda 1 harf xato kechiriladi), aralash.
+- Test turlari: kartochka, 4 variant, yozish, aralash. Yozishda tarjima ko'rsatiladi, so'zning o'zi (masalan inglizchasi)
+  yoziladi: 4+ harfli so'zda 1 harf xato kechiriladi, tarjimasi aynan bir xil boshqa so'zingiz ham to'g'ri hisoblanadi.
   Yangi so'z bilan birinchi tanishuv doim kartochka.
 - Kunlik yangi so'zlar limiti (5–30), kunlik eslatma (`/time 08:30`, Toshkent vaqti).
 - `/stats`: qutilar bo'yicha, o'zlashtirilganlar, streak, aniqlik (bugun / 7 kun / jami).

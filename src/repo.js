@@ -178,6 +178,11 @@ export function distractors(db, userId, card, n = 3) {
   return out;
 }
 
+/** Foydalanuvchining boshqa so'zlari (yozma javobni solishtirish uchun). */
+export function otherWords(db, userId, cardId) {
+  return db.prepare('SELECT word, translation FROM cards WHERE user_id = ? AND id != ?').all(userId, cardId);
+}
+
 /**
  * Javobni yozib qo'yish.
  * practice=true — shu sessiyadagi qayta mashq: jadval o'zgarmaydi, faqat log.

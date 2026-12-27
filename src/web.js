@@ -44,12 +44,12 @@ class HttpError extends Error {
   }
 }
 
-/** Savolni mijozga yuborish shakli. Yozish rejimida tarjima oldindan berilmaydi. */
+/** Savolni mijozga yuborish shakli. Yozish rejimida so'zning o'zi oldindan berilmaydi. */
 function questionDto(q) {
   const c = q.card;
   // imagery/mnemonic — TOG usuli: kartochkada ko'rsatiladi, boshqa rejimlarda «💡 Ishora».
-  const dto = { id: c.id, word: c.word, mode: q.mode, isNew: q.isNew, practice: !!q.practice, box: c.box, imagery: c.imagery, mnemonic: c.mnemonic };
-  if (q.mode !== 'type') dto.translation = c.translation;
+  const dto = { id: c.id, translation: c.translation, mode: q.mode, isNew: q.isNew, practice: !!q.practice, box: c.box, imagery: c.imagery, mnemonic: c.mnemonic };
+  if (q.mode !== 'type') dto.word = c.word;
   if (q.mode === 'choice') dto.options = q.options;
   return dto;
 }
@@ -103,11 +103,12 @@ export function createApi(db, config, opts = {}) {
       const card = repo.getCard(db, u.id, Number(body.cardId));
       if (!card) throw new HttpError(404, 'card not found');
       if (!['card', 'choice', 'type'].includes(body.mode)) throw new HttpError(400, 'bad mode');
-      const result = gradeAnswer(card, body.mode, body);
+      const result = gradeAnswer(db, u.id, card, body.mode, body);
       const st = repo.recordAnswer(db, u.id, card, result !== 'wrong', body.mode, now(), { practice: !!body.practice });
       return {
         result,
         correct: result !== 'wrong',
+        word: card.word,
         translation: card.translation,
         imagery: card.imagery,
         mnemonic: card.mnemonic,

@@ -1,7 +1,7 @@
 // Takrorlash sessiyasi: navbat, savol turi, javobni qayd qilish.
 // Telegram'ga bog'liq emas — testlarda to'g'ridan-to'g'ri ishlatiladi.
 import * as repo from './repo.js';
-import { checkAnswer } from './check.js';
+import { checkAnswer, sameTranslation } from './check.js';
 
 export const SESSION_MAX = 30;
 export const MODES = ['card', 'choice', 'type', 'mixed'];
@@ -56,13 +56,27 @@ export function buildQuestions(db, user, now = Date.now(), max = SESSION_MAX, ra
 }
 
 /**
- * Javobni tekshirish: kartochka — o'zi baholaydi, variant — matn bo'yicha, yozish — checkAnswer.
- * @returns {'exact'|'typo'|'wrong'}
+ * Yozish rejimi: tarjima ko'rsatiladi, foydalanuvchi so'zning o'zini yozadi.
+ * Tarjimasi aynan bir xil boshqa so'zi — 'synonym' (savoldan farqlab bo'lmaydi, to'g'ri).
+ * Boshqa ma'noli so'zi esa bitta harf farq qilsa ham (house / horse) imlo xatosi emas — 'wrong'.
+ * @returns {'exact'|'typo'|'synonym'|'wrong'}
  */
-export function gradeAnswer(card, mode, { known, choice, text } = {}) {
+export function checkWord(db, userId, card, text) {
+  const res = checkAnswer(text, card.word);
+  if (res === 'exact') return res;
+  const typed = repo.otherWords(db, userId, card.id).filter((c) => checkAnswer(text, c.word) === 'exact');
+  if (typed.some((c) => sameTranslation(c.translation, card.translation))) return 'synonym';
+  return typed.length ? 'wrong' : res;
+}
+
+/**
+ * Javobni tekshirish: kartochka — o'zi baholaydi, variant — matn bo'yicha, yozish — checkWord.
+ * @returns {'exact'|'typo'|'synonym'|'wrong'}
+ */
+export function gradeAnswer(db, userId, card, mode, { known, choice, text } = {}) {
   if (mode === 'card') return known ? 'exact' : 'wrong';
   if (mode === 'choice') return choice === card.translation ? 'exact' : 'wrong';
-  if (mode === 'type') return checkAnswer(text ?? '', card.translation);
+  if (mode === 'type') return checkWord(db, userId, card, text ?? '');
   throw new Error('bad mode');
 }
 

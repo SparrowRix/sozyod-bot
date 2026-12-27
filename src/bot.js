@@ -1,9 +1,8 @@
 // Telegram bilan ishlash (grammY). Mantiq repo.js / review.js da.
 import { Bot, InlineKeyboard, GrammyError } from 'grammy';
 import * as repo from './repo.js';
-import { ReviewSession } from './review.js';
+import { ReviewSession, checkWord } from './review.js';
 import { parseLines, parseDeckFile } from './parse.js';
-import { checkAnswer } from './check.js';
 import { parseTime, dayStartAfter } from './time.js';
 import { INTERVAL_DAYS, MASTERED_BOX } from './leitner.js';
 
@@ -12,7 +11,7 @@ export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const MODE_NAMES = {
   card: 'Kartochka',
   choice: '4 variant',
-  type: 'Tarjimani yozish',
+  type: 'So\'zni yozish',
   mixed: 'Aralash',
 };
 const LIST_PAGE = 30;
@@ -91,7 +90,7 @@ export function createBot(db, config, opts = {}) {
       await ctx.reply(`${head}\n\n${word}\n\nTo'g'ri tarjimani tanlang:`, { parse_mode: 'HTML', reply_markup: kb });
     } else {
       const kb = new InlineKeyboard().text('🤷 Bilmayman', `t:${q.seq}`);
-      await ctx.reply(`${head}\n\n${word}\n\nTarjimasini yozing:`, { parse_mode: 'HTML', reply_markup: kb });
+      await ctx.reply(`${head}\n\n<b>${esc(q.card.translation)}</b>\n\nChet tilida yozing:`, { parse_mode: 'HTML', reply_markup: kb });
     }
   }
 
@@ -416,8 +415,12 @@ Vaqtni o'zgartirish: /time 08:30`;
     const s = sessions.get(ctx.user.id);
     if (s?.current?.mode === 'type') {
       const q = s.current;
-      const res = checkAnswer(text, q.card.translation);
-      const extra = res === 'typo' ? '\n<i>(kichik xato bilan)</i>' : res === 'wrong' ? `\nSiz yozdingiz: ${esc(text)}` : '';
+      const res = checkWord(db, s.userId, q.card, text);
+      const extra = {
+        typo: '\n<i>(kichik xato bilan)</i>',
+        synonym: `\n<i>(«${esc(text)}» ham to'g'ri)</i>`,
+        wrong: `\nSiz yozdingiz: ${esc(text)}`,
+      }[res] ?? '';
       await ctx.reply(await afterAnswer(ctx, s, res !== 'wrong', extra), { parse_mode: 'HTML' });
       return sendQuestion(ctx, s);
     }
