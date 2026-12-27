@@ -135,6 +135,7 @@
     $app.innerHTML = `
       <div class="home-top"><span class="muted">${dateStr}</span><span class="streak">${ic('flame', 18)} ${s.streak} kun</span></div>
       <h1 class="display">${title[0]}<br><span>${title[1]}</span></h1>
+      ${homeAssignments(state.assignments)}
       ${todo
         ? `<button class="cta" id="start"><span class="txt"><b>Mashqni boshlash</b>
             <small>${s.due} ta takror · ${s.newAvailable} ta yangi · ~${Math.max(1, Math.round(todo / 4))} daqiqa</small></span>
@@ -164,7 +165,8 @@
           <div><b>${pct(s.all)}</b><span>Jami</span></div>
         </div>
       </div>`;
-    $app.querySelector('#start')?.addEventListener('click', startReview);
+    $app.querySelector('#start')?.addEventListener('click', () => startReview());
+    for (const el of $app.querySelectorAll('[data-task]')) el.addEventListener('click', () => startReview(Number(el.dataset.task)));
     for (const el of $app.querySelectorAll('[data-go]')) el.addEventListener('click', () => setTab(el.dataset.go));
   }
 
@@ -172,11 +174,12 @@
 
   let session = null;
 
-  async function startReview() {
+  /** taskId — ustoz vazifasi; berilmasa — odatdagi takrorlash. */
+  async function startReview(taskId = null) {
     tap();
     let data;
     try {
-      data = await api('GET', '/api/review');
+      data = await api('GET', taskId ? `/api/assignments/${taskId}/review` : '/api/review');
     } catch (e) {
       return showError(e);
     }
@@ -184,7 +187,7 @@
       toast("Hozircha takrorlanadigan so'z yo'q");
       return render();
     }
-    session = { queue: data.questions, pos: 0, ok: 0, wrong: 0, requeued: new Set(), answered: false };
+    session = { taskId, queue: data.questions, pos: 0, ok: 0, wrong: 0, requeued: new Set(), answered: false };
     $tabs.hidden = true;
     if (tg?.BackButton) {
       tg.BackButton.show();
@@ -316,6 +319,8 @@
     await loadState().catch(() => {});
     const more = state ? state.stats.due + state.stats.newAvailable : 0;
     const total = s.ok + s.wrong;
+    const task = s.taskId && state?.assignments?.find((a) => a.id === s.taskId);
+    const taskLeft = task ? task.total - task.done : 0;
     $app.innerHTML = `
       <div class="card summary">
         <div class="big">${ic('check', 34, 2.6)}</div>
@@ -323,11 +328,14 @@
         <p>To'g'ri: <b>${s.ok}</b> &nbsp;·&nbsp; Xato: <b>${s.wrong}</b></p>
         <p class="muted">Aniqlik: ${total ? Math.round((100 * s.ok) / total) : 0}% · ${state?.stats.streak ?? 0} kun ketma-ket</p>
         <div class="spacer"></div>
-        ${more ? `<button class="btn" id="again">Yana ${more} ta so'z →</button><div class="spacer"></div>` : ''}
+        ${task ? `<p>${taskLeft ? `Vazifa: ${task.done} / ${task.total} ta so'z` : '<b>Vazifa tugatildi!</b>'}</p>` : ''}
+        ${taskLeft ? `<button class="btn" id="moreTask">Vazifani davom ettirish</button><div class="spacer"></div>` : ''}
+        ${more && !taskLeft ? `<button class="btn" id="again">Yana ${more} ta so'z →</button><div class="spacer"></div>` : ''}
         <button class="btn secondary" id="home">Bosh sahifa</button>
       </div>`;
     session = null;
-    $app.querySelector('#again')?.addEventListener('click', startReview);
+    $app.querySelector('#again')?.addEventListener('click', () => startReview());
+    $app.querySelector('#moreTask')?.addEventListener('click', () => startReview(s.taskId));
     $app.querySelector('#home').addEventListener('click', () => setTab('home'));
   }
 
@@ -753,11 +761,15 @@
         <span class="grow"><span class="w">${esc(x.name)}</span><span class="t">${seenText(x.lastSeen)} · 7 kunda ${x.week.minutes} daq</span></span>
         <span class="st ${x.idleDays === null || x.idleDays >= 3 || (x.week.pct ?? 100) < 60 ? 'bad' : 'ok'}">${pctText(x.week.pct)}</span></button>`).join('')}</div>`
         : `<div class="card empty">Hali hech kim qo'shilmagan.<br>Havolani o'quvchilarga yuboring.</div>`}
+      ${r.assignments.length ? `<h2>Vazifalar</h2><div class="list">${r.assignments.map((a) => `<button class="item" data-task="${a.id}"><span class="grow"><span class="w">${esc(a.title)}</span>
+        <span class="t">${dueText(a)}</span></span><span class="st ${a.members && a.finished === a.members ? 'ok' : ''}">${a.finished} / ${a.members} tugatdi</span></button>`).join('')}</div>` : ''}
       <div class="spacer"></div>
-      <button class="btn" id="inviteBtn">Taklif qilish</button>
+      <div class="btns"><button class="btn secondary" id="inviteBtn">Taklif qilish</button><button class="btn" id="taskBtn">Vazifa berish</button></div>
       <button class="link danger" id="drop">Guruhni o'chirish</button>`;
     bindClose(render);
-    for (const b of $app.querySelectorAll('.item')) b.addEventListener('click', () => { tap(); showMember(id, Number(b.dataset.id), false); });
+    for (const b of $app.querySelectorAll('[data-id]')) b.addEventListener('click', () => { tap(); showMember(id, Number(b.dataset.id), false); });
+    for (const b of $app.querySelectorAll('[data-task]')) b.addEventListener('click', () => { tap(); showAssignment(r.group, Number(b.dataset.task)); });
+    $app.querySelector('#taskBtn').addEventListener('click', () => { tap(); newAssignment(r.group, list.length); });
     $app.querySelector('#inviteBtn').addEventListener('click', () => showInvite(r.group, () => showClass(id)));
     $app.querySelector('#drop').addEventListener('click', () => dropGroup(r.group));
   }
@@ -820,6 +832,117 @@
     });
   }
 
+  // ---------------- Vazifalar (ustoz) ----------------
+
+  const dateText = (iso) => `${Number(iso.slice(8))}-${MONTHS[Number(iso.slice(5, 7)) - 1]}`;
+  const dueText = (a) => (a.overdue ? `muddati o'tgan (${dateText(a.due)})` : `${dateText(a.due)} gacha`);
+  const isoIn = (days) => tz(Date.now() + days * 864e5).toISOString().slice(0, 10);
+  const bar = (done, total) => `<div class="progress thin"><div style="width:${total ? (100 * done) / total : 0}%"></div></div>`;
+
+  async function newAssignment(group, count) {
+    const back = () => showClass(group.id);
+    const r = await openSub(back, `/api/watch/groups/${group.id}/decks`);
+    if (!r) return;
+    const decks = r.decks.filter((d) => d.used < d.words);
+    const f = { source: decks.length ? 'deck' : 'list', deckId: decks[0]?.id, count: 20, titled: false };
+    $app.innerHTML = `${subHead('Yangi vazifa')}
+      <div class="card form"><div class="seg" id="aSource"><button data-v="deck">To'plamdan</button><button data-v="list">O'z ro'yxatim</button></div>
+        <div id="aDeck" class="form">${decks.length ? `<label>To'plam<select id="aDeckId">${decks.map((d) => `<option value="${d.id}">${esc(d.name)}</option>`).join('')}</select></label>
+          <div class="seg" id="aCount">${[10, 20, 30, 50].map((n) => `<button data-v="${n}">${n} ta</button>`).join('')}</div>
+          <div class="muted" id="aPreview"></div>` : `<div class="muted">Tayyor to'plam qolmagan. O'z ro'yxatingizni yozing.</div>`}</div>
+        <label id="aList">So'zlar, har qatorda bittadan<textarea id="aText" rows="7" placeholder="apple - olma&#10;bread - non"></textarea></label></div>
+      <div class="card form"><label>Vazifa nomi<input id="aTitle" maxlength="60" autocomplete="off" placeholder="Masalan: Unit 4, Food"></label>
+        <label>Muddat<input type="date" id="aDue" min="${isoIn(0)}" max="${isoIn(180)}" value="${isoIn(7)}"></label></div>
+      <button class="btn" id="aSend">Guruhga yuborish</button>
+      <p class="muted">${count ? `${count} o'quvchiga xabar boradi. ` : ''}Keyin qo'shilgan o'quvchi ham muddati o'tmagan vazifani oladi.</p>`;
+    bindClose(back);
+    const $ = (sel) => $app.querySelector(sel);
+    const v = view;
+    let asked = 0;
+    async function sync() {
+      for (const [id, val] of [['#aSource', f.source], ['#aCount', f.count]]) {
+        for (const b of $(id)?.querySelectorAll('button') ?? []) b.classList.toggle('on', b.dataset.v === String(val));
+      }
+      $('#aDeck').hidden = f.source !== 'deck';
+      $('#aList').hidden = f.source !== 'list';
+      if (f.source !== 'deck' || !f.deckId) return;
+      const n = ++asked;
+      const p = await api('GET', `/api/watch/groups/${group.id}/decks/${f.deckId}?count=${f.count}`).catch(() => null);
+      if (!p || n !== asked || v !== view) return;
+      const range = `${p.from + 1}–${p.from + p.words.length}`;
+      $('#aPreview').innerHTML = `${range}-so'zlar: ${p.words.map((w) => `<b>${esc(w.word)}</b> ${esc(w.translation)}`).join(' · ')}`;
+      if (!f.titled) $('#aTitle').value = `${[...decks.find((d) => d.id === f.deckId).name].slice(0, 45).join('')}: ${range}`;
+    }
+    $('#aSource').addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      f.source = b.dataset.v;
+      if (!f.titled) $('#aTitle').value = '';
+      sync();
+    });
+    $('#aCount')?.addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (b) { f.count = Number(b.dataset.v); sync(); }
+    });
+    $('#aDeckId')?.addEventListener('change', (e) => { f.deckId = Number(e.target.value); sync(); });
+    $('#aTitle').addEventListener('input', (e) => { f.titled = !!e.target.value.trim(); });
+    const send = $('#aSend');
+    send.addEventListener('click', async () => {
+      if (f.source === 'list' && !$('#aText').value.trim()) return $('#aText').focus();
+      if (!$('#aTitle').value.trim()) return $('#aTitle').focus();
+      if (!$('#aDue').value) return $('#aDue').focus();
+      send.disabled = true;
+      try {
+        await api('POST', `/api/watch/groups/${group.id}/assignments`, {
+          title: $('#aTitle').value, due: $('#aDue').value,
+          ...(f.source === 'deck' ? { deckId: f.deckId, count: f.count } : { text: $('#aText').value }),
+        });
+        haptic('success');
+        toast('Vazifa yuborildi');
+        back();
+      } catch (e) {
+        send.disabled = false;
+        const known = { 'no words': "So'z topilmadi", 'too many words': "Ko'pi bilan 100 ta so'z", 'bad due': "Muddat bugundan 180 kungacha bo'lsin" };
+        toast(e.message.startsWith('bad lines: ') ? `Tushunilmadi: ${e.message.slice(11)}` : known[e.message] ?? `Xato: ${e.message}`);
+      }
+    });
+    sync();
+  }
+
+  async function showAssignment(group, id) {
+    const back = () => showClass(group.id);
+    const path = `/api/watch/groups/${group.id}/assignments/${id}`;
+    const r = await openSub(back, path);
+    if (!r) return;
+    const a = r.assignment;
+    $app.innerHTML = `${subHead(a.title)}
+      <p class="muted">${a.total} ta so'z · ${dueText(a)}</p>
+      <h2>O'quvchilar</h2>
+      ${r.members.length ? `<div class="list">${r.members.map((x) => `<div class="item"><div class="grow"><div class="w">${esc(x.name)}</div>${bar(x.done, x.total)}</div>
+        <span class="st ${x.done === x.total ? 'ok' : a.overdue ? 'bad' : ''}">${x.done === x.total ? 'Tugatdi' : `${x.done} / ${x.total}`}</span></div>`).join('')}</div>` : '<div class="card muted">Guruhda hali o\'quvchi yo\'q.</div>'}
+      <p class="muted">So'z 4 variant yoki yozishda to'g'ri topilganda hisobga olinadi.</p>
+      <h2>So'zlar</h2>
+      <div class="list">${r.words.map((w) => `<div class="item"><div class="grow"><div class="w">${esc(w.word)}</div><div class="t">${esc(w.translation)}</div></div></div>`).join('')}</div>
+      <div class="spacer"></div><button class="link danger" id="drop">Vazifani o'chirish</button>`;
+    bindClose(back);
+    $app.querySelector('#drop').addEventListener('click', async () => {
+      if (!(await confirmDialog(`«${a.title}» o'chirilsinmi? So'zlar o'quvchilarda qoladi.`))) return;
+      try {
+        await api('DELETE', path);
+        toast("O'chirildi");
+        back();
+      } catch (e) {
+        toast(`Xato: ${e.message}`);
+      }
+    });
+  }
+
+  /** O'quvchining bosh sahifasidagi vazifalar. */
+  const homeAssignments = (list) => (list ?? []).map((a) => `<div class="card task"><div class="row"><div class="grow"><b>${esc(a.title)}</b>
+      <div class="muted">${esc(a.group)} · <span class="${a.overdue ? 'danger' : ''}">${dueText(a)}</span></div></div>
+      ${a.done === a.total ? '<span class="st ok">Tugatildi</span>' : `<button class="btn small" data-task="${a.id}">Boshlash</button>`}</div>
+      ${bar(a.done, a.total)}<div class="muted">${a.done} / ${a.total} ta so'z</div></div>`).join('');
+
   // ---------------- Taklif: bola yoki o'quvchi roziligi ----------------
 
   async function showJoin(code) {
@@ -847,6 +970,7 @@
       <div class="card"><b>Nimani ko'radi</b><ul class="ticks">
         <li>Kirgan vaqtingiz va mashq davomiyligi</li><li>Mashq qilgan kunlaringiz, oldingilari ham</li>
         <li>Aniqlik va qutilar</li><li>Ko'p xato qilgan so'zlaringiz</li></ul>
+        ${kid ? '' : `<div class="spacer"></div><b>Nima qila oladi</b><ul class="ticks"><li>Vazifa berish: so'zlari ro'yxatingizga qo'shiladi</li></ul>`}
         <div class="spacer"></div><b>Nimani qila olmaydi</b><ul class="ticks no"><li>So'zlaringizni o'zgartirish yoki o'chirish</li></ul></div>
       <p class="muted">Tanimagan odam bo'lsa, rozi bo'lmang. Istalgan payt Sozlamalarda chiqib ketasiz.</p>
       <button class="btn" id="yes">Roziman</button><div class="spacer"></div><button class="btn secondary" id="no">Yo'q</button>`;

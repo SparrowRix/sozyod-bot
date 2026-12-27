@@ -21,6 +21,8 @@ Mini App (`web/`, kutubxonasiz): bosh sahifa (bugungi reja, qutilar, aniqlik), t
 - **Kuzatuv** (ota-ona, ustoz): Sozlamalarda «Ota-ona yoki ustozman» yoqiladi, taklif havolasi yoki QR kod yuboriladi.
   Bola rozi bo'lgach kirgan vaqti, mashq davomiyligi (javoblar orasidan taxminiy), aniqligi, qutilari va qiyin so'zlari
   ko'rinadi. Kuzatuvchi faqat ko'radi; bola Sozlamalarda istalgan payt chiqadi.
+- **Vazifalar** (ustoz guruhi): to'plamdan navbatdagi 10–50 so'z yoki o'z ro'yxati (100 tagacha) va muddat.
+  O'quvchi bosh sahifada ko'radi, kunlik limitga qaramay mashq qiladi. So'z 4 variant yoki yozishda to'g'ri topilganda bajarilgan.
 - Tungi SQLite backup (`data/backups`, 14 kun), ixtiyoriy Telegram'ga yuborish.
 
 ## Texnik
@@ -40,6 +42,7 @@ src/
   time.js       Toshkent vaqti
   web.js        Mini App: statik fayllar + JSON API
   watch.js      kuzatuv: guruhlar, taklif va rozilik, natijalar
+  assign.js     vazifalar: berish, bajarish hisobi, muddat
   auth.js       Telegram initData tekshiruvi
 web/            Mini App interfeysi (index.html, app.js, qr.js, style.css)
 scripts/dev-web.js  lokal ko'rish: npm run dev:web

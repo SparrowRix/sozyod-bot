@@ -55,6 +55,26 @@ export function buildQuestions(db, user, now = Date.now(), max = SESSION_MAX, ra
   return qs;
 }
 
+export const ASSIGN_WORDS = 10;
+
+/**
+ * Vazifa mashqi: yangi so'z avval kartochkada, keyin 4 variant yoki yozishda so'raladi (kunlik limitga qaramaydi).
+ * Takrorlash vaqti kelmagan so'z — mashq sifatida, jadvali o'zgarmaydi.
+ */
+export function buildAssignmentQuestions(db, user, cards, now = Date.now(), rand = Math.random) {
+  const mode = user.mode === 'card' ? 'mixed' : user.mode;
+  const test = (c, practice) => {
+    const q = makeQuestion(db, user.id, c, mode, practice, rand);
+    return q.mode === 'card' ? makeQuestion(db, user.id, c, 'type', practice, rand) : q;
+  };
+  const fresh = cards.filter((c) => c.box === 0);
+  return [
+    ...cards.filter((c) => c.box !== 0).map((c) => test(c, c.due_at > now)),
+    ...fresh.map((c) => makeQuestion(db, user.id, c, mode, false, rand)),
+    ...fresh.map((c) => test(c, true)),
+  ];
+}
+
 /**
  * Yozish rejimi: tarjima ko'rsatiladi, foydalanuvchi so'zning o'zini yozadi.
  * Tarjimasi aynan bir xil boshqa so'zi — 'synonym' (savoldan farqlab bo'lmaydi, to'g'ri).

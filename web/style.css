@@ -48,9 +48,9 @@ button { font: inherit; border: 0; cursor: pointer; border-radius: 16px; color: 
 .icon-btn { width: 44px; height: 44px; border-radius: 50%; background: var(--card); color: var(--text);
   display: flex; align-items: center; justify-content: center; flex: none; }
 
-input, textarea { font: inherit; width: 100%; padding: 14px 16px; border-radius: 16px; border: 1.5px solid var(--line);
+input, textarea, select { font: inherit; width: 100%; padding: 14px 16px; border-radius: 16px; border: 1.5px solid var(--line);
   background: var(--card); color: var(--text); outline: none; }
-.card input, .card textarea { background: var(--card2); border-color: transparent; }
+.card input, .card textarea, .card select { background: var(--card2); border-color: transparent; }
 input::placeholder, textarea::placeholder { color: #7F8796; }
 input:focus, textarea:focus, .card input:focus, .card textarea:focus { border-color: var(--acc); }
 textarea { resize: vertical; min-height: 92px; }
@@ -178,3 +178,6 @@ button.item .w, button.item .t { display: block; }
 .ticks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: 15px; }
 .ticks li::before { content: "✓"; color: var(--acc); font-weight: 700; margin-right: 8px; }
 .ticks.no li::before { content: "✕"; color: var(--danger); }
+.form label select { color: var(--text); font-size: 16px; }
+.progress.thin { margin: 10px 0 6px; }
+.btn.small { width: auto; min-height: 44px; padding: 8px 16px; font-size: 15px; flex: none; }

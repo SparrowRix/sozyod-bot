@@ -6,8 +6,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as repo from './repo.js';
 import * as watch from './watch.js';
+import * as assign from './assign.js';
 import { verifyInitData } from './auth.js';
-import { buildQuestions, gradeAnswer, MODES } from './review.js';
+import { buildQuestions, buildAssignmentQuestions, ASSIGN_WORDS, gradeAnswer, MODES } from './review.js';
 import { parseLines, note, MAX_LEN } from './parse.js';
 import { parseTime } from './time.js';
 
@@ -95,6 +96,24 @@ export function createApi(db, config, opts = {}) {
     if (!member) throw new HttpError(404, 'member not found');
     return { g, member };
   };
+  const ownClass = (u, id) => {
+    const g = ownGroup(u, id);
+    if (g.kind !== 'class') throw new HttpError(404, 'group not found');
+    return g;
+  };
+  const ownAssignment = (u, m) => {
+    const g = ownClass(u, m[1]);
+    const a = assign.getAssignment(db, g.id, Number(m[2]));
+    if (!a) throw new HttpError(404, 'assignment not found');
+    return { g, a };
+  };
+  const deckWords = (g, deckId, count) => {
+    const deck = repo.getDeck(db, Number(deckId));
+    if (!deck) throw new HttpError(404, 'deck not found');
+    const n = Number(count);
+    if (!Number.isInteger(n) || n < 1 || n > assign.MAX_WORDS) throw new HttpError(400, 'bad count');
+    return { deck, ...assign.nextFromDeck(db, g.id, deck.id, n) };
+  };
   const groupDto = (g) => {
     const bot = opts.botUsername?.();
     return { id: g.id, kind: g.kind, name: g.name, link: g.code && bot ? `https://t.me/${bot}?start=j_${g.code}` : null, pending: !!g.code };
@@ -125,11 +144,19 @@ export function createApi(db, config, opts = {}) {
     ['GET', /^\/api\/state$/, (u) => ({
       user: userDto(u, config.adminIds.has(u.id)),
       stats: repo.stats(db, u.id, now()),
+      assignments: assign.listForUser(db, u.id, now()),
     })],
 
     ['GET', /^\/api\/review$/, (u) => ({
       questions: buildQuestions(db, u, now(), undefined, rand).map(questionDto),
     })],
+
+    ['GET', /^\/api\/assignments\/(\d+)\/review$/, (u, _b, m) => {
+      const a = assign.forUser(db, u.id, Number(m[1]));
+      if (!a) throw new HttpError(404, 'assignment not found');
+      const cards = assign.undoneCards(db, a, u.id, ASSIGN_WORDS, now());
+      return { questions: buildAssignmentQuestions(db, u, cards, now(), rand).map(questionDto) };
+    }],
 
     ['POST', /^\/api\/answer$/, (u, body) => {
       const card = repo.getCard(db, u.id, Number(body.cardId));
@@ -235,7 +262,7 @@ export function createApi(db, config, opts = {}) {
     ['GET', /^\/api\/watch\/groups\/(\d+)$/, (u, _b, m) => {
       const g = ownGroup(u, m[1]);
       const list = watch.members(db, g.id).map((x) => ({ id: x.user_id, name: x.name, ...watch.memberSummary(db, x.user_id, now()) }));
-      return { group: groupDto(g), members: list.sort(watch.byAttention) };
+      return { group: groupDto(g), members: list.sort(watch.byAttention), assignments: g.kind === 'class' ? assign.listForGroup(db, g.id, now()) : [] };
     }],
 
     ['DELETE', /^\/api\/watch\/groups\/(\d+)$/, (u, _b, m) => {
@@ -271,6 +298,59 @@ export function createApi(db, config, opts = {}) {
       return { ok: true };
     }],
 
+    // Vazifalar (faqat ustoz guruhida)
+    ['GET', /^\/api\/watch\/groups\/(\d+)\/decks$/, (u, _b, m) => {
+      const g = ownClass(u, m[1]);
+      return { decks: repo.listDecks(db, u.id).map((d) => ({ id: d.id, name: d.name, words: d.words, used: assign.usedFromDeck(db, g.id, d.id) })) };
+    }],
+
+    ['GET', /^\/api\/watch\/groups\/(\d+)\/decks\/(\d+)$/, (u, _b, m, url) => {
+      const { from, words } = deckWords(ownClass(u, m[1]), m[2], url.searchParams.get('count'));
+      return { from, words: words.map((w) => ({ word: w.word, translation: w.translation })) };
+    }],
+
+    ['POST', /^\/api\/watch\/groups\/(\d+)\/assignments$/, (u, body, m) => {
+      const g = ownClass(u, m[1]);
+      const title = watch.cleanName(body.title);
+      if (!title) throw new HttpError(400, 'bad title');
+      const due = String(body.due ?? '');
+      if (!assign.validDue(due, now())) throw new HttpError(400, 'bad due');
+      let words;
+      let deckId = null;
+      if (body.deckId) {
+        const r = deckWords(g, body.deckId, body.count);
+        words = r.words;
+        deckId = r.deck.id;
+      } else {
+        const r = parseLines(String(body.text ?? ''));
+        // Xato qator bilan yubormaymiz: vazifa darhol o'quvchilarga boradi.
+        if (r.bad.length) throw new HttpError(400, `bad lines: ${r.bad.slice(0, 3).join(' | ')}`);
+        words = r.pairs;
+      }
+      if (!words.length) throw new HttpError(400, 'no words');
+      if (words.length > assign.MAX_WORDS) throw new HttpError(400, 'too many words');
+      const id = assign.createAssignment(db, g.id, { title, due, deckId, words }, now());
+      const a = assign.dto(db, assign.getAssignment(db, g.id, id), now());
+      const [, mm, dd] = due.split('-');
+      const text = `📌 Yangi vazifa: «${title}», ${a.total} ta so'z.\nMuddat: ${dd}.${mm}. Guruh: ${g.name}`;
+      // Fonda, birma-bir: javob kutib turmasin, Telegram cheklovidan ham oshmasin.
+      (async () => {
+        for (const x of watch.members(db, g.id)) await notify(x.user_id, text, true);
+      })().catch((e) => console.error('Vazifa xabari:', e.message));
+      return { assignment: a };
+    }],
+
+    ['GET', /^\/api\/watch\/groups\/(\d+)\/assignments\/(\d+)$/, (u, _b, m) => {
+      const { g, a } = ownAssignment(u, m);
+      const list = watch.members(db, g.id).map((x) => ({ id: x.user_id, name: x.name, ...assign.progress(db, a, x.user_id) }));
+      return { assignment: assign.dto(db, a, now()), members: list.sort((x, y) => x.done - y.done), words: assign.words(db, a.id) };
+    }],
+
+    ['DELETE', /^\/api\/watch\/groups\/(\d+)\/assignments\/(\d+)$/, (u, _b, m) => {
+      assign.deleteAssignment(db, ownAssignment(u, m).a.id);
+      return { ok: true };
+    }],
+
     // Bolaning tomoni: taklifni ko'rish, rozi bo'lish, kim kuzatayotgani, chiqish.
     ['GET', /^\/api\/join\/([\w-]{1,40})$/, (u, _b, m) => {
       const g = invite(m[1]);
@@ -283,6 +363,7 @@ export function createApi(db, config, opts = {}) {
       if (!name) throw new HttpError(400, 'bad name');
       const r = watch.join(db, g, u.id, name, now());
       if (r === 'own' || r === 'full') throw new HttpError(409, r);
+      if (r === 'ok') assign.giveActive(db, g.id, u.id, now());
       if (r === 'ok') notify(g.owner_id, g.kind === 'child' ? `✅ ${name} taklifni qabul qildi. Natijalari «Kuzatuv» bo'limida.` : `✅ ${name} «${g.name}» guruhiga qo'shildi.`);
       return { ok: true };
     }],

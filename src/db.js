@@ -83,6 +83,27 @@ CREATE TABLE IF NOT EXISTS watch_members (
   PRIMARY KEY (group_id, user_id)
 );
 CREATE INDEX IF NOT EXISTS watch_members_user ON watch_members (user_id);
+
+-- Vazifalar: so'zlar nusxasi saqlanadi, to'plam keyin o'zgarsa ham vazifa o'zgarmaydi.
+CREATE TABLE IF NOT EXISTS assignments (
+  id         INTEGER PRIMARY KEY,
+  group_id   INTEGER NOT NULL REFERENCES watch_groups(id) ON DELETE CASCADE,
+  title      TEXT NOT NULL,
+  due        TEXT NOT NULL,                     -- mahalliy sana, shu kun ham kiradi
+  deck_id    INTEGER REFERENCES decks(id) ON DELETE SET NULL,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS assignments_group ON assignments (group_id);
+
+CREATE TABLE IF NOT EXISTS assignment_words (
+  id            INTEGER PRIMARY KEY,
+  assignment_id INTEGER NOT NULL REFERENCES assignments(id) ON DELETE CASCADE,
+  word          TEXT NOT NULL,
+  translation   TEXT NOT NULL,
+  imagery       TEXT,
+  mnemonic      TEXT,
+  UNIQUE (assignment_id, word, translation)
+);
 `;
 
 export function openDb(file) {
