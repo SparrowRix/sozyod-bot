@@ -18,7 +18,7 @@ export function loadConfig(env = process.env) {
     backupTime: env.BACKUP_TIME || '03:00',
     backupKeepDays: Number(env.BACKUP_KEEP_DAYS || 14),
     backupChatId: env.BACKUP_CHAT_ID ? Number(env.BACKUP_CHAT_ID) : null,
-    // Mini App: HTTPS manzil (masalan https://vocab.tradenet.uz). Bo'lmasa — faqat chat rejimi.
+    // Mini App: HTTPS manzil (masalan https://vocab.tripster-tour.uz). Bo'lmasa — faqat chat rejimi.
     webappUrl: (env.WEBAPP_URL || '').trim().replace(/\/+$/, '') || null,
     webPort: Number(env.WEB_PORT || 8080),
     // Faqat lokal ishlab chiqish: brauzerda Telegram'siz ochish. Serverda BERILMAYDI.

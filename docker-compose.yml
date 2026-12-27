@@ -1,6 +1,6 @@
-# Alohida compose loyiha: /opt/vocab-bot da `docker compose up -d`.
-# Bot — long polling. Mini App (8080) tashqariga port ochmaydi: Lunch Splitter'ning
-# Caddy'si uni umumiy tarmoq orqali `vocab-bot:8080` deb topadi (vocab.tradenet.uz).
+# Alohida compose loyiha: ~/services/vocab-bot da `docker compose up -d`.
+# Bot — long polling. Mini App (8080) tashqariga port ochmaydi: serverdagi umumiy
+# Caddy uni `app_net` tarmog'i orqali `vocab-bot:8080` deb topadi (vocab.tripster-tour.uz).
 name: vocab-bot
 
 services:
@@ -35,4 +35,4 @@ services:
 networks:
   caddy:
     external: true
-    name: lunch-splitter-prod_default
+    name: app_net

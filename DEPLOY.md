@@ -35,14 +35,6 @@ ssh -p <SSH_PORT> <USER>@<SERVER_IP>
 cd ~/services
 git clone https://github.com/SparrowRix/sozyod-bot.git vocab-bot && cd vocab-bot
 
-# docker-compose.yml dagi tarmoq nomini shu serverga moslash (fayl git'ga qo'shilmaydi)
-cat > docker-compose.override.yml <<'Y'
-networks:
-  caddy:
-    name: app_net
-Y
-echo docker-compose.override.yml >> .git/info/exclude
-
 # Sozlamalar: BOT_TOKEN va ADMIN_IDS ni nano'da yozing (echo bilan emas — tarixda qoladi)
 cp .env.example .env && chmod 600 .env && nano .env
 
@@ -122,7 +114,7 @@ docker compose up -d --build
 docker compose logs --tail 20 < /dev/null
 ```
 
-`.env`, `data/` va `docker-compose.override.yml` git'da yo'q — `git pull` ularga tegmaydi.
+`.env` va `data/` git'da yo'q — `git pull` ularga tegmaydi.
 Baza sxemasidagi yangi ustunlar bot ishga tushganda avtomatik qo'shiladi.
 
 ## 6. Boshqa serverga ko'chirish
