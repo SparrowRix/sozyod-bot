@@ -1,5 +1,6 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import http from 'node:http';
 import { openDb } from '../src/db.js';
 import * as repo from '../src/repo.js';
 import { createWebServer } from '../src/web.js';
@@ -54,6 +55,33 @@ test('API: statik fayllar va path traversal', async () => {
   assert.equal((await fetch(base + '/app.js')).status, 200);
   assert.equal((await fetch(base + '/..%2fpackage.json')).status, 404);
   assert.equal((await fetch(base + '/healthz')).status, 200);
+});
+
+test('server: noto\'g\'ri manzil serverni to\'xtatmaydi', async () => {
+  const { port } = server.address();
+  const status = (path) =>
+    new Promise((resolve, reject) => {
+      http.get({ host: '127.0.0.1', port, path }, (res) => {
+        res.resume();
+        resolve(res.statusCode);
+      }).on('error', reject);
+    });
+  assert.equal(await status('//'), 404);
+  assert.equal(await status('///'), 404);
+  assert.equal(await status('/%'), 400);
+  assert.equal(await status(':x'), 400);
+  assert.equal(await status('/healthz'), 200);
+});
+
+test('API: takroriy javob so\'zni ikkinchi marta surmaydi', async () => {
+  await call('POST', '/api/cards', { text: 'sun - quyosh' }, 30);
+  const { id } = (await call('GET', '/api/review', null, 30)).data.questions[0];
+  const answer = { cardId: id, mode: 'card', known: true };
+  const first = (await call('POST', '/api/answer', answer, 30)).data;
+  const again = (await call('POST', '/api/answer', answer, 30)).data;
+  assert.equal(first.box, 1);
+  assert.deepEqual(again, first);
+  assert.equal((await call('GET', '/api/state', null, 30)).data.stats.all.n, 1);
 });
 
 test('API: to\'liq oqim — qo\'shish, takrorlash, javob, statistika', async () => {

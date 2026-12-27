@@ -271,7 +271,14 @@ function serveStatic(req, res, url) {
 export function createWebServer(db, config, opts = {}) {
   const api = createApi(db, config, opts);
   return http.createServer((req, res) => {
-    const url = new URL(req.url, 'http://localhost');
+    // req.url tashqaridan keladi: `//` kabi manzilda URL xato tashlaydi, ushlanmasa butun jarayon to'xtaydi.
+    let url;
+    try {
+      url = new URL('http://localhost' + req.url);
+    } catch {
+      res.writeHead(400).end();
+      return;
+    }
     if (url.pathname === '/healthz') return send(res, 200, { ok: true });
     if (url.pathname.startsWith('/api/')) return api(req, res, url);
     try {

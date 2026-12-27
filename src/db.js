@@ -71,6 +71,8 @@ export function openDb(file) {
   if (file !== ':memory:') {
     db.exec('PRAGMA journal_mode = WAL; PRAGMA synchronous = NORMAL; PRAGMA busy_timeout = 5000;');
   }
+  // SQLite'ning lower() va LIKE'i faqat lotin harflarini biladi; kirillcha uchun o'zimizniki.
+  db.function('ulower', { deterministic: true }, (s) => (s === null ? null : String(s).toLowerCase()));
   db.exec(SCHEMA);
   migrate(db);
   return db;

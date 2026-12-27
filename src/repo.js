@@ -102,7 +102,7 @@ export function deleteCards(db, userId, text) {
   const t = String(text).trim();
   return Number(
     db
-      .prepare('DELETE FROM cards WHERE user_id = ? AND (lower(word) = lower(?) OR lower(translation) = lower(?))')
+      .prepare('DELETE FROM cards WHERE user_id = ? AND (ulower(word) = ulower(?) OR ulower(translation) = ulower(?))')
       .run(userId, t, t).changes,
   );
 }
@@ -113,8 +113,8 @@ export function deleteCardById(db, userId, cardId) {
 
 /** Qidiruv bilan ro'yxat (so'z yoki tarjima bo'yicha). */
 export function searchCards(db, userId, q = '', offset = 0, limit = 50) {
-  const like = `%${String(q).trim().replace(/[\\%_]/g, (m) => '\\' + m)}%`;
-  const where = "user_id = ? AND (word LIKE ? ESCAPE '\\' OR translation LIKE ? ESCAPE '\\')";
+  const like = `%${String(q).trim().toLowerCase().replace(/[\\%_]/g, (m) => '\\' + m)}%`;
+  const where = "user_id = ? AND (ulower(word) LIKE ? ESCAPE '\\' OR ulower(translation) LIKE ? ESCAPE '\\')";
   const total = db.prepare(`SELECT COUNT(*) n FROM cards WHERE ${where}`).get(userId, like, like).n;
   const items = db
     .prepare(`SELECT * FROM cards WHERE ${where} ORDER BY created_at DESC, id DESC LIMIT ? OFFSET ?`)
@@ -181,10 +181,14 @@ export function distractors(db, userId, card, n = 3) {
 /**
  * Javobni yozib qo'yish.
  * practice=true — shu sessiyadagi qayta mashq: jadval o'zgarmaydi, faqat log.
+ * Vaqti hali kelmagan so'zga javob — takroriy so'rov (tarmoq uzilib, qayta yuborilgan yoki
+ * chat va Mini App'da bir vaqtda): hech narsa yozilmaydi, joriy holat qaytadi.
  * @returns {{box:number, dueAt:number}|null}
  */
 export function recordAnswer(db, userId, card, correct, mode, now = Date.now(), { practice = false } = {}) {
   return tx(db, () => {
+    const cur = getCard(db, userId, card.id);
+    if (!practice && cur && cur.box !== NEW_BOX && cur.due_at > now) return { box: cur.box, dueAt: cur.due_at };
     db.prepare('INSERT INTO reviews (user_id, card_id, at, correct, mode) VALUES (?, ?, ?, ?, ?)').run(
       userId,
       card.id,
@@ -199,7 +203,6 @@ export function recordAnswer(db, userId, card, correct, mode, now = Date.now(), 
       db.prepare('UPDATE users SET streak = ?, last_study_date = ? WHERE id = ?').run(streak, today, userId);
     }
     if (practice) return null;
-    const cur = getCard(db, userId, card.id);
     if (!cur) return null; // o'chirilgan bo'lishi mumkin
     if (cur.box === NEW_BOX) {
       const count = user.new_date === today ? user.new_count + 1 : 1;
@@ -278,7 +281,7 @@ export function getDeck(db, deckId) {
 }
 
 export function findDeckByName(db, name) {
-  return db.prepare('SELECT * FROM decks WHERE lower(name) = lower(?)').get(String(name).trim());
+  return db.prepare('SELECT * FROM decks WHERE ulower(name) = ulower(?)').get(String(name).trim());
 }
 
 /** Obuna: to'plam so'zlari foydalanuvchining so'zlariga yangi sifatida qo'shiladi. */

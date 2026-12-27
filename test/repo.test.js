@@ -26,6 +26,17 @@ test('so\'z qo\'shish: dublikatlar o\'tkazib yuboriladi', () => {
   assert.equal(repo.countCards(db, U.id), 2);
 });
 
+test('kirillcha: o\'chirish, qidiruv va to\'plam nomi katta-kichik harfga bog\'liq emas', () => {
+  const db = setup();
+  repo.addCards(db, U.id, [{ word: 'Олма', translation: 'Яблоко' }, { word: 'китоб', translation: 'книга' }], null, T);
+  assert.equal(repo.searchCards(db, U.id, 'ОЛМ').total, 1);
+  assert.equal(repo.searchCards(db, U.id, 'ябл').total, 1);
+  assert.equal(repo.deleteCards(db, U.id, 'олма'), 1);
+  assert.equal(repo.deleteCards(db, U.id, 'КНИГА'), 1);
+  repo.upsertDeck(db, { name: 'Ранглар', pairs: [{ word: 'red', translation: 'qizil' }] }, T);
+  assert.equal(repo.findDeckByName(db, 'ранглар')?.name, 'Ранглар');
+});
+
 test('yangi so\'zlar limiti va javobni qayd qilish', () => {
   const db = setup();
   repo.updateUser(db, U.id, { new_per_day: 2 });
