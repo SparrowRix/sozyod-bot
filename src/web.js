@@ -1,4 +1,5 @@
 // Mini App: statik fayllar (web/) va JSON API. Qo'shimcha kutubxonasiz (node:http).
+import crypto from 'node:crypto';
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -238,6 +239,18 @@ function send(res, status, obj) {
   res.end(body);
 }
 
+/**
+ * index.html: app.js va style.css manziliga fayl mazmunining xeshi qo'shiladi (app.js?v=…).
+ * Cloudflare .js/.css uchun `no-cache` ni 4 soatlik keshga almashtiradi — xeshsiz telefonda
+ * yangilanishdan keyin ham eski app.js qolib, yangi API bilan mos kelmaydi.
+ */
+function indexHtml() {
+  return fs.readFileSync(path.join(WEB_DIR, 'index.html'), 'utf8').replace(/(src|href)="(app\.js|style\.css)"/g, (_, attr, name) => {
+    const v = crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB_DIR, name))).digest('hex').slice(0, 12);
+    return `${attr}="${name}?v=${v}"`;
+  });
+}
+
 function serveStatic(req, res, url) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     res.writeHead(405).end();
@@ -248,6 +261,12 @@ function serveStatic(req, res, url) {
   const file = path.resolve(WEB_DIR, '.' + rel);
   if (!file.startsWith(WEB_DIR + path.sep) || !TYPES[path.extname(file)] || !fs.existsSync(file)) {
     res.writeHead(404, { 'Content-Type': 'text/plain' }).end('not found');
+    return;
+  }
+  if (rel === '/index.html') {
+    // Last-Modified yo'q: index.html o'zgarmay, faqat app.js yangilansa ham sahifa qayta olinishi kerak.
+    res.writeHead(200, { 'Content-Type': TYPES['.html'], 'Cache-Control': 'no-cache', 'X-Content-Type-Options': 'nosniff' });
+    res.end(req.method === 'HEAD' ? undefined : indexHtml());
     return;
   }
   // no-cache + Last-Modified: brauzer har safar tekshiradi (304), yangilanish darhol yetadi.

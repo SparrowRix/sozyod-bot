@@ -57,6 +57,19 @@ test('API: statik fayllar va path traversal', async () => {
   assert.equal((await fetch(base + '/healthz')).status, 200);
 });
 
+test('statik: index.html app.js va style.css ni mazmun xeshi bilan chaqiradi, 304 bermaydi', async () => {
+  const future = new Date(Date.now() + DAY_MS).toUTCString();
+  const r = await fetch(base + '/', { headers: { 'If-Modified-Since': future } });
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get('last-modified'), null);
+  const html = await r.text();
+  for (const name of ['app.js', 'style.css']) {
+    const url = html.match(new RegExp(`"(${name.replace('.', '\\.')}\\?v=[0-9a-f]{12})"`))?.[1];
+    assert.ok(url, name);
+    assert.equal((await fetch(`${base}/${url}`)).status, 200);
+  }
+});
+
 test('server: noto\'g\'ri manzil serverni to\'xtatmaydi', async () => {
   const { port } = server.address();
   const status = (path) =>
