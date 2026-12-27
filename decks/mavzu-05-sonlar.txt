@@ -1,0 +1,33 @@
+# Sonlar
+## Numbers
+#@ topic A1
+zero - nol
+one - bir
+two - ikki
+three - uch
+four - to'rt
+five - besh
+six - olti
+seven - yetti
+eight - sakkiz
+nine - to'qqiz
+ten - o'n
+eleven - o'n bir
+twelve - o'n ikki
+thirteen - o'n uch
+fifteen - o'n besh
+twenty - yigirma
+thirty - o'ttiz
+forty - qirq
+fifty - ellik
+sixty - oltmish
+seventy - yetmish
+eighty - sakson
+ninety - to'qson
+hundred - yuz (son)
+thousand - ming
+million - million
+first - birinchi
+second - ikkinchi
+third - uchinchi
+half - yarim

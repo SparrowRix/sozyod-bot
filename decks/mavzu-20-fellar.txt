@@ -1,0 +1,35 @@
+# Kundalik fe'llar
+## Everyday verbs
+#@ topic A1
+wake up - uyg'onmoq
+get up - o'rnidan turmoq
+sleep - uxlamoq
+eat - yemoq
+drink - ichmoq
+go - bormoq, ketmoq
+come - kelmoq
+walk - piyoda yurmoq
+run - yugurmoq
+sit - o'tirmoq
+stand - tik turmoq
+open - ochmoq
+close - yopmoq
+give - bermoq
+take - olmoq, olib ketmoq
+buy - sotib olmoq
+sell - sotmoq
+see - ko'rmoq
+hear - eshitmoq
+speak - gapirmoq, so'zlamoq
+ask - so'ramoq
+answer - javob bermoq
+help - yordam bermoq
+work - ishlamoq
+play - o'ynamoq
+think - o'ylamoq
+know - bilmoq, tanimoq
+understand - tushunmoq
+want - xohlamoq, istamoq
+love - sevmoq
+laugh - kulmoq
+cry - yig'lamoq

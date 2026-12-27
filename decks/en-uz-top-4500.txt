@@ -1,5 +1,6 @@
 # English 4001–4500
 ## Eng ko'p ishlatiladigan so'zlar 4001–4500 (yuqori daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 dynamics - dinamika
 elephant - fil

@@ -1,0 +1,20 @@
+# Ranglar
+## Colours
+#@ topic A1
+red - qizil
+blue - ko'k
+green - yashil
+yellow - sariq
+black - qora
+white - oq
+orange - to'q sariq
+brown - jigarrang
+pink - pushti
+purple - binafsharang
+gray - kulrang
+gold - tilla rang
+silver - kumush rang
+light blue - havorang
+dark - to'q
+light - och
+colorful - rang-barang

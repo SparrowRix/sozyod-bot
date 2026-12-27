@@ -1,0 +1,26 @@
+# Oila
+## Family
+#@ topic A1
+family - oila
+mother - ona
+father - ota
+parents - ota-ona
+brother - aka, uka
+sister - opa, singil
+son - o'g'il
+daughter - qiz (farzand)
+child - bola
+baby - chaqaloq
+grandmother - buvi
+grandfather - bobo
+grandson - nabira (o'g'il)
+granddaughter - nabira (qiz)
+uncle - amaki, tog'a
+aunt - xola, amma
+cousin - amakivachcha, xolavachcha
+nephew - jiyan (o'g'il)
+niece - jiyan (qiz)
+husband - er (turmush o'rtog'i)
+wife - xotin, rafiqa
+relative - qarindosh
+twin - egizak

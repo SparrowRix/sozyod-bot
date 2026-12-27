@@ -63,14 +63,23 @@ export function parseLines(text) {
 
 /**
  * To'plam fayli: birinchi "# Nomi" qatori — nom, "## tavsif" — tavsif (ixtiyoriy).
+ * "#@ topic A1" — bo'lim (topic — mavzu, freq — ko'p ishlatiladigan) va daraja (ixtiyoriy).
  * CSV ham qabul qilinadi: "word,translation" (vergul faqat birinchisi ajratadi).
  */
 export function parseDeckFile(text, fallbackName) {
   let name = null;
   let description = '';
+  let category = null;
+  let level = null;
   const lines = [];
   for (const raw of String(text).replace(/^\uFEFF/, '').split(/\r?\n/)) {
     const line = raw.trim();
+    const meta = line.match(/^#@\s*(topic|freq)(?:\s+(A1|A2|B1|B2|C1|C2))?$/);
+    if (meta) {
+      category = meta[1];
+      level = meta[2] ?? null;
+      continue;
+    }
     if (line.startsWith('## ')) {
       if (!description) description = line.slice(3).trim();
       continue;
@@ -98,9 +107,10 @@ export function parseDeckFile(text, fallbackName) {
     if (p) pairs.push(p);
     else bad.push(line);
   }
-  return { name: name || fallbackName, description, pairs, bad };
+  return { name: name || fallbackName, description, category, level, pairs, bad };
 }
 
+/** Faqat ikki tomondagi juft qo'shtirnoq olinadi: «tog'», «bog'» oxiridagi belgi so'zning o'ziniki. */
 function clean(s) {
-  return s.replace(/\s+/g, ' ').replace(/^["']|["']$/g, '').trim();
+  return s.replace(/\s+/g, ' ').trim().replace(/^(["'])(.*)\1$/, '$2').trim();
 }

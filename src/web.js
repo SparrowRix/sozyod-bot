@@ -301,7 +301,7 @@ export function createApi(db, config, opts = {}) {
     // Vazifalar (faqat ustoz guruhida)
     ['GET', /^\/api\/watch\/groups\/(\d+)\/decks$/, (u, _b, m) => {
       const g = ownClass(u, m[1]);
-      return { decks: repo.listDecks(db, u.id).map((d) => ({ id: d.id, name: d.name, words: d.words, used: assign.usedFromDeck(db, g.id, d.id) })) };
+      return { decks: repo.listDecks(db, u.id).map((d) => ({ id: d.id, name: d.name, category: d.category, level: d.level, words: d.words, used: assign.usedFromDeck(db, g.id, d.id) })) };
     }],
 
     ['GET', /^\/api\/watch\/groups\/(\d+)\/decks\/(\d+)$/, (u, _b, m, url) => {

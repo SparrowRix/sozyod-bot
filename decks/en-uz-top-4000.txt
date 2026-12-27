@@ -1,5 +1,6 @@
 # English 3501–4000
 ## Eng ko'p ishlatiladigan so'zlar 3501–4000 (yuqori daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 victor - g'olib
 vintage - eski uslubdagi, vintaj

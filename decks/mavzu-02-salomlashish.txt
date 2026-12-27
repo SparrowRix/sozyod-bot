@@ -1,0 +1,23 @@
+# Salomlashish va muomala
+## Greetings and polite words
+#@ topic A1
+hello - salom
+good morning - xayrli tong
+good afternoon - xayrli kun
+good evening - xayrli kech
+good night - xayrli tun
+goodbye - xayr
+see you later - keyinroq ko'rishguncha
+thank you - rahmat
+you're welcome - arzimaydi
+please - iltimos
+sorry - kechirasiz (uzr)
+excuse me - kechirasiz (murojaat)
+yes - ha
+no - yo'q, hech
+welcome - xush kelibsiz
+how are you - qalaysiz
+I'm fine - yaxshiman
+nice to meet you - tanishganimdan xursandman
+congratulations - tabriklayman, tabrik
+good luck - omad

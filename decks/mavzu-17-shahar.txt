@@ -1,0 +1,34 @@
+# Shahar va joylar
+## City and places
+#@ topic A2
+city - shahar
+village - qishloq
+street - ko'cha
+road - yo'l
+square - maydon
+bridge - ko'prik
+building - bino
+shop - do'kon
+market - bozor
+supermarket - supermarket
+bank - bank
+post office - pochta
+hospital - kasalxona, shifoxona
+pharmacy - dorixona
+police station - politsiya bo'limi
+restaurant - restoran
+cafe - kafe
+hotel - mehmonxona
+museum - muzey
+theater - teatr
+cinema - kinoteatr
+park - istirohat bog'i
+zoo - hayvonot bog'i
+stadium - stadion
+mosque - masjid
+university - universitet
+factory - zavod, fabrika
+office - ofis, idora
+bus stop - avtobus bekati
+train station - temir yo'l vokzali
+airport - aeroport

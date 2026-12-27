@@ -1,5 +1,6 @@
 # English 0001–0500
 ## Eng ko'p ishlatiladigan so'zlar 1–500 (boshlang'ich daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 to - -ga, tomon, -gacha
 and - va

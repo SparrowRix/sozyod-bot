@@ -1,5 +1,6 @@
 # English 4501–5000
 ## Eng ko'p ishlatiladigan so'zlar 4501–5000 (yuqori daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 minus - minus, ayirish
 nude - yalang'och

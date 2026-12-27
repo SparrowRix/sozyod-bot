@@ -1,0 +1,32 @@
+# Kiyim-kechak
+## Clothes
+#@ topic A1
+clothes - kiyim, kiyim-kechak
+shirt - ko'ylak (erkaklar)
+T-shirt - futbolka
+dress - ko'ylak (ayollar)
+skirt - yubka
+trousers - shim
+jeans - jinsi shim
+shorts - shortik
+jacket - kurtka, kamzul
+coat - palto
+sweater - sviter
+suit - kostyum
+tie - galstuk
+belt - kamar
+hat - shlyapa, bosh kiyim
+cap - kepka
+scarf - sharf
+gloves - qo'lqop
+socks - paypoq
+shoes - tufli, oyoq kiyim
+boots - etik
+sneakers - krossovka
+slippers - shippak
+pocket - cho'ntak
+button - tugma
+glasses - ko'zoynak
+watch - qo'l soati
+ring - uzuk
+umbrella - soyabon

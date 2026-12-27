@@ -1,0 +1,35 @@
+# Sifatlar
+## Adjectives
+#@ topic A1
+big - katta
+small - kichik
+long - uzun, uzoq
+short - qisqa, past bo'yli
+tall - baland bo'yli, baland
+high - baland, yuqori
+low - past
+new - yangi
+old - eski, qari
+young - yosh
+good - yaxshi
+bad - yomon
+beautiful - chiroyli, go'zal
+ugly - xunuk, badbashara
+clean - toza
+dirty - iflos, kir
+easy - oson
+difficult - qiyin
+fast - tez
+slow - sekin
+strong - kuchli
+weak - kuchsiz, zaif
+heavy - og'ir
+rich - boy
+poor - kambag'al
+cheap - arzon
+expensive - qimmat
+full - to'la
+empty - bo'sh
+sweet - shirin
+sour - nordon
+bitter - achchiq (taxir)

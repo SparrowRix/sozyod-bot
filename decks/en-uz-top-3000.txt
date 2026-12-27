@@ -1,5 +1,6 @@
 # English 2501–3000
 ## Eng ko'p ishlatiladigan so'zlar 2501–3000 (yuqori daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 annoying - jonga tegadigan, zerikarli
 bid - taklif (narx); taklif qilmoq

@@ -1,0 +1,38 @@
+# Hayvonlar
+## Animals
+#@ topic A1
+animal - hayvon
+cat - mushuk
+dog - it
+horse - ot
+cow - sigir
+sheep - qo'y
+goat - echki
+donkey - eshak
+camel - tuya
+rabbit - quyon
+mouse - sichqon
+chicken - tovuq, jo'ja
+rooster - xo'roz
+duck - o'rdak
+goose - g'oz
+turkey - kurka
+bird - qush
+fish - baliq
+lion - sher, arslon
+tiger - yo'lbars
+bear - ayiq
+wolf - bo'ri
+fox - tulki
+monkey - maymun
+elephant - fil
+giraffe - jirafa
+deer - bug'u, kiyik
+snake - ilon
+frog - qurbaqa
+turtle - toshbaqa
+bee - ari
+ant - chumoli
+butterfly - kapalak
+fly - pashsha
+spider - o'rgimchak

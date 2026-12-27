@@ -1,0 +1,29 @@
+# Transport va yo'l
+## Transport
+#@ topic A2
+car - mashina, avtomobil
+bus - avtobus
+minibus - mikroavtobus
+taxi - taksi
+train - poyezd
+subway - metro, yer osti yo'li
+tram - tramvay
+truck - yuk mashinasi
+bicycle - velosiped
+motorcycle - mototsikl
+plane - samolyot
+helicopter - vertolyot
+ship - kema
+boat - qayiq
+ambulance - tez yordam mashinasi
+wheel - g'ildirak
+engine - dvigatel, motor
+ticket - chipta, bilet
+passenger - yo'lovchi
+traffic light - svetofor
+traffic jam - tirbandlik
+left - chap
+right - o'ng
+straight - to'g'riga
+drive - haydamoq
+stop - to'xtamoq

@@ -1,5 +1,6 @@
 # English 3001–3500
 ## Eng ko'p ishlatiladigan so'zlar 3001–3500 (yuqori daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 filter - filtr; filtrlamoq
 galaxy - galaktika
@@ -452,7 +453,7 @@ basement - yerto'la
 bias - tarafkashlik, g'arazlilik
 cancel - bekor qilmoq
 carpet - gilam
-ceiling - ship
+ceiling - shift
 cherry - olcha, gilos
 chill - salqinlik; sovutmoq, dam olmoq
 classification - tasnif

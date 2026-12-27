@@ -1,0 +1,34 @@
+# Kasblar
+## Jobs
+#@ topic A2
+job - ish, kasb
+doctor - shifokor, doktor
+nurse - hamshira
+dentist - tish shifokori
+teacher - o'qituvchi
+engineer - muhandis
+driver - haydovchi
+pilot - uchuvchi
+cook - oshpaz
+baker - novvoy
+waiter - ofitsiant
+seller - sotuvchi
+farmer - fermer, dehqon
+builder - quruvchi
+tailor - tikuvchi
+hairdresser - sartarosh
+police officer - politsiyachi
+firefighter - o't o'chiruvchi
+soldier - askar
+lawyer - advokat, yurist
+judge - sudya
+accountant - hisobchi
+manager - menejer, boshqaruvchi
+programmer - dasturchi
+scientist - olim
+writer - yozuvchi
+journalist - jurnalist
+artist - rassom, san'atkor
+singer - qo'shiqchi
+actor - aktyor
+translator - tarjimon

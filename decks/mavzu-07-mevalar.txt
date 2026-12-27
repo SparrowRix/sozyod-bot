@@ -1,0 +1,28 @@
+# Mevalar
+## Fruits
+#@ topic A1
+apple - olma
+pear - nok
+grape - uzum
+peach - shaftoli
+apricot - o'rik
+cherry - olcha, gilos
+plum - olxo'ri
+strawberry - qulupnay
+raspberry - malina
+watermelon - tarvuz
+melon - qovun
+pomegranate - anor
+fig - anjir
+quince - behi
+persimmon - xurmo (meva)
+date - xurmo (quritilgan)
+lemon - limon
+orange - apelsin
+tangerine - mandarin
+banana - banan
+pineapple - ananas
+mango - mango
+kiwi - kivi
+mulberry - tut
+fruit - meva

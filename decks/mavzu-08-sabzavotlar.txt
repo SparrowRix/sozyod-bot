@@ -1,0 +1,26 @@
+# Sabzavotlar
+## Vegetables
+#@ topic A1
+potato - kartoshka
+tomato - pomidor
+cucumber - bodring
+onion - piyoz
+carrot - sabzi
+cabbage - karam
+garlic - sarimsoq
+pepper - qalampir
+eggplant - baqlajon
+pumpkin - qovoq
+zucchini - qovoqcha
+radish - rediska
+turnip - sholg'om
+beet - lavlagi
+corn - makkajo'xori
+bean - loviya, dukkak
+pea - no'xat
+lettuce - salat bargi
+spinach - ismaloq
+dill - shivit
+parsley - petrushka
+mushroom - qo'ziqorin
+vegetable - sabzavot

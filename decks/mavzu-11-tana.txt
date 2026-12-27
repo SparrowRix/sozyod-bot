@@ -1,0 +1,33 @@
+# Tana a'zolari
+## Parts of the body
+#@ topic A1
+body - tana
+head - bosh
+hair - soch
+face - yuz (bet)
+eye - ko'z
+ear - quloq
+nose - burun
+mouth - og'iz
+tooth - tish
+tongue - til (a'zo)
+lip - lab
+neck - bo'yin
+shoulder - yelka
+arm - qo'l (yelkadan)
+hand - qo'l (kaft)
+elbow - tirsak
+finger - barmoq
+nail - tirnoq
+chest - ko'krak
+back - orqa, bel
+stomach - oshqozon, qorin
+leg - oyoq (son bilan)
+knee - tizza
+foot - oyoq (panja)
+toe - oyoq barmog'i
+skin - teri
+bone - suyak
+heart - yurak
+blood - qon
+brain - miya

@@ -1,0 +1,35 @@
+# Ob-havo va tabiat
+## Weather and nature
+#@ topic A1
+weather - ob-havo
+sun - quyosh
+moon - oy (osmonda)
+star - yulduz
+sky - osmon
+cloud - bulut
+rain - yomg'ir
+snow - qor
+wind - shamol
+storm - bo'ron
+fog - tuman
+ice - muz
+hot - issiq, qaynoq
+warm - iliq
+cold - sovuq
+cool - salqin
+mountain - tog'
+river - daryo
+lake - ko'l
+sea - dengiz
+desert - cho'l, sahro
+forest - o'rmon
+field - dala, soha
+island - orol
+tree - daraxt
+flower - gul
+grass - o't, maysa
+leaf - barg
+stone - tosh
+sand - qum
+earth - Yer, tuproq
+air - havo

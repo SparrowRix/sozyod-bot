@@ -268,7 +268,7 @@ export function createBot(db, config, opts = {}) {
     const kb = new InlineKeyboard();
     const lines = decks.map((d) => {
       kb.text(`${d.subscribed ? '➖' : '➕'} ${d.name}`, `d:${d.subscribed ? 'u' : 's'}:${d.id}`).row();
-      return `${d.subscribed ? '✅' : '▫️'} <b>${esc(d.name)}</b> — ${d.words} so'z${d.description ? `\n   <i>${esc(d.description)}</i>` : ''}`;
+      return `${d.subscribed ? '✅' : '▫️'} <b>${esc(d.name)}</b> — ${d.level ? `${d.level}, ` : ''}${d.words} so'z${d.description && decks.length <= 15 ? `\n   <i>${esc(d.description)}</i>` : ''}`;
     });
     return {
       text: `📦 Tayyor to'plamlar\n\n${lines.join('\n')}\n\n➕ — qo'shish, ➖ — olib tashlash (o'rganilayotgan so'zlar qoladi).`,

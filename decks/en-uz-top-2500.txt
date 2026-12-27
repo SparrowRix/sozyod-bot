@@ -1,5 +1,6 @@
 # English 2001–2500
 ## Eng ko'p ishlatiladigan so'zlar 2001–2500 (o'rta daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 roof - tom
 shame - uyat, sharmandalik, afsus

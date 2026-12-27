@@ -1,0 +1,20 @@
+# Savol so'zlari
+## Question words
+#@ topic A1
+what - nima, qanday
+who - kim
+where - qayerda, qayerga
+when - qachon
+why - nega, nima uchun
+how - qanday, qanday qilib
+which - qaysi
+whose - kimning
+whom - kimni, kimga
+how much - qancha (sanalmaydigan)
+how many - nechta
+how old - necha yoshda
+how long - qancha vaqt
+how often - qanchalik tez-tez
+how far - qancha uzoqlikda
+what time - soat nechada
+what kind - qanaqa turdagi

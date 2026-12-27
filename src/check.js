@@ -36,8 +36,13 @@ export function levenshtein(a, b) {
   return prev[b.length];
 }
 
-/** Tarjimalar bir xilmi (variantlar tartibi ahamiyatsiz). */
+/**
+ * Tarjimalar bir xilmi (variantlar tartibi ahamiyatsiz).
+ * Ikkalasida ham qavs ichida izoh bo'lib, ular farq qilsa — bir xil emas: «qo'l (kaft)» va «qo'l (yelkadan)».
+ */
 export function sameTranslation(a, b) {
+  const notes = (t) => (String(t).match(/\([^)]*\)/g) ?? []).join(' ').toLowerCase();
+  if (notes(a) && notes(b) && notes(a) !== notes(b)) return false;
   const key = (t) => variants(t).sort().join('|');
   return key(a) === key(b);
 }

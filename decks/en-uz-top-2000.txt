@@ -1,5 +1,6 @@
 # English 1501–2000
 ## Eng ko'p ishlatiladigan so'zlar 1501–2000 (o'rta daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 valley - vodiy
 willing - tayyor, rozi

@@ -1,0 +1,35 @@
+# Ovqat va ichimliklar
+## Food and drinks
+#@ topic A1
+food - ovqat, oziq-ovqat
+bread - non
+rice - guruch, sholi
+meat - go'sht
+beef - mol go'shti
+chicken - tovuq go'shti
+fish - baliq
+egg - tuxum
+cheese - pishloq
+butter - sariyog'
+milk - sut
+yogurt - yogurt
+soup - sho'rva, suyuq ovqat
+salad - salat
+salt - tuz
+sugar - shakar
+honey - asal
+oil - yog'
+flour - un
+pasta - makaron
+cake - tort, pirog
+cookie - pechenye
+ice cream - muzqaymoq
+candy - konfet, shirinlik
+nut - yong'oq
+water - suv
+tea - choy
+coffee - qahva
+juice - sharbat
+breakfast - nonushta
+lunch - tushlik
+dinner - kechki ovqat

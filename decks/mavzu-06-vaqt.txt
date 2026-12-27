@@ -1,0 +1,39 @@
+# Vaqt, kun va oylar
+## Time, days and months
+#@ topic A1
+monday - dushanba
+tuesday - seshanba
+wednesday - chorshanba
+thursday - payshanba
+friday - juma
+saturday - shanba
+sunday - yakshanba
+january - yanvar
+february - fevral
+March - mart
+april - aprel
+May - may
+june - iyun
+july - iyul
+august - avgust
+September - sentabr
+October - oktabr
+november - noyabr
+december - dekabr
+spring - bahor
+summer - yoz
+autumn - kuz
+winter - qish
+second - soniya
+minute - daqiqa, minut
+hour - soat
+day - kun
+week - hafta
+month - oy
+year - yil
+today - bugun
+tomorrow - ertaga
+yesterday - kecha
+morning - ertalab, tong
+evening - kechqurun, oqshom
+night - tun, kecha

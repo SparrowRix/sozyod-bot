@@ -527,6 +527,10 @@
 
   // ---------------- To'plamlar ----------------
 
+  const DECK_TABS = { topic: 'Mavzular', freq: "Ko'p ishlatiladigan", other: 'Boshqalar' };
+  const deckCat = (d) => (DECK_TABS[d.category] ? d.category : 'other');
+  let deckTab = 'topic';
+
   async function renderDecks() {
     $app.innerHTML = `<h1>To'plamlar</h1><div id="deckList"><div class="loading">Yuklanmoqda…</div></div>`;
     let r;
@@ -540,13 +544,24 @@
       box.innerHTML = `<div class="empty">Hozircha tayyor to'plam yo'q.${state?.user.isAdmin ? '<br>Admin: botga .txt fayl yuboring.' : ''}</div>`;
       return;
     }
-    box.innerHTML = `<div class="list">${r.decks
-      .map((d) => `<div class="item deck" data-id="${d.id}">
+    const cats = Object.keys(DECK_TABS).filter((k) => r.decks.some((d) => deckCat(d) === k));
+    if (!cats.includes(deckTab)) deckTab = cats[0];
+    box.innerHTML = `${cats.length > 1 ? `<div class="seg" id="deckTabs" style="margin-bottom:12px">${cats
+      .map((k) => `<button data-v="${k}" class="${k === deckTab ? 'on' : ''}">${DECK_TABS[k]}</button>`).join('')}</div>` : ''}<div class="list">${r.decks
+      .filter((d) => deckCat(d) === deckTab)
+      .map((d) => `<div class="item deck" data-id="${d.id}" data-words="${d.words}">
         <div class="grow"><div class="w">${esc(d.name)}</div>
-        <div class="t">${d.words} so'z${d.description ? ` · ${esc(d.description)}` : ''}</div></div>
+        <div class="t">${d.level ? `${d.level} · ` : ''}${d.words} so'z${d.description ? ` · ${esc(d.description)}` : ''}</div></div>
         <button class="toggle ${d.subscribed ? 'on' : ''}">${d.subscribed ? '✓ Qo\'shilgan' : '+ Qo\'shish'}</button></div>`)
       .join('')}</div>
       <p class="muted" style="margin:10px 4px">To'plamni olib tashlasangiz, hali boshlanmagan so'zlari o'chadi, o'rganilayotganlari qoladi.</p>`;
+    box.querySelector('#deckTabs')?.addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b || b.dataset.v === deckTab) return;
+      tap();
+      deckTab = b.dataset.v;
+      renderDecks();
+    });
     for (const b of box.querySelectorAll('.toggle')) {
       b.addEventListener('click', async () => {
         const row = b.closest('.deck');
@@ -554,7 +569,7 @@
         if (on && !(await confirmDialog("To'plam olib tashlansinmi?"))) return;
         try {
           const res = await api('POST', `/api/decks/${row.dataset.id}/${on ? 'unsubscribe' : 'subscribe'}`);
-          toast(on ? `${res.removed} ta yangi so'z olib tashlandi` : `${res.added} ta so'z qo'shildi`);
+          toast(on ? `${res.removed} ta yangi so'z olib tashlandi` : `${res.added} ta yangi so'z qo'shildi${row.dataset.words > res.added ? `, ${row.dataset.words - res.added} tasi bor edi` : ''}`);
           haptic('success');
           renderDecks();
         } catch (e) {
@@ -847,7 +862,8 @@
     const f = { source: decks.length ? 'deck' : 'list', deckId: decks[0]?.id, count: 20, titled: false };
     $app.innerHTML = `${subHead('Yangi vazifa')}
       <div class="card form"><div class="seg" id="aSource"><button data-v="deck">To'plamdan</button><button data-v="list">O'z ro'yxatim</button></div>
-        <div id="aDeck" class="form">${decks.length ? `<label>To'plam<select id="aDeckId">${decks.map((d) => `<option value="${d.id}">${esc(d.name)}</option>`).join('')}</select></label>
+        <div id="aDeck" class="form">${decks.length ? `<label>To'plam<select id="aDeckId">${Object.entries(DECK_TABS).map(([k, label]) => [label, decks.filter((d) => deckCat(d) === k)]).filter(([, l]) => l.length)
+            .map(([label, l]) => `<optgroup label="${label}">${l.map((d) => `<option value="${d.id}">${esc(d.name)}${d.level ? ` (${d.level})` : ''}</option>`).join('')}</optgroup>`).join('')}</select></label>
           <div class="seg" id="aCount">${[10, 20, 30, 50].map((n) => `<button data-v="${n}">${n} ta</button>`).join('')}</div>
           <div class="muted" id="aPreview"></div>` : `<div class="muted">Tayyor to'plam qolmagan. O'z ro'yxatingizni yozing.</div>`}</div>
         <label id="aList">So'zlar, har qatorda bittadan<textarea id="aText" rows="7" placeholder="apple - olma&#10;bread - non"></textarea></label></div>

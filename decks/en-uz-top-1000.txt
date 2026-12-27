@@ -1,5 +1,6 @@
 # English 0501–1000
 ## Eng ko'p ishlatiladigan so'zlar 501–1000 (boshlang'ich daraja)
+#@ freq
 # Manba: chastota ro'yxati — wordfreq (CC BY-SA 4.0); tarjima — AI, xatolar bo'lishi mumkin
 summer - yoz
 term - atama, muddat

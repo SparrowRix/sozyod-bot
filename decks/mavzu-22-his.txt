@@ -1,0 +1,33 @@
+# His-tuyg'ular va xarakter
+## Feelings and character
+#@ topic A2
+happy - baxtli, xursand
+sad - g'amgin, xafa
+angry - jahldor, g'azablangan
+tired - charchagan
+hungry - och, qorni och
+thirsty - chanqagan
+sick - kasal, betob
+healthy - sog'lom
+afraid - qo'rqqan
+surprised - hayron, ajablangan
+bored - zerikkan
+excited - hayajonlangan
+calm - xotirjam
+worried - xavotirlangan, tashvishli
+proud - faxrlangan, g'ururli
+lonely - yolg'iz, tanho
+kind - mehribon
+polite - xushmuomala
+rude - qo'pol, odobsiz
+honest - halol, rostgo'y
+brave - jasur, botir
+shy - uyatchan, tortinchoq
+lazy - dangasa, yalqov
+hard-working - mehnatkash
+smart - aqlli
+stupid - ahmoq, tentak
+funny - kulgili, qiziq
+serious - jiddiy
+friendly - do'stona, xushmuomala
+patient - sabrli

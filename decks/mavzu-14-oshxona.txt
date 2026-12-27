@@ -1,0 +1,29 @@
+# Oshxona buyumlari
+## In the kitchen
+#@ topic A2
+plate - tarelka, likopcha
+bowl - kosa, piyola
+cup - piyola, finjon
+glass - stakan
+spoon - qoshiq
+fork - sanchqi
+knife - pichoq
+teapot - choynak
+kettle - qumg'on
+pot - qozon
+pan - tova, skovorodka
+lid - qopqoq
+bottle - shisha, butilka
+jar - banka, idish
+tray - patnis
+stove - gaz plita
+oven - pech, duxovka
+sink - rakovina
+tap - jo'mrak
+napkin - salfetka
+towel - sochiq
+cook - ovqat pishirmoq
+boil - qaynatmoq
+fry - qovurmoq
+cut - kesmoq
+wash - yuvmoq

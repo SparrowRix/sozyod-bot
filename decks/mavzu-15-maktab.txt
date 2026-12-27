@@ -1,0 +1,35 @@
+# Maktab
+## School
+#@ topic A1
+school - maktab
+classroom - sinf xonasi
+teacher - o'qituvchi
+pupil - o'quvchi
+student - talaba, o'quvchi
+lesson - dars, saboq
+homework - uy vazifasi
+book - kitob
+notebook - daftar
+pen - ruchka
+pencil - qalam
+eraser - o'chirg'ich
+ruler - chizg'ich
+bag - sumka, xalta
+desk - parta, yozuv stoli
+board - doska
+chalk - bo'r
+scissors - qaychi
+glue - yelim
+paper - qog'oz
+page - sahifa, bet
+dictionary - lug'at
+question - savol
+answer - javob
+mistake - xato
+exam - imtihon
+grade - baho
+break - tanaffus
+library - kutubxona
+read - o'qimoq
+write - yozmoq
+learn - o'rganmoq

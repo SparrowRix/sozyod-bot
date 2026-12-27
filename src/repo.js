@@ -144,9 +144,18 @@ export function countDue(db, userId, now = Date.now()) {
   return db.prepare('SELECT COUNT(*) n FROM cards WHERE user_id = ? AND box > 0 AND due_at <= ?').get(userId, now).n;
 }
 
+/** Yangi so'zlar: avval tanlangan mavzulardagisi (aks holda 500 talik to'plam orqasida qolib ketadi), keyin qo'shilish tartibida. */
 export function newCards(db, userId, limit) {
   if (limit <= 0) return [];
-  return db.prepare('SELECT * FROM cards WHERE user_id = ? AND box = 0 ORDER BY id LIMIT ?').all(userId, limit);
+  return db
+    .prepare(
+      `SELECT * FROM cards WHERE user_id = ? AND box = 0
+       ORDER BY (word, translation) IN (
+         SELECT w.word, w.translation FROM user_decks u JOIN decks d ON d.id = u.deck_id AND d.category = 'topic'
+         JOIN deck_words w ON w.deck_id = d.id WHERE u.user_id = ?
+       ) DESC, id LIMIT ?`,
+    )
+    .all(userId, userId, limit);
 }
 
 /** Bugun yana nechta yangi so'z o'rganish mumkin. */
@@ -230,7 +239,7 @@ export function recordAnswer(db, userId, card, correct, mode, now = Date.now(), 
  * To'plam yaratish yoki yangilash (nomi bo'yicha). Yangi so'zlar obunachilarga ham qo'shiladi.
  * @returns {{deckId:number, added:number, created:boolean}}
  */
-export function upsertDeck(db, { name, description = '', pairs }, now = Date.now()) {
+export function upsertDeck(db, { name, description = '', category = null, level = null, pairs }, now = Date.now()) {
   return tx(db, () => {
     let deck = db.prepare('SELECT * FROM decks WHERE name = ?').get(name);
     const created = !deck;
@@ -240,6 +249,7 @@ export function upsertDeck(db, { name, description = '', pairs }, now = Date.now
     } else if (description) {
       db.prepare('UPDATE decks SET description = ? WHERE id = ?').run(description, deck.id);
     }
+    if (category) db.prepare('UPDATE decks SET category = ?, level = ? WHERE id = ?').run(category, level, deck.id);
     const ins = db.prepare(
       'INSERT INTO deck_words (deck_id, word, translation, imagery, mnemonic) VALUES (?, ?, ?, ?, ?) ON CONFLICT DO NOTHING',
     );
@@ -275,13 +285,27 @@ export function upsertDeck(db, { name, description = '', pairs }, now = Date.now
   });
 }
 
+/**
+ * To'plamdagi xato tarjimani tuzatish: to'plam, o'quvchilarning kartochkalari va vazifalarda birdaniga.
+ * Qutilar va natijalar saqlanadi. To'g'risi allaqachon bor bo'lsa — tegilmaydi.
+ */
+export function fixTranslation(db, word, from, to) {
+  return tx(db, () => {
+    let n = 0;
+    for (const t of ['deck_words', 'cards', 'assignment_words']) {
+      n += Number(db.prepare(`UPDATE OR IGNORE ${t} SET translation = ? WHERE word = ? AND translation = ?`).run(to, word, from).changes);
+    }
+    return n;
+  });
+}
+
 export function listDecks(db, userId) {
   return db
     .prepare(
-      `SELECT d.id, d.name, d.description,
+      `SELECT d.id, d.name, d.description, d.category, d.level,
               (SELECT COUNT(*) FROM deck_words w WHERE w.deck_id = d.id) AS words,
               EXISTS (SELECT 1 FROM user_decks u WHERE u.deck_id = d.id AND u.user_id = ?) AS subscribed
-       FROM decks d ORDER BY d.name COLLATE NOCASE`,
+       FROM decks d ORDER BY d.category IS NOT 'topic', d.level, d.name COLLATE NOCASE`,
     )
     .all(userId);
 }

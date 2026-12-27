@@ -1,0 +1,35 @@
+# Uy va jihozlar
+## House and furniture
+#@ topic A1
+house - uy
+apartment - kvartira
+room - xona
+kitchen - oshxona
+bedroom - yotoqxona
+bathroom - hammom, vannaxona
+living room - mehmonxona (uyda)
+yard - hovli
+garden - bog'
+door - eshik
+window - deraza, oyna
+wall - devor
+floor - pol, qavat
+ceiling - shift
+roof - tom
+stairs - zinapoya
+key - kalit
+table - stol
+chair - stul
+sofa - divan
+bed - karavot, to'shak
+wardrobe - shkaf
+shelf - tokcha
+mirror - ko'zgu, oyna
+carpet - gilam
+curtain - parda
+lamp - chiroq, lampa
+pillow - yostiq
+blanket - adyol, ko'rpa
+fridge - muzlatkich
+washing machine - kir yuvish mashinasi
+clock - soat (devoriy)
