@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { openDb } from '../src/db.js';
 import * as repo from '../src/repo.js';
 import { createBot } from '../src/bot.js';
+import { createGroup } from '../src/watch.js';
 import { DAY_MS } from '../src/time.js';
 
 const BOT_INFO = {
@@ -19,10 +20,10 @@ const ADMIN = 900;
 const USER = 500;
 const T0 = Date.UTC(2026, 11, 21, 5, 0);
 
-function harness({ files = {} } = {}) {
+function harness({ files = {}, webappUrl } = {}) {
   const db = openDb(':memory:');
   let clock = T0;
-  const bot = createBot(db, { token: 'TEST', adminIds: new Set([ADMIN]) }, {
+  const bot = createBot(db, { token: 'TEST', adminIds: new Set([ADMIN]), webappUrl }, {
     botInfo: BOT_INFO,
     rand: () => 0.99,
     now: () => clock,
@@ -268,4 +269,17 @@ test('TOG: chatda kartochkada obraz va garmonizatsiya ko\'rinadi', async () => {
   assert.match(h.lastText(), /🎵 <i>«ep-pl»<\/i>/);
   await h.send('/list');
   assert.match(h.lastText(), /olma 💡/);
+});
+
+test('taklif havolasi: Mini App tugmasi, eskirgan kod va HTML belgilar', async () => {
+  const h = harness({ webappUrl: 'https://app.test' });
+  await h.send('/start', ADMIN);
+  const g = createGroup(h.db, ADMIN, 'class', '5<B>');
+  await h.send(`/start j_${g.code}`);
+  assert.match(h.lastText(), /U900/);
+  assert.match(h.lastText(), /5&lt;B&gt;/);
+  assert.equal(h.buttons()[0].web_app.url, `https://app.test/?join=${g.code}`);
+  await h.send('/start j_yoq');
+  assert.match(h.lastText(), /eskirgan/);
+  assert.ok(repo.getUser(h.db, USER).last_seen > 0);
 });

@@ -1,6 +1,6 @@
 {
   "name": "vocab-bot",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "private": true,
   "description": "Telegram bot: chet el so'zlarini Leitner usulida yodlash",
   "type": "module",

@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as repo from './repo.js';
+import * as watch from './watch.js';
 import { verifyInitData } from './auth.js';
 import { buildQuestions, gradeAnswer, MODES } from './review.js';
 import { parseLines, note, MAX_LEN } from './parse.js';
@@ -67,26 +68,56 @@ function userDto(u, isAdmin) {
     newPerDay: u.new_per_day,
     remindEnabled: !!u.remind_enabled,
     remindTime: u.remind_time,
+    observer: !!u.observer,
     isAdmin,
   };
 }
 
 /**
  * @param {{token:string, adminIds:Set<number>, devUserId?:number|null}} config
- * @param {{now?:()=>number, rand?:()=>number}} opts
+ * @param {{now?:()=>number, rand?:()=>number, botUsername?:()=>string|null,
+ *   notify?:(userId:number, text:string, withButton?:boolean)=>Promise<boolean>}} opts
  */
 export function createApi(db, config, opts = {}) {
   const now = opts.now ?? Date.now;
   const rand = opts.rand ?? Math.random;
+  const notify = opts.notify ?? (async () => true);
+
+  /** Faqat o'z guruhi; aks holda 404 (mavjudligi ham bildirilmaydi). */
+  const ownGroup = (u, id) => {
+    const g = watch.ownGroup(db, u.id, Number(id));
+    if (!g) throw new HttpError(404, 'group not found');
+    return g;
+  };
+  const ownMember = (u, m) => {
+    const g = ownGroup(u, m[1]);
+    const member = watch.getMember(db, g.id, Number(m[2]));
+    if (!member) throw new HttpError(404, 'member not found');
+    return { g, member };
+  };
+  const groupDto = (g) => {
+    const bot = opts.botUsername?.();
+    return { id: g.id, kind: g.kind, name: g.name, link: g.code && bot ? `https://t.me/${bot}?start=j_${g.code}` : null, pending: !!g.code };
+  };
+  const invite = (code) => {
+    const g = watch.findInvite(db, code);
+    if (!g) throw new HttpError(404, 'invite not found');
+    return g;
+  };
+
+  const seen = (u) => {
+    repo.touchUser(db, u.id, now());
+    return u;
+  };
 
   function auth(req) {
     const h = req.headers.authorization || '';
     if (h.startsWith('tma ')) {
       const tgUser = verifyInitData(h.slice(4), config.token, Math.floor(now() / 1000));
-      if (tgUser) return repo.ensureUser(db, tgUser, now());
+      if (tgUser) return seen(repo.ensureUser(db, tgUser, now()));
     }
     // Faqat lokal ishlab chiqish: DEV_USER_ID berilgan bo'lsa. Serverda berilmaydi.
-    if (config.devUserId && h === 'dev') return repo.ensureUser(db, { id: config.devUserId, first_name: 'Dev' }, now());
+    if (config.devUserId && h === 'dev') return seen(repo.ensureUser(db, { id: config.devUserId, first_name: 'Dev' }, now()));
     throw new HttpError(401, 'unauthorized');
   }
 
@@ -174,8 +205,98 @@ export function createApi(db, config, opts = {}) {
         if (!t) throw new HttpError(400, 'bad time');
         repo.setRemindTime(db, u.id, t, now());
       }
+      if (body.observer !== undefined) repo.updateUser(db, u.id, { observer: body.observer ? 1 : 0 });
       if (body.remindEnabled !== undefined) repo.updateUser(db, u.id, { remind_enabled: body.remindEnabled ? 1 : 0 });
       return { user: userDto(repo.getUser(db, u.id), config.adminIds.has(u.id)) };
+    }],
+
+    // ---------- Kuzatuv (ota-ona, ustoz) ----------
+
+    ['GET', /^\/api\/watch$/, (u) => ({
+      groups: watch.listGroups(db, u.id).map((g) => {
+        const list = watch.members(db, g.id).map((x) => ({ id: x.user_id, ...watch.memberSummary(db, x.user_id, now()) }));
+        return {
+          ...groupDto(g),
+          count: list.length,
+          activeToday: list.filter((x) => x.today.n).length,
+          child: g.kind === 'child' ? (list[0] ?? null) : null,
+        };
+      }),
+    })],
+
+    ['POST', /^\/api\/watch\/groups$/, (u, body) => {
+      const name = watch.cleanName(body.name);
+      if (!watch.KINDS.includes(body.kind) || !name) throw new HttpError(400, 'bad group');
+      const g = watch.createGroup(db, u.id, body.kind, name, now());
+      if (!g) throw new HttpError(409, 'limit');
+      return { group: groupDto(g) };
+    }],
+
+    ['GET', /^\/api\/watch\/groups\/(\d+)$/, (u, _b, m) => {
+      const g = ownGroup(u, m[1]);
+      const list = watch.members(db, g.id).map((x) => ({ id: x.user_id, name: x.name, ...watch.memberSummary(db, x.user_id, now()) }));
+      return { group: groupDto(g), members: list.sort(watch.byAttention) };
+    }],
+
+    ['DELETE', /^\/api\/watch\/groups\/(\d+)$/, (u, _b, m) => {
+      watch.deleteGroup(db, ownGroup(u, m[1]).id);
+      return { ok: true };
+    }],
+
+    ['POST', /^\/api\/watch\/groups\/(\d+)\/code$/, (u, _b, m) => {
+      const g = ownGroup(u, m[1]);
+      if (g.kind === 'child' && watch.members(db, g.id).length) throw new HttpError(409, 'joined');
+      watch.renewCode(db, g.id);
+      return { group: groupDto(ownGroup(u, g.id)) };
+    }],
+
+    ['GET', /^\/api\/watch\/groups\/(\d+)\/members\/(\d+)$/, (u, _b, m) => {
+      const { g, member } = ownMember(u, m);
+      return { name: g.kind === 'child' ? g.name : member.name, ...watch.memberDetail(db, member.user_id, now()) };
+    }],
+
+    ['DELETE', /^\/api\/watch\/groups\/(\d+)\/members\/(\d+)$/, (u, _b, m) => {
+      const { g, member } = ownMember(u, m);
+      return { removed: watch.removeMember(db, g.id, member.user_id) };
+    }],
+
+    ['POST', /^\/api\/watch\/groups\/(\d+)\/members\/(\d+)\/nudge$/, async (u, _b, m) => {
+      const { member } = ownMember(u, m);
+      if (!watch.claimNudge(db, member.user_id, now())) throw new HttpError(409, 'already nudged');
+      const ok = await notify(member.user_id, `🔔 ${u.first_name || 'Kuzatuvchi'} eslatyapti: bugungi so'zlarni mashq qilish vaqti!`, true);
+      if (!ok) {
+        watch.releaseNudge(db, member.user_id);
+        throw new HttpError(502, 'not delivered');
+      }
+      return { ok: true };
+    }],
+
+    // Bolaning tomoni: taklifni ko'rish, rozi bo'lish, kim kuzatayotgani, chiqish.
+    ['GET', /^\/api\/join\/([\w-]{1,40})$/, (u, _b, m) => {
+      const g = invite(m[1]);
+      return { kind: g.kind, name: g.name, owner: g.owner_name, own: g.owner_id === u.id, already: !!watch.getMember(db, g.id, u.id) };
+    }],
+
+    ['POST', /^\/api\/join\/([\w-]{1,40})$/, (u, body, m) => {
+      const g = invite(m[1]);
+      const name = g.kind === 'child' ? g.name : watch.cleanName(body.name);
+      if (!name) throw new HttpError(400, 'bad name');
+      const r = watch.join(db, g, u.id, name, now());
+      if (r === 'own' || r === 'full') throw new HttpError(409, r);
+      if (r === 'ok') notify(g.owner_id, g.kind === 'child' ? `✅ ${name} taklifni qabul qildi. Natijalari «Kuzatuv» bo'limida.` : `✅ ${name} «${g.name}» guruhiga qo'shildi.`);
+      return { ok: true };
+    }],
+
+    ['GET', /^\/api\/watchers$/, (u) => ({
+      watchers: watch.watchersOf(db, u.id).map((w) => ({ id: w.id, kind: w.kind, name: w.name, owner: w.owner_name })),
+    })],
+
+    ['DELETE', /^\/api\/watchers\/(\d+)$/, (u, _b, m) => {
+      const w = watch.watchersOf(db, u.id).find((x) => x.id === Number(m[1]));
+      if (!w) throw new HttpError(404, 'group not found');
+      watch.removeMember(db, w.id, u.id);
+      notify(w.owner_id, `ℹ️ ${w.member_name} kuzatuvdan chiqdi${w.kind === 'class' ? ` («${w.name}»)` : ''}.`);
+      return { ok: true };
     }],
   ];
 
@@ -194,7 +315,7 @@ export function createApi(db, config, opts = {}) {
       if (!route) throw new HttpError(404, 'not found');
       user = auth(req);
       const body = req.method === 'GET' || req.method === 'DELETE' ? {} : await readJson(req);
-      const out = route[2](user, body, url.pathname.match(route[1]), url);
+      const out = await route[2](user, body, url.pathname.match(route[1]), url);
       send(res, 200, out);
     } catch (e) {
       status = e instanceof HttpError ? e.status : 500;
@@ -240,12 +361,12 @@ function send(res, status, obj) {
 }
 
 /**
- * index.html: app.js va style.css manziliga fayl mazmunining xeshi qo'shiladi (app.js?v=…).
+ * index.html: .js va style.css manziliga fayl mazmunining xeshi qo'shiladi (app.js?v=…).
  * Cloudflare .js/.css uchun `no-cache` ni 4 soatlik keshga almashtiradi — xeshsiz telefonda
  * yangilanishdan keyin ham eski app.js qolib, yangi API bilan mos kelmaydi.
  */
 function indexHtml() {
-  return fs.readFileSync(path.join(WEB_DIR, 'index.html'), 'utf8').replace(/(src|href)="(app\.js|style\.css)"/g, (_, attr, name) => {
+  return fs.readFileSync(path.join(WEB_DIR, 'index.html'), 'utf8').replace(/(src|href)="(app\.js|qr\.js|style\.css)"/g, (_, attr, name) => {
     const v = crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB_DIR, name))).digest('hex').slice(0, 12);
     return `${attr}="${name}?v=${v}"`;
   });

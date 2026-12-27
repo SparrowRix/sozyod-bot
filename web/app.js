@@ -82,6 +82,12 @@
 
   async function loadState() {
     state = await api('GET', '/api/state');
+    syncWatchTab();
+  }
+
+  /** «Kuzatuv» bo'limi faqat ota-ona yoki ustoz ekanini yoqqanlarga ko'rinadi. */
+  function syncWatchTab() {
+    $tabs.querySelector('[data-tab="watch"]').hidden = !state?.user.observer;
   }
 
   function setTab(name) {
@@ -100,9 +106,11 @@
   });
 
   function render() {
+    view++;
     $tabs.hidden = false;
+    setBack(null);
     tg?.BackButton?.hide();
-    ({ home: renderHome, words: renderWords, decks: renderDecks, settings: renderSettings })[tab]();
+    ({ home: renderHome, words: renderWords, decks: renderDecks, watch: renderWatch, settings: renderSettings })[tab]();
   }
 
   // ---------------- Bosh sahifa ----------------
@@ -548,6 +556,337 @@
     }
   }
 
+  // ---------------- Kuzatuv (ota-ona, ustoz) ----------------
+
+  let view = 0; // har ekran almashganda oshadi — kech kelgan javob boshqa ekranni bosib ketmasin
+  let backFn = null;
+  function setBack(fn) {
+    if (backFn) tg?.BackButton?.offClick(backFn);
+    backFn = fn;
+    if (!tg?.BackButton) return;
+    if (fn) {
+      tg.BackButton.onClick(fn);
+      tg.BackButton.show();
+    } else tg.BackButton.hide();
+  }
+
+  /** Ichki ekran: ma'lumotni yuklaydi, eskirgan bo'lsa null qaytaradi. */
+  async function openSub(back, path) {
+    const v = ++view;
+    $tabs.hidden = true;
+    setBack(back);
+    window.scrollTo(0, 0);
+    $app.innerHTML = '<div class="loading">Yuklanmoqda…</div>';
+    try {
+      const r = path ? await api('GET', path) : {};
+      return v === view ? r : null;
+    } catch (e) {
+      if (v === view) {
+        $app.innerHTML = `${subHead('')}<div class="card empty">Xato: ${esc(e.message)}</div>`;
+        bindClose(back);
+      }
+      return null;
+    }
+  }
+  const subHead = (title, right = '') => `<div class="review-top"><button class="icon-btn" id="close" aria-label="Orqaga">${ic('back')}</button>
+    <div class="grow"><b class="sub-title">${esc(title)}</b></div>${right}</div>`;
+  const bindClose = (back) => $app.querySelector('#close').addEventListener('click', back);
+
+  const tz = (ms) => new Date(ms + 5 * 3600e3);
+  const hm = (ms) => tz(ms).toISOString().slice(11, 16);
+  function dayName(ms) {
+    const diff = Math.floor(tz(Date.now()).getTime() / 864e5) - Math.floor(tz(ms).getTime() / 864e5);
+    if (diff <= 0) return 'bugun';
+    if (diff === 1) return 'kecha';
+    return `${tz(ms).getUTCDate()}-${MONTHS[tz(ms).getUTCMonth()]}`;
+  }
+  const seenText = (ms) => (ms ? `${dayName(ms)} ${hm(ms)}` : 'hali kirmagan');
+  const pctText = (p) => (p == null ? '—' : `${p}%`);
+  const initials = (name) => esc([...name.trim()].slice(0, 2).join('').toUpperCase());
+  const last7 = (days) => `<div class="week">${days.map((d, i) => `<div class="day past ${d.minutes ? 'done' : i === 6 ? 'today' : ''}">
+    <div class="dot">${d.minutes ? ic('check', 18, 2.6) : ''}</div><span>${DAYS[d.weekday]}</span></div>`).join('')}</div>`;
+
+  function todayStatus(x) {
+    if (x.today.n && !x.left) return '<span class="st ok">Bajardi</span>';
+    if (x.today.n) return '<span class="st ok">Boshladi</span>';
+    return x.left ? '<span class="st bad">Hali yo\'q</span>' : '<span class="st">So\'z yo\'q</span>';
+  }
+
+  async function renderWatch() {
+    const v = view;
+    $app.innerHTML = '<h1>Kuzatuv</h1><div class="loading">Yuklanmoqda…</div>';
+    let r;
+    try {
+      r = await api('GET', '/api/watch');
+    } catch (e) {
+      if (v === view) showError(e);
+      return;
+    }
+    if (v !== view) return;
+    const kids = r.groups.filter((g) => g.kind === 'child');
+    const classes = r.groups.filter((g) => g.kind === 'class');
+    $app.innerHTML = `
+      <h1>Kuzatuv</h1>
+      ${r.groups.length ? '' : `<div class="card muted">Farzandingiz yoki o'quvchilaringizga havola yuborasiz. Ular rozi bo'lgach, natijalari shu yerda ko'rinadi.</div>`}
+      ${kids.length ? '<h2>Farzandlarim</h2>' : ''}
+      ${kids.map((g) => (g.child
+        ? `<button class="card tap" data-kid="${g.id}">
+            <div class="row"><span class="ava">${initials(g.name)}</span><div class="grow"><b>${esc(g.name)}</b>
+              <div class="muted">Kirgan: ${seenText(g.child.lastSeen)}</div></div>${todayStatus(g.child)}</div>
+            <div class="spacer"></div>${last7(g.child.days)}
+            <div class="row split muted"><span>7 kunda ${g.child.week.minutes} daqiqa</span><span>${pctText(g.child.week.pct)} to'g'ri</span></div></button>`
+        : `<button class="card tap" data-invite="${g.id}"><div class="row"><span class="ava">${initials(g.name)}</span>
+            <div class="grow"><b>${esc(g.name)}</b><div class="muted">Taklif hali qabul qilinmagan</div></div><span class="st ok">Havola</span></div></button>`)).join('')}
+      ${classes.length ? '<h2>Guruhlarim</h2>' : ''}
+      ${classes.map((g) => `<button class="card tap" data-class="${g.id}"><div class="row"><div class="grow"><b>${esc(g.name)}</b>
+        <div class="muted">${g.count} o'quvchi · bugun ${g.activeToday} tasi mashq qildi</div></div><span class="chev">›</span></div></button>`).join('')}
+      <div class="btns"><button class="btn secondary" id="addKid">+ Farzand</button><button class="btn secondary" id="addClass">+ Guruh</button></div>`;
+    const on = (attr, fn) => {
+      for (const el of $app.querySelectorAll(`[data-${attr}]`)) el.addEventListener('click', () => { tap(); fn(Number(el.dataset[attr])); });
+    };
+    on('kid', (id) => showMember(id, kids.find((g) => g.id === id).child.id, true));
+    on('invite', (id) => showInvite(kids.find((g) => g.id === id), render));
+    on('class', showClass);
+    $app.querySelector('#addKid').addEventListener('click', () => newGroup('child'));
+    $app.querySelector('#addClass').addEventListener('click', () => newGroup('class'));
+  }
+
+  async function newGroup(kind) {
+    tap();
+    await openSub(render);
+    const kid = kind === 'child';
+    $app.innerHTML = `${subHead(kid ? "Farzand qo'shish" : 'Yangi guruh')}
+      <form class="card form" id="gForm"><label>${kid ? 'Farzandingiz ismi' : 'Guruh nomi'}
+        <input id="gName" maxlength="60" autocomplete="off" placeholder="${kid ? 'Masalan: Madina' : 'Masalan: 5-B ingliz tili'}"></label></form>
+      <button class="btn" id="create">Havola olish</button>`;
+    bindClose(render);
+    const input = $app.querySelector('#gName');
+    input.focus();
+    let busy = false;
+    const submit = async (e) => {
+      e?.preventDefault();
+      if (!input.value.trim()) return input.focus();
+      if (busy) return;
+      busy = true;
+      try {
+        const r = await api('POST', '/api/watch/groups', { kind, name: input.value });
+        haptic('success');
+        showInvite(r.group, kid ? render : () => showClass(r.group.id));
+      } catch (err) {
+        busy = false;
+        toast(err.message === 'limit' ? "Guruhlar soni chegaraga yetdi" : `Xato: ${err.message}`);
+      }
+    };
+    $app.querySelector('#gForm').addEventListener('submit', submit);
+    $app.querySelector('#create').addEventListener('click', submit);
+  }
+
+  function qrSvg(text) {
+    const m = globalThis.qrMatrix(text);
+    const d = m.map((row, y) => row.map((on, x) => (on ? `M${x + 4} ${y + 4}h1v1h-1z` : '')).join('')).join('');
+    return `<svg class="qr" role="img" aria-label="QR kod" viewBox="0 0 ${m.length + 8} ${m.length + 8}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#000"/></svg>`;
+  }
+
+  async function showInvite(g, back) {
+    await openSub(back);
+    const kid = g.kind === 'child';
+    $app.innerHTML = `${subHead(g.name)}
+      <div class="card center">${g.link ? `${qrSvg(g.link)}<div class="muted link-text">${esc(g.link)}</div>` : "Havola hozir tayyor emas. Birozdan keyin qayta oching."}</div>
+      ${g.link ? `<div class="btns"><button class="btn secondary" id="copy">Nusxalash</button><button class="btn" id="share">Yuborish</button></div>` : ''}
+      <p class="muted">${kid
+        ? "Havolani farzandingizga yuboring yoki QR kodni uning telefonida skaner qiling. Havola bir martalik."
+        : "Havolani sinf guruhiga tashlang yoki QR kodni darsda ko'rsating. Bitta havola hamma o'quvchilar uchun."}</p>
+      <button class="link" id="renew">Havolani yangilash</button><br>
+      ${kid ? '<button class="link danger" id="drop">Taklifni o\'chirish</button>' : ''}`;
+    bindClose(back);
+    $app.querySelector('#copy')?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(g.link);
+        toast('Nusxalandi');
+      } catch {
+        toast("Nusxalab bo'lmadi. Havolani bosib turing");
+      }
+    });
+    $app.querySelector('#share')?.addEventListener('click', () => {
+      const text = kid ? "So'z yodlash natijalaringni ko'rib borishim uchun havolani och" : `«${g.name}» guruhiga qo'shiling`;
+      const url = `https://t.me/share/url?url=${encodeURIComponent(g.link)}&text=${encodeURIComponent(text)}`;
+      if (tg?.openTelegramLink) tg.openTelegramLink(url);
+      else window.open(url, '_blank', 'noopener');
+    });
+    $app.querySelector('#renew').addEventListener('click', async () => {
+      if (!(await confirmDialog('Eski havola ishlamay qoladi. Yangilansinmi?'))) return;
+      try {
+        const r = await api('POST', `/api/watch/groups/${g.id}/code`);
+        toast('Havola yangilandi');
+        showInvite(r.group, back);
+      } catch (e) {
+        toast(e.message === 'joined' ? 'Taklif allaqachon qabul qilingan' : `Xato: ${e.message}`);
+      }
+    });
+    $app.querySelector('#drop')?.addEventListener('click', () => dropGroup(g));
+  }
+
+  async function dropGroup(g) {
+    if (!(await confirmDialog(g.kind === 'child' ? `«${g.name}» kuzatuvdan olib tashlansinmi?` : `«${g.name}» guruhi o'chirilsinmi? O'quvchilarning so'zlari o'zida qoladi.`))) return;
+    try {
+      await api('DELETE', `/api/watch/groups/${g.id}`);
+      toast("O'chirildi");
+      render();
+    } catch (e) {
+      toast(`Xato: ${e.message}`);
+    }
+  }
+
+  async function showClass(id) {
+    const r = await openSub(render, `/api/watch/groups/${id}`);
+    if (!r) return;
+    const list = r.members;
+    const answered = list.reduce((a, x) => a + x.week.n, 0);
+    const right = list.reduce((a, x) => a + ((x.week.pct ?? 0) * x.week.n) / 100, 0);
+    const idle = list.filter((x) => x.idleDays === null || x.idleDays >= 3).length;
+    $app.innerHTML = `${subHead(r.group.name)}
+      ${list.length ? `<div class="card"><div class="nums three">
+        <div><b>${list.filter((x) => x.today.n).length} / ${list.length}</b><span>bugun mashq qildi</span></div>
+        <div><b>${answered ? `${Math.round((100 * right) / answered)}%` : '—'}</b><span>7 kun aniqlik</span></div>
+        <div><b>${idle}</b><span>3+ kun mashqsiz</span></div></div></div>
+      <div class="list">${list.map((x) => `<button class="item" data-id="${x.id}"><span class="ava">${initials(x.name)}</span>
+        <span class="grow"><span class="w">${esc(x.name)}</span><span class="t">${seenText(x.lastSeen)} · 7 kunda ${x.week.minutes} daq</span></span>
+        <span class="st ${x.idleDays === null || x.idleDays >= 3 || (x.week.pct ?? 100) < 60 ? 'bad' : 'ok'}">${pctText(x.week.pct)}</span></button>`).join('')}</div>`
+        : `<div class="card empty">Hali hech kim qo'shilmagan.<br>Havolani o'quvchilarga yuboring.</div>`}
+      <div class="spacer"></div>
+      <button class="btn" id="inviteBtn">Taklif qilish</button>
+      <button class="link danger" id="drop">Guruhni o'chirish</button>`;
+    bindClose(render);
+    for (const b of $app.querySelectorAll('.item')) b.addEventListener('click', () => { tap(); showMember(id, Number(b.dataset.id), false); });
+    $app.querySelector('#inviteBtn').addEventListener('click', () => showInvite(r.group, () => showClass(id)));
+    $app.querySelector('#drop').addEventListener('click', () => dropGroup(r.group));
+  }
+
+  async function showMember(groupId, userId, kid) {
+    const back = kid ? render : () => showClass(groupId);
+    const path = `/api/watch/groups/${groupId}/members/${userId}`;
+    const x = await openSub(back, path);
+    if (!x) return;
+    const max = Math.max(...x.days.map((d) => d.minutes), 1);
+    const b = x.boxes;
+    $app.innerHTML = `${subHead(x.name)}
+      <p class="muted">Oxirgi marta kirgan: ${seenText(x.lastSeen)}</p>
+      <div class="card"><div class="nums three">
+        <div><b>${x.today.minutes} daq</b><span>bugun</span></div>
+        <div><b>${x.week.minutes} daq</b><span>7 kunda</span></div>
+        <div><b>${x.week.activeDays} / 7</b><span>faol kun</span></div></div></div>
+      <div class="card"><div class="card-head"><b>Oxirgi 7 kun</b><span class="muted">daqiqa</span></div>
+        <div class="bars">${x.days.map((d) => `<div><span>${d.minutes}</span><i class="${d.minutes ? '' : 'zero'}" style="height:${d.minutes ? Math.max(6, Math.round((64 * d.minutes) / max)) : 3}px"></i><span>${DAYS[d.weekday]}</span></div>`).join('')}</div></div>
+      <div class="card"><div class="nums three">
+        <div><b>${pctText(x.week.pct)}</b><span>7 kun aniqlik</span></div>
+        <div><b>${x.streak}</b><span>kun ketma-ket</span></div>
+        <div><b>${x.left}</b><span>bugun qolgan so'z</span></div></div></div>
+      <div class="card"><div class="card-head"><b>Qutilar</b><span class="muted">${x.total} ta so'z</span></div>
+        <div class="segbar">${[0, 1, 2, 3, 4, 5, 6].filter((k) => b[k]).map((k) => `<div class="b${k}" style="flex:${b[k]}"></div>`).join('')}</div>
+        <div class="nums"><div><b>${b[0]}</b><span>Yangi</span></div><div><b>${b[1] + b[2]}</b><span>1–2 quti</span></div>
+          <div><b>${b[3] + b[4] + b[5]}</b><span>3–5 quti</span></div><div><b>${b[6]}</b><span>Yodlangan</span></div></div></div>
+      ${x.hard.length ? `<h2>Qiynalayotgan so'zlar</h2><div class="list">${x.hard.map((h) => `<div class="item"><div class="grow"><div class="w">${esc(h.word)}</div>
+        <div class="t">${esc(h.translation)}</div></div><span class="st bad">${h.wrong} xato</span></div>`).join('')}</div>` : ''}
+      <h2>Mashqlar tarixi</h2>
+      ${x.sessions.length ? `<div class="list">${x.sessions.map((s) => `<div class="item"><div class="grow"><div class="w">${dayName(s.start)}, ${hm(s.start)}–${hm(s.end)}</div>
+        <div class="t">${s.n} ta javob, ${s.pct}% to'g'ri</div></div><span class="muted">${s.minutes} daq</span></div>`).join('')}</div>`
+        : `<div class="card muted">Oxirgi 30 kunda mashq qilmagan.</div>`}
+      <p class="muted">Vaqt javoblar orasidan taxminan hisoblanadi, uzoq tanaffus qo'shilmaydi.</p>
+      <button class="btn" id="nudge">Mashqni eslatish</button>
+      <button class="link danger" id="remove">Kuzatuvdan olib tashlash</button>`;
+    bindClose(back);
+    const nudge = $app.querySelector('#nudge');
+    nudge.addEventListener('click', async () => {
+      nudge.disabled = true;
+      try {
+        await api('POST', `${path}/nudge`);
+        haptic('success');
+        toast('Eslatma yuborildi');
+      } catch (e) {
+        toast({ 'already nudged': 'Bugun eslatma yuborilgan', 'not delivered': 'Yetib bormadi: botni bloklagan bo\'lishi mumkin' }[e.message] ?? `Xato: ${e.message}`);
+        nudge.disabled = e.message === 'already nudged';
+      }
+    });
+    $app.querySelector('#remove').addEventListener('click', async () => {
+      if (kid) return dropGroup({ id: groupId, kind: 'child', name: x.name });
+      if (!(await confirmDialog(`«${x.name}» guruhdan chiqarilsinmi?`))) return;
+      try {
+        await api('DELETE', path);
+        toast('Chiqarildi');
+        back();
+      } catch (e) {
+        toast(`Xato: ${e.message}`);
+      }
+    });
+  }
+
+  // ---------------- Taklif: bola yoki o'quvchi roziligi ----------------
+
+  async function showJoin(code) {
+    const done = () => {
+      const url = new URL(location.href);
+      url.searchParams.delete('join');
+      history.replaceState(null, '', url);
+      setTab('home');
+    };
+    const r = await openSub(done, `/api/join/${encodeURIComponent(code)}`).catch(() => null);
+    if (!r) {
+      const box = $app.querySelector('.empty');
+      if (box?.textContent.includes('invite not found')) box.textContent = "Taklif havolasi eskirgan yoki ishlatilgan. Yangisini so'rang.";
+      return;
+    }
+    const kid = r.kind === 'child';
+    if (r.own || r.already) {
+      $app.innerHTML = `${subHead(r.name)}<div class="card empty">${r.own ? "Bu o'zingiz yaratgan havola. Uni farzandingiz yoki o'quvchilaringizga yuboring." : "Siz bu guruhga qo'shilgansiz."}</div>`;
+      return bindClose(done);
+    }
+    $app.innerHTML = `<h1>${kid ? 'Kuzatuvga rozimisiz?' : "Guruhga qo'shilasizmi?"}</h1>
+      <div class="card row"><span class="ava">${initials(r.owner || '?')}</span><div class="grow"><b>${esc(r.owner || 'Ismi yo\'q')}</b>
+        <div class="muted">${kid ? 'Natijalaringizni kuzatmoqchi' : `Guruh: ${esc(r.name)}`}</div></div></div>
+      ${kid ? '' : `<div class="card form"><label>Guruhda ko'rinadigan ismingiz<input id="jName" maxlength="60" autocomplete="name" value="${esc(tg?.initDataUnsafe?.user ? [tg.initDataUnsafe.user.first_name, tg.initDataUnsafe.user.last_name].filter(Boolean).join(' ') : '')}"></label></div>`}
+      <div class="card"><b>Nimani ko'radi</b><ul class="ticks">
+        <li>Kirgan vaqtingiz va mashq davomiyligi</li><li>Mashq qilgan kunlaringiz, oldingilari ham</li>
+        <li>Aniqlik va qutilar</li><li>Ko'p xato qilgan so'zlaringiz</li></ul>
+        <div class="spacer"></div><b>Nimani qila olmaydi</b><ul class="ticks no"><li>So'zlaringizni o'zgartirish yoki o'chirish</li></ul></div>
+      <p class="muted">Tanimagan odam bo'lsa, rozi bo'lmang. Istalgan payt Sozlamalarda chiqib ketasiz.</p>
+      <button class="btn" id="yes">Roziman</button><div class="spacer"></div><button class="btn secondary" id="no">Yo'q</button>`;
+    $app.querySelector('#no').addEventListener('click', done);
+    const yes = $app.querySelector('#yes');
+    yes.addEventListener('click', async () => {
+      const name = $app.querySelector('#jName');
+      if (name && !name.value.trim()) return name.focus();
+      yes.disabled = true;
+      try {
+        await api('POST', `/api/join/${encodeURIComponent(code)}`, { name: name?.value });
+        haptic('success');
+        toast("Qo'shildingiz");
+        done();
+      } catch (e) {
+        yes.disabled = false;
+        toast({ full: "Guruhda joy qolmagan", 'invite not found': 'Havola eskirgan' }[e.message] ?? `Xato: ${e.message}`);
+      }
+    });
+  }
+
+  /** Sozlamalar: meni kimlar kuzatyapti. */
+  async function loadWatchers() {
+    const box = document.getElementById('watchers');
+    const r = await api('GET', '/api/watchers').catch(() => null);
+    if (!r?.watchers.length || !box?.isConnected) return;
+    box.innerHTML = `<h2>Meni kuzatadi</h2><div class="list">${r.watchers.map((w) => `<div class="item"><div class="grow"><div class="w">${esc(w.owner || 'Ismi yo\'q')}</div>
+      <div class="t">${w.kind === 'child' ? 'Ota-ona' : `Guruh: ${esc(w.name)}`}</div></div><button class="link danger" data-id="${w.id}">Chiqish</button></div>`).join('')}</div>`;
+    for (const b of box.querySelectorAll('button')) b.addEventListener('click', async () => {
+      if (!(await confirmDialog("Kuzatuvdan chiqasizmi? Kuzatuvchiga xabar boradi."))) return;
+      try {
+        await api('DELETE', `/api/watchers/${b.dataset.id}`);
+        toast('Chiqdingiz');
+        renderSettings();
+      } catch (e) {
+        toast(`Xato: ${e.message}`);
+      }
+    });
+  }
+
   // ---------------- Sozlamalar ----------------
 
   async function renderSettings() {
@@ -574,12 +913,17 @@
         <div class="spacer"></div>
         <div class="row"><div class="grow">Vaqt (Toshkent)</div><input type="time" id="time" value="${esc(u.remindTime)}"></div>
       </div>
+      <h2>Kuzatuv</h2>
+      <div class="card"><div class="row"><div class="grow">Ota-ona yoki ustozman
+        <div class="muted">Farzand yoki o'quvchilar natijasini ko'rish uchun</div></div><button class="switch ${u.observer ? 'on' : ''}" id="observer" aria-label="Ota-ona yoki ustozman"></button></div></div>
+      <div id="watchers"></div>
       <p class="muted" style="margin:10px 4px">Leitner usuli: to'g'ri javob — so'z keyingi qutiga (1, 2, 4, 8, 16 kun), xato — 1-qutiga qaytadi. 5-qutidan keyin so'z o'zlashtirilgan hisoblanadi va 30 kunda bir so'raladi.</p>`;
 
     const save = async (patch) => {
       try {
         const r = await api('PATCH', '/api/settings', patch);
         state.user = r.user;
+        syncWatchTab();
         tap();
         toast('Saqlandi');
         renderSettings();
@@ -595,6 +939,8 @@
       const b = e.target.closest('button');
       if (b) save({ newPerDay: Number(b.dataset.v) });
     });
+    $app.querySelector('#observer').addEventListener('click', () => save({ observer: !u.observer }));
+    loadWatchers();
     $app.querySelector('#remind').addEventListener('click', () => save({ remindEnabled: !u.remindEnabled }));
     $app.querySelector('#time').addEventListener('change', (e) => e.target.value && save({ remindTime: e.target.value }));
   }
@@ -617,6 +963,8 @@
   if (!AUTH) {
     $app.innerHTML = `<div class="card empty">Bu ilova Telegram ichida ishlaydi.<br>Botni oching va «Ochish» tugmasini bosing.</div>`;
   } else {
-    render();
+    const joinCode = new URLSearchParams(location.search).get('join');
+    if (joinCode) showJoin(joinCode);
+    else render();
   }
 })();

@@ -62,6 +62,27 @@ CREATE TABLE IF NOT EXISTS reviews (
   mode    TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS reviews_user_at ON reviews (user_id, at);
+
+-- Kuzatuv: ustoz guruhi ('class') yoki ota-onaning bitta farzandi ('child').
+CREATE TABLE IF NOT EXISTS watch_groups (
+  id         INTEGER PRIMARY KEY,
+  owner_id   INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  kind       TEXT NOT NULL,
+  name       TEXT NOT NULL,
+  code       TEXT UNIQUE,                       -- taklif havolasi; farzandniki qabul qilingach NULL
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS watch_groups_owner ON watch_groups (owner_id);
+
+-- Rozilik bergan bolalar. name — kuzatuvchiga ko'rinadigan ism.
+CREATE TABLE IF NOT EXISTS watch_members (
+  group_id  INTEGER NOT NULL REFERENCES watch_groups(id) ON DELETE CASCADE,
+  user_id   INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  name      TEXT NOT NULL,
+  joined_at INTEGER NOT NULL,
+  PRIMARY KEY (group_id, user_id)
+);
+CREATE INDEX IF NOT EXISTS watch_members_user ON watch_members (user_id);
 `;
 
 export function openDb(file) {
@@ -90,6 +111,10 @@ function migrate(db) {
     addColumn(db, t, 'imagery', 'TEXT');
     addColumn(db, t, 'mnemonic', 'TEXT');
   }
+  // v1.4: kuzatuv — oxirgi kirgan vaqti, «Ota-ona yoki ustozman», kuzatuvchi eslatmasi sanasi.
+  addColumn(db, 'users', 'last_seen', 'INTEGER');
+  addColumn(db, 'users', 'observer', 'INTEGER NOT NULL DEFAULT 0');
+  addColumn(db, 'users', 'last_nudge_date', 'TEXT');
 }
 
 /** Tranzaksiya ichida bajarish. */

@@ -63,7 +63,7 @@ test('statik: index.html app.js va style.css ni mazmun xeshi bilan chaqiradi, 30
   assert.equal(r.status, 200);
   assert.equal(r.headers.get('last-modified'), null);
   const html = await r.text();
-  for (const name of ['app.js', 'style.css']) {
+  for (const name of ['app.js', 'qr.js', 'style.css']) {
     const url = html.match(new RegExp(`"(${name.replace('.', '\\.')}\\?v=[0-9a-f]{12})"`))?.[1];
     assert.ok(url, name);
     assert.equal((await fetch(`${base}/${url}`)).status, 200);

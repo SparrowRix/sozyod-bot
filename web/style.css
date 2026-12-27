@@ -157,3 +157,24 @@ nav#tabs button.active span { background: var(--acc-soft); }
 .item .chev { color: var(--hint); font-size: 22px; }
 .item .tog { font-size: 10px; font-weight: 700; color: var(--acc); background: var(--acc-soft); padding: 2px 6px; border-radius: 6px; vertical-align: 2px; }
 #hint-area { margin-top: 6px; }
+
+/* Kuzatuv */
+.tap { display: block; width: 100%; text-align: left; }
+.ava { width: 40px; height: 40px; border-radius: 50%; background: var(--card2); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; flex: none; }
+.st { font-weight: 600; font-size: 14px; color: var(--hint); white-space: nowrap; }
+.st.ok { color: var(--acc); }
+.st.bad, .danger { color: var(--danger); }
+.split { justify-content: space-between; margin-top: 12px; }
+.sub-title { font-family: var(--display); font-size: 20px; overflow-wrap: anywhere; }
+button.item { width: 100%; background: none; border-radius: 0; text-align: left; border-bottom: 1px solid var(--line); }
+button.item .w, button.item .t { display: block; }
+.chev { color: var(--hint); font-size: 22px; }
+.center { text-align: center; }
+.qr { width: min(240px, 70vw); border-radius: 14px; }
+.link-text { margin-top: 10px; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+.bars { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; align-items: end; text-align: center; font-size: 12px; color: var(--hint); }
+.bars i { display: block; background: var(--acc); border-radius: 6px; margin: 4px 0 6px; }
+.bars i.zero { background: var(--line); }
+.ticks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: 15px; }
+.ticks li::before { content: "✓"; color: var(--acc); font-weight: 700; margin-right: 8px; }
+.ticks.no li::before { content: "✕"; color: var(--danger); }

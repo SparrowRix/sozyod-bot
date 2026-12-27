@@ -4,6 +4,7 @@ import * as repo from './repo.js';
 import { ReviewSession, checkWord } from './review.js';
 import { parseLines, parseDeckFile } from './parse.js';
 import { parseTime, dayStartAfter } from './time.js';
+import { findInvite } from './watch.js';
 import { INTERVAL_DAYS, MASTERED_BOX } from './leitner.js';
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -38,7 +39,10 @@ Masalan: <code>apple - olma | qip-qizil olma | «ep-pl»: olmani epchillik bilan
 
 <b>Qanday ishlaydi</b>
 5 ta quti: 1, 2, 4, 8, 16 kun. To'g'ri javob — so'z keyingi qutiga o'tadi, xato — 1-qutiga qaytadi.
-5-qutidan keyin so'z «o'zlashtirilgan» hisoblanadi va 30 kunda bir so'raladi.`;
+5-qutidan keyin so'z «o'zlashtirilgan» hisoblanadi va 30 kunda bir so'raladi.
+
+<b>Ota-ona va ustozlar</b>
+Ilovada: Sozlamalar → «Ota-ona yoki ustozman». Farzand yoki o'quvchi natijasi uning roziligi bilan ko'rinadi.`;
 
 const ADMIN_HELP = `<b>Admin</b>
 To'plam yuklash: .txt yoki .csv fayl yuboring.
@@ -69,7 +73,10 @@ export function createBot(db, config, opts = {}) {
 
   bot.use(async (ctx, next) => {
     if (ctx.chat && ctx.chat.type !== 'private') return; // faqat shaxsiy chat
-    if (ctx.from) ctx.user = repo.ensureUser(db, ctx.from, now());
+    if (ctx.from) {
+      ctx.user = repo.ensureUser(db, ctx.from, now());
+      repo.touchUser(db, ctx.from.id, now());
+    }
     await next();
   });
 
@@ -390,7 +397,20 @@ Vaqtni o'zgartirish: /time 08:30`;
 
   // ---------- Umumiy ----------
 
+  /** Taklif havolasi: t.me/<bot>?start=j_<kod>. Rozilik Mini App'da so'raladi. */
+  function showInvite(ctx, code) {
+    const g = findInvite(db, code);
+    if (!g) return ctx.reply('Bu taklif havolasi eskirgan yoki ishlatilgan. Yangisini so\'rang.');
+    if (!config.webappUrl) return ctx.reply('Mini App sozlanmagan.');
+    const who = esc(g.owner_name || (g.kind === 'child' ? 'Ota-onangiz' : 'Ustoz'));
+    return ctx.reply(
+      `<b>${who}</b> ${g.kind === 'child' ? 'natijalaringizni kuzatmoqchi' : `sizni «${esc(g.name)}» guruhiga taklif qildi`}.\nNimalar ko'rinishini o'qib, o'zingiz qaror qiling.`,
+      { parse_mode: 'HTML', reply_markup: new InlineKeyboard().webApp('Taklifni ko\'rish', `${config.webappUrl}/?join=${g.code}`) },
+    );
+  }
+
   bot.command('start', (ctx) => {
+    if (ctx.match?.startsWith('j_')) return showInvite(ctx, ctx.match.slice(2));
     const hi = `Salom, ${esc(ctx.from.first_name || '')}! 👋\n\n`;
     if (config.webappUrl) {
       return ctx.reply(

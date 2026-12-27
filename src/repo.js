@@ -18,13 +18,18 @@ export function getUser(db, id) {
   return db.prepare('SELECT * FROM users WHERE id = ?').get(id);
 }
 
-const USER_FIELDS = new Set(['mode', 'new_per_day', 'remind_enabled', 'remind_time', 'last_remind_date']);
+const USER_FIELDS = new Set(['mode', 'new_per_day', 'remind_enabled', 'remind_time', 'last_remind_date', 'observer']);
 
 export function updateUser(db, id, fields) {
   for (const [k, v] of Object.entries(fields)) {
     if (!USER_FIELDS.has(k)) throw new Error(`unknown field ${k}`);
     db.prepare(`UPDATE users SET ${k} = ? WHERE id = ?`).run(v, id);
   }
+}
+
+/** Oxirgi kirgan vaqti (daqiqasiga ko'pi bilan bir marta yoziladi). */
+export function touchUser(db, id, now = Date.now()) {
+  db.prepare('UPDATE users SET last_seen = ? WHERE id = ? AND (last_seen IS NULL OR last_seen <= ?)').run(now, id, now - 60_000);
 }
 
 /** Eslatma vaqtini o'rnatish: bugun o'tib ketgan bo'lsa — bugun yubormaymiz. */

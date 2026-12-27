@@ -18,6 +18,9 @@ Mini App (`web/`, kutubxonasiz): bosh sahifa (bugungi reja, qutilar, aniqlik), t
   Yangi so'z bilan birinchi tanishuv doim kartochka.
 - Kunlik yangi so'zlar limiti (5–30), kunlik eslatma (`/time 08:30`, Toshkent vaqti).
 - `/stats`: qutilar bo'yicha, o'zlashtirilganlar, streak, aniqlik (bugun / 7 kun / jami).
+- **Kuzatuv** (ota-ona, ustoz): Sozlamalarda «Ota-ona yoki ustozman» yoqiladi, taklif havolasi yoki QR kod yuboriladi.
+  Bola rozi bo'lgach kirgan vaqti, mashq davomiyligi (javoblar orasidan taxminiy), aniqligi, qutilari va qiyin so'zlari
+  ko'rinadi. Kuzatuvchi faqat ko'radi; bola Sozlamalarda istalgan payt chiqadi.
 - Tungi SQLite backup (`data/backups`, 14 kun), ixtiyoriy Telegram'ga yuborish.
 
 ## Texnik
@@ -36,8 +39,9 @@ src/
   scheduler.js  eslatmalar va backup
   time.js       Toshkent vaqti
   web.js        Mini App: statik fayllar + JSON API
+  watch.js      kuzatuv: guruhlar, taklif va rozilik, natijalar
   auth.js       Telegram initData tekshiruvi
-web/            Mini App interfeysi (index.html, app.js, style.css)
+web/            Mini App interfeysi (index.html, app.js, qr.js, style.css)
 scripts/dev-web.js  lokal ko'rish: npm run dev:web
 ```
 
