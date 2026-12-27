@@ -1,6 +1,6 @@
-# Lunch Splitter'ning deploy/Caddyfile oxiriga qo'shiladigan blok.
-# Sertifikatni Caddy o'zi oladi: vocab.tradenet.uz A-yozuvi serverga ko'rsatishi kerak.
-vocab.tradenet.uz {
+# Umumiy Caddyfile (~/services/caddy/Caddyfile) oxiriga qo'shiladigan blok.
+# HTTPS'ni Cloudflare Tunnel beradi, Caddy'ga so'rov http orqali keladi — shuning uchun http://.
+http://vocab.tripster-tour.uz {
 	encode zstd gzip
 
 	header {
