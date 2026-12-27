@@ -1,0 +1,253 @@
+# A2 daraja, 1-qism
+## Asosiy daraja, A2 words, part 1
+#@ level A2
+being - mavjudot; bo'lish (be)
+still - hali ham, hamon
+state - davlat, shtat, holat
+better - yaxshiroq (good)
+since - -dan beri, -dan buyon; chunki
+own - o'z, shaxsiy; ega bo'lmoq
+without - -siz, holda
+found - topdi (find); asos solmoq
+ever - hech qachon, qachondir
+put - qo'ymoq
+company - kompaniya, shirkat
+few - bir nechta, oz
+let - ruxsat bermoq, qo'ymoq
+real - haqiqiy, real
+set - qo'ymoq, o'rnatmoq; to'plam
+thought - fikr; o'yladi (think)
+however - biroq, ammo
+top - tepa, yuqori
+care - g'amxo'rlik; qayg'urmoq
+times - marta, karra; zamonlar (time)
+already - allaqachon
+anything - biror narsa, har narsa
+nothing - hech narsa
+person - shaxs, odam
+grandson - nabira (o'g'il)
+enough - yetarli
+told - aytdi (tell)
+yet - hali; lekin
+once - bir marta, bir vaqtlar
+support - qo'llab-quvvatlamoq; yordam
+including - shu jumladan, bilan birga
+power - kuch, quvvat, hokimiyat
+seen - ko'rilgan (see)
+came - keldi (come)
+side - tomon, yon
+went - bordi, ketdi (go)
+less - kamroq
+line - chiziq, qator, navbat
+order - buyurtma, tartib; buyurmoq
+service - xizmat
+together - birga
+war - urush
+whole - butun
+story - hikoya, voqea
+least - eng kam
+within - ichida, doirasida
+able - qodir, qila oladigan
+early - erta
+granddaughter - nabira (qiz)
+information - ma'lumot, axborot
+local - mahalliy
+oh - oh, voy
+post - post, xabar; pochta
+thanks - rahmat
+ago - oldin, avval
+others - boshqalar
+fact - fakt, dalil
+half - yarim
+often - tez-tez, ko'pincha
+become - bo'lmoq, aylanmoq
+death - o'lim
+almost - deyarli
+history - tarix
+lost - yo'qotdi, yo'qolgan (lose)
+wrong - noto'g'ri
+along - bo'ylab
+anyone - har kim, birortasi
+else - boshqa, yana
+pretty - chiroyli; ancha
+remember - eslamoq, esda tutmoq
+bit - bir oz, bo'lak
+hit - urmoq
+probably - ehtimol, balki
+niece - jiyan (qiz)
+saying - maqol, gap
+yeah - ha (so'zlashuv)
+close - yopmoq; yaqin
+international - xalqaro
+past - o'tmish; o'tgan
+possible - mumkin, ehtimoliy
+human - inson; insoniy
+move - harakatlanmoq, ko'chmoq
+community - jamiyat, jamoa
+saw - ko'rdi (see); arra
+special - maxsus, alohida
+future - kelajak
+million - million
+police - politsiya
+stay - qolmoq
+taken - olingan (take)
+reason - sabab
+soon - tez orada
+turn - burilmoq, aylantirmoq; navbat
+check - tekshirmoq; chek
+myself - o'zim
+yourself - o'zing, o'zingiz
+although - garchi
+light blue - havorang
+living - hayot, turmush; tirik
+market - bozor
+plan - reja; rejalashtirmoq
+quite - ancha, juda
+education - ta'lim
+front - old, old tomon
+bring - olib kelmoq
+example - misol
+experience - tajriba
+heard - eshitdi (hear)
+program - dastur
+type - tur, xil; yozmoq (klaviaturada)
+chance - imkoniyat, tasodif
+study - o'qimoq, o'rganmoq; tadqiqot
+action - harakat
+clear - aniq, toza, tiniq
+gave - berdi (give)
+himself - o'zi (erkak)
+outside - tashqarida
+cost - narx; turmoq (narxi)
+cut - kesmoq
+instead - o'rniga
+moment - lahza, on
+thinking - fikrlash, tafakkur
+colorful - rang-barang
+town - shaharcha, shahar
+fight - jang qilmoq, urishmoq; jang
+fine - yaxshi; jarima
+hear - eshitmoq
+rest - dam olish; qolgan qism
+space - bo'shliq, joy, koinot
+land - yer, quruqlik; qo'nmoq
+miss - sog'inmoq, o'tkazib yubormoq
+project - loyiha
+strong - kuchli
+especially - ayniqsa
+similar - o'xshash
+above - yuqorida, ustida
+club - klub
+perfect - mukammal, a'lo
+county - okrug, tuman
+couple - juftlik, bir nechta
+happen - sodir bo'lmoq, yuz bermoq
+hold - ushlamoq, o'tkazmoq
+inside - ichida
+online - onlayn
+return - qaytmoq, qaytarmoq
+test - sinov, test; sinamoq
+apricot - o'rik
+view - ko'rinish, fikr
+break - sindirmoq; tanaffus
+event - voqea, tadbir
+member - a'zo
+middle - o'rta
+present - sovg'a; hozirgi; taqdim etmoq
+result - natija
+training - mashg'ulot, trening
+wish - xohlamoq, tilamoq; tilak
+design - dizayn, loyiha
+finally - nihoyat
+gold - oltin
+gone - ketgan (go)
+guess - taxmin qilmoq
+interest - qiziqish, foiz
+brought - olib keldi (bring)
+certain - aniq, ma'lum
+church - cherkov
+east - sharq
+medical - tibbiy
+bill - hisob, qonun loyihasi
+director - direktor, rejissyor
+sound - tovush, ovoz
+usually - odatda
+plum - olxo'ri
+follow - ergashmoq, kuzatmoq
+lives - hayotlar (life); yashaydi (live)
+reading - o'qish
+round - dumaloq; raund
+save - saqlamoq, qutqarmoq
+stand - turmoq
+stuff - narsalar
+whatever - nima bo'lsa ham
+drive - haydamoq
+fast - tez
+feeling - his, tuyg'u
+felt - his qildi (feel)
+match - o'yin, gugurt; mos kelmoq
+model - model, namuna
+size - o'lcham
+step - qadam
+central - markaziy
+forward - oldinga
+hey - hoy, salom
+paid - to'ladi, to'langan (pay)
+attention - diqqat, e'tibor
+hate - nafratlanmoq, yomon ko'rmoq; nafrat
+led - boshqardi, olib bordi (lead)
+lower - pastroq, quyi (low); tushirmoq, pasaytirmoq
+raspberry - malina
+natural - tabiiy
+quality - sifat
+send - yubormoq, jo'natmoq
+style - uslub, stil, moda
+amazing - ajoyib, hayratlanarli
+blood - qon
+complete - to'liq, tugallangan; tugatmoq, yakunlamoq
+oil - yog', neft
+related - bog'liq, aloqador, qarindosh
+serious - jiddiy
+title - sarlavha, nom, unvon
+add - qo'shmoq
+article - maqola, modda (qonunda), artikl
+born - tug'ilgan (bear)
+decision - qaror
+enjoy - zavqlanmoq, rohatlanmoq
+french - fransuz, fransuzcha
+kill - o'ldirmoq
+perhaps - balki, ehtimol
+poor - kambag'al, bechora, yomon (sifati)
+website - veb-sayt
+written - yozilgan (write)
+choice - tanlov
+tangerine - mandarin
+continue - davom etmoq, davom ettirmoq
+cover - yopmoq, qoplamoq; muqova, qopqoq
+pick - tanlamoq, termoq
+race - poyga, irq
+seem - tuyulmoq, ko'rinmoq
+simple - oddiy, sodda
+simply - shunchaki, oddiygina
+staff - xodimlar, shtat
+began - boshladi (begin)
+built - qurdi, qurilgan (build)
+career - karyera, kasb yo'li
+crazy - jinni, telba, aqldan ozgan
+figure - raqam, shakl, qomat; tushunmoq (figure out)
+modern - zamonaviy
+safe - xavfsiz; seyf
+version - versiya, talqin
+voice - ovoz
+writing - yozish, yozuv
+army - armiya, qo'shin
+goal - maqsad, gol
+huge - ulkan, juda katta
+okay - mayli, yaxshi, xo'p
+practice - amaliyot, mashq; mashq qilmoq
+towards - tomon, sari
+kiwi - kivi
+access - kirish, ruxsat; kirmoq
+below - pastda, ostida
+deep - chuqur
+mark - belgi, baho; belgilamoq

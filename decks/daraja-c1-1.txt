@@ -1,0 +1,188 @@
+# C1 daraja
+## Yuqori daraja, C1 words
+#@ level C1
+senate - senat
+liberal - liberal
+premier - bosh vazir; eng yaxshi, birinchi
+entitled - huquqli; nomlangan
+gross - yalpi; jirkanch
+commissioner - komissar, vakil
+mill - tegirmon, fabrika
+constitutional - konstitutsiyaviy
+faculty - fakultet, qobiliyat
+implementation - amalga oshirish, joriy etish
+treaty - shartnoma
+equity - adolat, kapital ulushi
+petition - petitsiya, ariza
+regime - rejim, tuzum
+eligible - huquqli, munosib
+execution - ijro, qatl
+vessel - kema, idish, tomir
+acquisition - sotib olish, egallash
+federation - federatsiya
+fiscal - moliyaviy, soliqqa oid
+spectrum - spektr, doira
+venture - tavakkalchilik, korxona; tavakkal qilmoq
+divine - ilohiy
+treasury - g'aznachilik, xazina
+backing - qo'llab-quvvatlash
+regulatory - tartibga soluvchi, nazorat (ga oid)
+subsequently - keyinchalik, so'ngra
+custody - vasiylik, qamoqda saqlash
+integrity - halollik, yaxlitlik
+legitimate - qonuniy, asosli
+advocate - himoyachi, tarafdor; yoqlamoq
+arc - yoy
+imperial - imperiya (ga oid), imperatorlik
+implement - amalga oshirmoq, joriy etmoq
+solely - faqat, yolg'iz
+advisory - ogohlantirish; maslahat beruvchi
+bias - tarafkashlik, g'arazlilik
+consecutive - ketma-ket
+compliance - muvofiqlik, rioya qilish
+lease - ijara; ijaraga bermoq
+notion - tushuncha, fikr
+resolve - hal qilmoq; qat'iyat
+surveillance - kuzatuv, nazorat
+testimony - guvohlik, ko'rsatma
+counsel - maslahat, advokat; maslahat bermoq
+embrace - quchoqlamoq, qabul qilmoq
+indigenous - mahalliy, tub (aholi)
+legislature - qonun chiqaruvchi organ, parlament
+preliminary - dastlabki, oldindan
+yield - hosil, daromad; bermoq, yon bermoq
+stake - ulush, garov, qoziq
+conviction - ishonch, (sud) hukmi
+judicial - sud, sudga oid
+provision - ta'minlash, (shartnoma) qoidasi
+accordance - muvofiqlik (in accordance with)
+alike - o'xshash, bir xil
+applicable - qo'llaniladigan, tegishli
+breach - buzish, buzilish
+corresponding - mos, tegishli
+courtesy - xushmuomalalik, odob
+mandatory - majburiy
+reportedly - xabarlarga ko'ra
+adjacent - qo'shni, yonma-yon
+entity - ob'ekt, tashkilot, sub'ekt
+bankruptcy - bankrotlik
+cognitive - kognitiv, aqliy
+generic - umumiy, oddiy
+array - qator, massiv
+consensus - kelishuv, yakdillik
+jurisdiction - yurisdiksiya, vakolat
+monetary - pul, monetar
+governance - boshqaruv, idora qilish
+lawsuit - sud da'vosi
+merit - fazilat, xizmat; loyiq bo'lmoq
+provincial - viloyatga oid, provinsial
+hostile - dushmanona, adovatli
+outlook - nuqtai nazar, istiqbol, dunyoqarash
+quantum - kvant
+reign - hukmronlik; hukmronlik qilmoq
+span - davr, oraliq, ko'lam
+allegedly - go'yoki, aytilishicha
+deficit - kamomad, taqchillik
+elaborate - murakkab, batafsil; batafsil tushuntirmoq
+presumably - ehtimol, taxminan
+pronounced - yaqqol, aniq
+prosecution - ayblov, prokuratura, jinoiy ta'qib
+realm - soha, qirollik, olam
+median - mediana, o'rta
+proceeds - tushum, daromad
+stance - pozitsiya, nuqtai nazar
+thesis - dissertatsiya, tezis
+audit - audit, tekshiruv
+likewise - xuddi shunday, shuningdek
+nonetheless - shunga qaramay, baribir
+pipeline - quvur, quvur liniyasi
+sentiment - his-tuyg'u, kayfiyat, fikr
+thereby - shu bilan, shu tufayli
+threshold - ostona, chegara
+tribal - qabilaviy
+verdict - hukm, qaror
+accommodate - joylashtirmoq, sig'dirmoq, moslashmoq
+aesthetic - estetik
+gauge - o'lchov asbobi; o'lchamoq, baholamoq
+ideology - mafkura, ideologiya
+inclusion - kiritish, qamrab olish
+namely - ya'ni, aynan
+premises - bino, hudud
+utterly - butunlay, mutlaqo
+harassment - tazyiq, bezovta qilish
+notably - ayniqsa, xususan
+acute - o'tkir
+admiral - admiral
+civic - fuqarolik, shahar
+crude - xom; qo'pol
+dash - chiziqcha; otilmoq
+institutional - institutsional
+interim - vaqtinchalik, muvaqqat
+magnitude - kattalik, miqyos
+pledge - va'da; va'da bermoq
+affiliate - filial, sho'ba
+clause - band, modda; gap (grammatika)
+cluster - to'da, guruh
+evident - ravshan, aniq
+facilitate - osonlashtirmoq, yengillashtirmoq
+feat - jasorat, qahramonlik
+instrumental - muhim rol o'ynagan; cholg'u
+offset - qoplamoq, muvozanatlamoq
+rehabilitation - reabilitatsiya, tiklanish
+wicked - yovuz, ayyor
+acoustic - akustik
+archive - arxiv
+compelling - ishonarli, jozibali
+defendant - ayblanuvchi, javobgar
+doctrine - ta'limot, doktrina
+hazard - xavf
+intact - butun, shikastlanmagan
+capitalism - kapitalizm
+certification - sertifikatlash
+configuration - sozlama, konfiguratsiya
+incentive - rag'bat
+inclusive - o'z ichiga olgan, inklyuziv
+merger - birlashish, qo'shilish
+succession - ketma-ketlik, vorislik
+thereafter - shundan keyin
+circulation - aylanish, muomala
+conscience - vijdon
+explicit - aniq, ochiq
+fraction - kasr; ulush
+infantry - piyoda qo'shin
+integral - ajralmas, muhim
+maritime - dengizga oid
+nominee - nomzod
+reconstruction - qayta qurish
+revelation - vahiy, fosh bo'lish
+viable - hayotiy, amalga oshiriladigan
+amid - orasida, o'rtasida
+depot - ombor, depo
+herald - jarchi, darakchi; e'lon qilmoq
+meditation - meditatsiya, mulohaza
+rhetoric - ritorika, notiqlik
+secular - dunyoviy
+sovereign - suveren, mustaqil; hukmdor
+aggregate - umumiy, yig'indi
+grove - bog', daraxtzor
+modeling - modellashtirish; modellik
+optimal - optimal, eng maqbul
+profound - chuqur, teran
+prosecutor - prokuror
+robust - mustahkam, baquvvat
+terrain - joy, relyef
+virtue - fazilat, ezgulik
+automotive - avtomobil (sohasiga oid)
+conjunction - bog'lovchi; birgalik
+descent - tushish; kelib chiqish
+discharge - chiqarish, bo'shatish; chiqarmoq
+imaging - tasvirlash, tasvir olish
+litigation - sud jarayoni, da'vo
+readily - osonlik bilan, bajonidil
+regiment - polk
+siege - qamal
+tenure - lavozim muddati, egalik
+delegation - delegatsiya, vakillar
+demographic - demografik
+impose - majburlamoq, joriy qilmoq
+manuscript - qo'lyozma

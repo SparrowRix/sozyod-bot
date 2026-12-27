@@ -1,0 +1,253 @@
+# B2 daraja, 1-qism
+## O'rtadan yuqori daraja, B2 words, part 1
+#@ level B2
+against - qarshi
+issue - masala, muammo; son (jurnal)
+policy - siyosat
+federal - federal
+league - liga
+range - oraliq, diapazon
+currently - hozirda, ayni paytda
+district - tuman, hudud
+minister - vazir
+standard - standart, me'yor
+peace - tinchlik
+association - uyushma, assotsiatsiya
+capital - poytaxt, kapital; bosh (harf)
+committee - qo'mita
+conference - konferensiya, anjuman
+credit - kredit, qarz; ishonch
+justice - adolat, odil sudlov
+claim - da'vo qilmoq, ta'kidlamoq; da'vo
+insurance - sug'urta
+majority - ko'pchilik
+administration - ma'muriyat, boshqaruv
+approach - yondashuv; yaqinlashmoq
+defense - mudofaa, himoya
+commercial - tijorat; reklama
+impact - ta'sir
+analysis - tahlil
+commission - komissiya, haq (vositachilik)
+literally - so'zma-so'z, rostdan ham
+thus - shunday qilib, shu tariqa
+congress - kongress, qurultoy
+theory - nazariya
+agency - agentlik
+executive - rahbar; ijroiya
+structure - tuzilma, tuzilish
+scale - miqyos, o'lchov; tarozi
+estate - mulk, yer-mulk
+fund - fond, mablag'; moliyalashtirmoq
+target - nishon, maqsad
+foundation - asos, poydevor; jamg'arma
+edition - nashr
+institute - institut
+cast - aktyorlar tarkibi; tashlamoq
+indeed - haqiqatan, darhaqiqat
+aware - xabardor
+function - funksiya, vazifa
+progress - taraqqiyot, rivojlanish
+host - mezbon, boshlovchi
+labor - mehnat, ish kuchi
+onto - ustiga
+concerned - xavotirli, tashvishli
+investigation - tergov, tekshiruv
+parliament - parlament
+strategy - strategiya
+core - yadro, asos, o'zak
+nuclear - yadroviy
+presence - mavjudlik, hozir bo'lish
+initial - dastlabki, boshlang'ich
+session - sessiya, majlis
+transfer - o'tkazma; o'tkazmoq
+capacity - sig'im, quvvat
+governor - gubernator, hokim
+industrial - sanoat, sanoatga oid
+joint - qo'shma, birgalikdagi; bo'g'im
+purchase - xarid; sotib olmoq
+steel - po'lat
+vice - o'rinbosar, vitse-; illat
+command - buyruq; buyurmoq
+ensure - ta'minlamoq, kafolatlamoq
+labour - mehnat, ish kuchi
+attorney - advokat, huquqshunos
+debt - qarz
+launch - ishga tushirmoq; uchirish
+originally - dastlab, aslida
+supreme - oliy
+appeal - murojaat, shikoyat
+appropriate - mos, munosib
+era - davr
+factor - omil
+platform - platforma
+regarding - haqida, bo'yicha
+squad - otryad, jamoa
+sector - sektor, soha
+identity - shaxs, o'ziga xoslik
+numerous - ko'plab, son-sanoqsiz
+urban - shahar, shaharga oid
+approximately - taxminan
+corporate - korporativ
+determined - qat'iyatli
+distribution - taqsimot, tarqatish
+phase - bosqich, faza
+revenue - daromad
+context - kontekst, mazmun
+coverage - qamrov, yoritish (OAV)
+funding - moliyalashtirish, mablag'
+ministry - vazirlik
+mode - rejim, usul
+estimated - taxminiy, taxminan hisoblangan
+selection - tanlov, saralash
+theme - mavzu
+assembly - yig'ilish, assambleya; yig'ish (montaj)
+combination - birikma, kombinatsiya
+conservative - konservativ, mo'tadil
+desire - istak, xohish; istamoq
+largely - asosan, ko'p jihatdan
+relevant - tegishli, dolzarb
+upset - xafa, ranjigan; xafa qilmoq
+facility - inshoot, muassasa, imkoniyat
+reserve - zaxira; band qilmoq
+assistance - yordam, ko'mak
+bond - aloqa, bog'liqlik; obligatsiya
+circumstances - sharoit, holatlar (circumstance)
+corporation - korporatsiya
+folks - odamlar, oila a'zolari
+gender - jins
+motion - harakat; taklif
+resolution - qaror, hal qilish, aniqlik (ekran)
+admit - tan olmoq, qabul qilmoq
+dedicated - sodiq, fidoyi; bag'ishlangan
+load - yuk; yuklamoq
+senator - senator
+understood - tushundi, tushunilgan (understand)
+academic - akademik, ilmiy
+academy - akademiya
+assume - taxmin qilmoq, faraz qilmoq
+competitive - raqobatbardosh, raqobatli
+navy - harbiy dengiz floti
+opposition - muxolifat, qarshilik
+scheme - sxema, reja
+storage - saqlash, ombor
+tend - moyil bo'lmoq, parvarish qilmoq
+ultimately - oxir-oqibat
+combat - jang; kurashmoq
+constitution - konstitutsiya
+consumer - iste'molchi
+counter - peshtaxta, hisoblagich
+depression - tushkunlik, depressiya
+employment - bandlik, ish
+exclusive - eksklyuziv, mutlaq
+laid - qo'ydi, yotqizdi (lay)
+latter - keyingisi, oxirgisi
+manufacturing - ishlab chiqarish
+personnel - xodimlar, shaxsiy tarkib
+perspective - nuqtai nazar, istiqbol
+promote - targ'ib qilmoq, lavozimini oshirmoq
+severe - og'ir, qattiq
+tournament - turnir, musobaqa
+ban - taqiqlamoq; taqiq
+carbon - uglerod
+deputy - o'rinbosar, deputat
+existence - mavjudlik, borliq
+legislation - qonunchilik
+maintenance - ta'mirlash, texnik xizmat
+manner - usul, tarz, odob
+origin - kelib chiqish, manba
+panel - panel, hay'at
+relief - yengillik, yordam
+resistance - qarshilik
+retail - chakana savdo
+somewhat - biroz, qisman
+empire - imperiya
+expansion - kengayish
+heavily - qattiq, kuchli darajada
+incident - hodisa, voqea
+significantly - sezilarli darajada
+contest - tanlov, musobaqa
+marine - dengiz, dengizga oid; dengiz piyodasi
+officially - rasman
+peak - cho'qqi, eng yuqori nuqta
+portion - qism, ulush, porsiya
+reform - islohot
+secondary - ikkinchi darajali, o'rta (maktab)
+suffering - azob, iztirob
+ultimate - yakuniy, eng oliy
+conduct - o'tkazmoq, olib bormoq; xulq
+debut - debyut, ilk chiqish
+engaged - unashtirilgan, band
+external - tashqi
+license - litsenziya, guvohnoma
+presidential - prezidentlik, prezidentga oid
+principal - asosiy; direktor (maktab)
+therapy - terapiya, davolash
+clinical - klinik
+commander - qo'mondon
+defeat - mag'lubiyat; yengmoq
+defence - mudofaa, himoya
+fed - ovqatlantirdi (feed)
+suspect - gumonlanuvchi; gumon qilmoq
+swear - qasam ichmoq, so'kinmoq
+convention - anjuman, qurultoy, konvensiya
+equivalent - teng, ekvivalent
+fairly - ancha, adolatli
+outstanding - ajoyib, taniqli; to'lanmagan
+rid - qutulmoq, xalos bo'lmoq (get rid of)
+contemporary - zamonaviy
+criticism - tanqid
+effectively - samarali
+extensive - keng, keng qamrovli
+formation - shakllanish, tuzilish
+initially - dastlab
+pride - g'urur, faxr
+settlement - aholi punkti, kelishuv
+sought - izladi, qidirdi (seek)
+surrounding - atrofdagi, o'rab turgan
+vast - ulkan, keng
+consistent - izchil, barqaror
+necessarily - albatta, majburan
+partnership - hamkorlik, sheriklik
+primarily - asosan, birinchi navbatda
+regardless - qaramay, qat'i nazar
+relative - qarindosh; nisbiy
+stable - barqaror, mustahkam; otxona
+circuit - zanjir, sxema, aylana yo'l
+extent - daraja, hajm
+harm - zarar; zarar yetkazmoq
+healthcare - sog'liqni saqlash
+immigration - immigratsiya
+mount - tog'; o'rnatmoq, chiqmoq
+occur - sodir bo'lmoq, yuz bermoq
+province - viloyat, provinsiya
+recognition - tan olinish, tanish
+reputation - obro', nom
+strongly - qattiq, kuchli
+accused - ayblanuvchi
+assessment - baholash
+bound - bog'langan, (bound to) albatta; (bind)
+contrast - qarama-qarshilik, farq
+extension - kengaytma, uzaytirish
+infrastructure - infratuzilma
+offensive - haqoratli; hujum
+poverty - qashshoqlik, kambag'allik
+processing - qayta ishlash, ishlov berish
+qualified - malakali
+sensitive - sezgir, nozik
+superior - yuqori, ustun; boshliq
+transition - o'tish
+violent - zo'ravon, shiddatli
+acid - kislota
+administrative - ma'muriy
+alongside - yonida, bilan birga
+anxiety - xavotir, tashvish
+enforcement - ijro etish, majburiy bajarish
+informed - xabardor
+penalty - jarima, penalti
+rating - reyting, baho
+refer - murojaat qilmoq, ishora qilmoq
+respectively - mos ravishda
+assault - hujum, tajovuz
+awareness - xabardorlik, ong
+exposure - ta'sir, oshkor bo'lish
+guarantee - kafolat; kafolatlamoq

@@ -44,6 +44,27 @@ test('mavzular: bo\'lim, daraja, o\'lcham va takrorlanmas so\'zlar', () => {
   assert.equal(parseDeckFile('# A\n#@ boshqa Z9\na - b', 'x').category, null);
 });
 
+test('darajalar: har so\'z bitta darajada, tarjimasi asosiy to\'plamlar bilan bir xil', () => {
+  const known = new Set();
+  for (const f of files.filter((x) => !x.startsWith('daraja-'))) for (const p of load(f).pairs) known.add(`${p.word}|${p.translation}`);
+  const seen = new Set();
+  const perLevel = {};
+  for (const f of files.filter((x) => x.startsWith('daraja-'))) {
+    const d = load(f);
+    assert.equal(d.category, 'level', f);
+    assert.equal(f.slice(7, 9).toUpperCase(), d.level, f);
+    assert.ok(d.pairs.length >= 150 && d.pairs.length <= 260, `${f}: ${d.pairs.length}`);
+    perLevel[d.level] = (perLevel[d.level] ?? 0) + d.pairs.length;
+    for (const p of d.pairs) {
+      // boshqa tarjima bilan kelsa, foydalanuvchiga bitta so'z ikki marta tushadi
+      assert.ok(known.has(`${p.word}|${p.translation}`), `${f}: ${p.word} - ${p.translation}`);
+      assert.ok(!seen.has(p.word.toLowerCase()), `takror: ${p.word}`);
+      seen.add(p.word.toLowerCase());
+    }
+  }
+  assert.deepEqual(Object.keys(perLevel).sort(), ['A1', 'A2', 'B1', 'B2', 'C1']);
+});
+
 test('to\'plam bo\'limi saqlanadi; bo\'limsiz qayta yuklash uni o\'chirmaydi', () => {
   const db = openDb(':memory:');
   repo.ensureUser(db, { id: 1, first_name: 'A' });
@@ -77,6 +98,11 @@ test('yangi so\'zlar: tanlangan mavzu oldinda, u yerda avvaldan bor so\'z ham', 
   assert.deepEqual(repo.newCards(db, 1, 2).map((c) => c.word), ['the', 'of']);
   assert.equal(repo.subscribe(db, 1, topic.deckId), 1);
   assert.deepEqual(repo.newCards(db, 1, 3).map((c) => c.word), ['apple', 'pear', 'the']);
+  // daraja mavzudan keyin, qolganlaridan oldin
+  const lvl = repo.upsertDeck(db, { name: 'L', category: 'level', level: 'A1', pairs: w('and', 'zoo') });
+  repo.subscribe(db, 1, lvl.deckId);
+  assert.deepEqual(repo.newCards(db, 1, 5).map((c) => c.word), ['apple', 'pear', 'and', 'zoo', 'the']);
+  assert.deepEqual(repo.listDecks(db, 1).map((d) => d.name), ['M', 'L', 'F']);
   assert.deepEqual(repo.newCards(db, 1, 0), []);
 });
 

@@ -1,0 +1,256 @@
+# B1 daraja, 6-qism
+## O'rta daraja, B1 words, part 6
+#@ level B1
+surprisingly - ajablanarli darajada, kutilmaganda
+approve - ma'qullamoq, tasdiqlamoq
+architect - me'mor, arxitektor
+console - konsol, pult; tasalli bermoq
+exhausted - juda charchagan, holdan toygan
+fabric - mato, gazlama
+fabulous - ajoyib, afsonaviy
+freak - g'alati odam, ishqiboz
+frustrated - hafsalasi pir bo'lgan, asabiylashgan
+glorious - shonli, ajoyib
+myth - afsona, mif
+predict - bashorat qilmoq, oldindan aytmoq
+rebel - isyonchi, qo'zg'olonchi; isyon ko'tarmoq
+separately - alohida, ayrim holda
+torn - yirtilgan (tear)
+unbelievable - aql bovar qilmaydigan, ishonib bo'lmaydigan
+widow - beva ayol
+adjust - sozlamoq, moslashtirmoq, moslashmoq
+animated - jonli, animatsion
+charming - maftunkor, yoqimli
+computing - hisoblash, kompyuter texnologiyalari
+concentrate - diqqatni jamlamoq, jamlamoq
+consequence - oqibat, natija
+continent - qit'a
+curse - la'nat, so'kish; la'natlamoq
+drain - kanalizatsiya, ariq; oqizib yubormoq
+freely - erkin, bemalol
+graduation - bitiruv, o'qishni tugatish
+hint - ishora, maslahat; shama qilmoq
+horizon - ufq
+miserable - baxtsiz, ayanchli
+quantity - miqdor, son
+adorable - juda yoqimli, shirin
+ashamed - uyalgan, xijolat
+demon - iblis, jin
+elder - katta (yoshdagi), oqsoqol
+halfway - yarim yo'lda, o'rtada
+independently - mustaqil ravishda
+interactive - interaktiv
+observe - kuzatmoq, rioya qilmoq
+packing - qadoqlash, yig'ishtirish
+pulse - puls, tomir urishi
+subscription - obuna
+traditionally - an'anaviy ravishda
+apology - uzr, kechirim so'rash
+belonging - mansublik, tegishlilik
+declare - e'lon qilmoq, bildirmoq
+detect - aniqlamoq, payqamoq
+embarrassed - xijolat bo'lgan, uyalgan
+foul - qoidabuzarlik (sport); iflos, yoqimsiz
+accountant - hisobchi
+graph - grafik
+hack - buzib kirmoq (kompyuter), chopmoq
+interact - o'zaro ta'sir qilmoq, muloqot qilmoq
+measurement - o'lchash, o'lcham
+rhythm - ritm, maqom
+spam - spam
+stack - uyum, taxlam; taxlamoq
+surgical - jarrohlik (sifat)
+tide - suv ko'tarilishi (dengiz), oqim
+backwards - orqaga, teskari
+clearing - o'rmon ochiqligi, tozalash
+cope - uddalamoq, bardosh bermoq
+emotionally - hissiy jihatdan
+immigrant - immigrant, muhojir
+inspiring - ilhomlantiruvchi
+invention - ixtiro
+lineup - tarkib, saf
+magnificent - muhtasham, ajoyib
+mathematical - matematik
+meantime - shu orada
+pricing - narx belgilash, narxlash
+recreation - dam olish, hordiq
+spite - g'araz, adovat; qaramay (in spite of)
+sponsor - homiy; homiylik qilmoq
+transform - o'zgartirmoq, aylantirmoq
+workplace - ish joyi
+differ - farq qilmoq
+harvest - hosil; hosil yig'moq
+headline - sarlavha
+insist - turib olmoq, talab qilmoq
+junk - keraksiz narsa, chiqindi
+navigation - navigatsiya, yo'l topish
+profitable - foydali, daromadli
+reject - rad etmoq
+semester - semestr
+arch - ark, ravoq, gumbaz
+bounce - sakramoq, irg'imoq
+broadcasting - eshittirish, efirga uzatish
+cannon - to'p (qurol)
+convenience - qulaylik
+instructor - o'qituvchi, instruktor
+machinery - mashinalar, texnika
+starter - boshlovchi; birinchi taom
+voltage - kuchlanish, voltaj
+width - kenglik, en
+advisor - maslahatchi
+aluminum - alyuminiy
+creativity - ijodkorlik
+delicate - nozik, mayin
+disappointment - umidsizlik, hafsala pir bo'lishi
+insert - qo'ymoq, kiritmoq
+orchestra - orkestr
+privately - xususiy tarzda, yolg'iz
+secretly - yashirincha
+specially - maxsus, ayniqsa
+sympathy - hamdardlik
+upside - ustki tomon, afzallik
+clerk - kotib, xizmatchi
+donation - xayriya, ehson
+inspire - ilhomlantirmoq
+kindness - mehribonlik
+lottery - lotereya
+prescription - retsept
+survivor - tirik qolgan odam
+vaccine - vaksina
+accurately - aniq, to'g'ri
+cylinder - silindr
+entrepreneur - tadbirkor
+honesty - halollik, rostgo'ylik
+infant - go'dak, chaqaloq
+insult - haqorat; haqorat qilmoq
+liking - yoqtirish, moyillik
+propose - taklif qilmoq
+quarterly - choraklik, har chorakda
+spark - uchqun
+steep - tik
+uncertain - noaniq, ishonchsiz
+upload - yuklamoq (internetga)
+adapt - moslashmoq, moslashtirmoq
+atomic - atom, atomga oid
+colleague - hamkasb
+construct - qurmoq, tuzmoq
+cord - shnur, arqon
+expose - fosh qilmoq, ochmoq
+financially - moliyaviy jihatdan
+furious - g'azablangan
+harbour - port, bandargoh
+mistaken - adashgan, noto'g'ri
+pity - achinish, afsus
+refugee - qochqin
+satisfy - qoniqtirmoq
+seasonal - mavsumiy
+sensible - oqilona, aqlli
+admire - qoyil qolmoq, hayratlanmoq
+bachelor - bakalavr; bo'ydoq
+continuously - uzluksiz
+curiosity - qiziquvchanlik
+delight - zavq, xursandchilik
+fortunate - omadli, baxtli
+fortunately - baxtga, xayriyatki
+frustrating - asabga tegadigan
+minibus - mikroavtobus
+geographic - geografik
+grasp - ushlamoq; tushunmoq
+handy - qulay, foydali
+harmful - zararli
+madness - jinnilik, telbalik
+memorable - esda qolarli
+portable - ko'chma, olib yuriladigan
+resign - iste'foga chiqmoq
+robbery - talonchilik, o'g'irlik
+suspicion - shubha
+sweep - supurmoq
+therapist - terapevt, psixoterapevt
+thorough - puxta, sinchkov
+boarding - (samolyotga) chiqish, pansion
+canvas - kanvas, kanop
+circular - doira shaklidagi; sirkulyar xat
+coincidence - tasodif
+deceased - marhum
+employ - ishga olmoq, ishlatmoq
+forbidden - taqiqlangan (forbid)
+investor - investor, sarmoyador
+lightly - yengil
+marble - marmar
+melt - erimoq
+oath - qasamyod
+offence - jinoyat, huquqbuzarlik
+packaging - qadoq, qadoqlash
+prediction - bashorat, prognoz
+preview - oldindan ko'rish
+rapper - reper
+socially - ijtimoiy jihatdan
+tab - yorliq, tab
+tricky - qiyin, mushkul
+ambitious - shuhratparast, katta maqsadli
+blend - aralashtirmoq; aralashma
+critic - tanqidchi
+documentation - hujjatlar, hujjatlashtirish
+dramatically - keskin, sezilarli darajada
+elegant - nafis, chiroyli
+feast - ziyofat, bayram
+internationally - xalqaro miqyosda
+licensing - litsenziyalash
+mainland - materik, asosiy quruqlik
+marking - belgi, baholash
+pencil - qalam
+punish - jazolamoq
+relieved - yengil tortgan, xotirjam bo'lgan
+spouse - turmush o'rtog'i
+supervisor - rahbar, nazoratchi
+tense - tarang, asabiy; (grammatik) zamon
+terrifying - dahshatli, qo'rqinchli
+adviser - maslahatchi
+anatomy - anatomiya
+cement - sement
+consist - iborat bo'lmoq
+generator - generator
+illusion - xayol, illyuziya
+incorrect - noto'g'ri
+locate - topmoq, joylashtirmoq
+neighbourhood - mahalla, atrof
+oppose - qarshi chiqmoq
+overtime - qo'shimcha ish vaqti, qo'shimcha vaqt
+postal - pochta, pochtaga oid
+refund - pulni qaytarish; pulni qaytarmoq
+risky - xavfli, tavakkalli
+scam - firibgarlik, aldov
+sober - hushyor, mast emas
+supervision - nazorat
+swap - almashtirmoq; almashish
+terrified - dahshatga tushgan, juda qo'rqqan
+threaten - tahdid qilmoq
+thrilled - juda xursand
+unconscious - behush, ongsiz
+workforce - ishchi kuchi
+bloom - gullamoq; gul
+bore - zeriktirmoq; zerikarli odam; ko'tardi (bear)
+bundle - to'plam, bog'lam
+guild - gildiya, uyushma
+impress - taassurot qoldirmoq
+incoming - kiruvchi, kelayotgan
+mentor - ustoz, murabbiy
+occupy - egallamoq, bosib olmoq
+offended - xafa bo'lgan, ranjigan
+pierce - teshmoq, sanchimoq
+reunion - qayta uchrashuv, diydor ko'rishish
+satisfying - qoniqarli, mamnun qiluvchi
+soundtrack - saundtrek, film musiqasi
+spine - umurtqa pog'onasi
+steering - boshqarish, rul
+thankful - minnatdor
+translate - tarjima qilmoq
+unclear - noaniq, tushunarsiz
+coloured - rangli
+donor - donor, homiy
+educate - o'qitmoq, tarbiyalamoq
+fierce - shiddatli, vahshiy
+illustration - rasm, illyustratsiya
+leisure - bo'sh vaqt, hordiq
+lend - qarz bermoq
+luckily - baxtga, omadga

@@ -1,0 +1,254 @@
+# A2 daraja, 4-qism
+## Asosiy daraja, A2 words, part 4
+#@ level A2
+grass - o't, maysa
+journalist - jurnalist
+passenger - yo'lovchi
+collect - yig'moq, to'plamoq
+honour - sharaf, hurmat
+hook - ilmoq, ilgak
+hunter - ovchi
+programming - dasturlash
+remind - eslatmoq
+scary - qo'rqinchli
+tray - patnis
+spell - harflab aytmoq; sehr
+sword - qilich
+tongue - til (a'zo)
+asleep - uxlab yotgan, uyquda
+coat - palto, kurtka
+daddy - dadajon, ota
+drove - haydadi (drive)
+salary - maosh, ish haqi
+tube - naycha, quvur, trubka
+chemistry - kimyo
+cotton - paxta
+discount - chegirma
+exit - chiqish; chiqmoq
+fancy - chiroyli, hashamatli; yoqtirmoq
+leather - charm, teri
+lyrics - qo'shiq matni
+reporter - muxbir, reportyor
+rob - o'g'irlamoq, talamoq
+singapore - Singapur
+stretch - cho'zmoq, cho'zilmoq
+tear - ko'z yoshi; yirtmoq
+ate - yedi (eat)
+blues - blyuz (musiqa), g'amginlik
+stove - gaz plita
+delicious - mazali
+flood - toshqin, suv bosishi
+swing - arg'imchoq; tebranmoq, silkitmoq
+tail - dum
+twin - egizak
+brave - jasur, botir
+difficulty - qiyinchilik
+priest - ruhoniy
+shake - silkitmoq, titramoq
+shore - qirg'oq, sohil
+teen - o'smir
+uniform - forma; bir xil
+wooden - yog'och, yog'ochdan yasalgan
+fighter - jangchi, kurashchi
+frozen - muzlagan (freeze)
+painful - og'riqli
+pound - funt
+bite - tishlamoq; tishlash
+mask - niqob
+midnight - yarim tun
+packed - to'la, gavjum
+praise - maqtov; maqtamoq
+rocket - raketa
+bat - ko'rshapalak, kaltak
+napkin - salfetka
+bow - ta'zim qilmoq; kamon
+devil - shayton, iblis
+goodbye - xayr
+sauce - sous
+slide - sirpanmoq; slayd
+stem - poya, o'zak
+talented - iste'dodli
+throat - tomoq
+wisdom - donolik, hikmat
+beast - yirtqich hayvon, maxluq
+celebration - bayram, nishonlash
+celebrity - mashhur odam
+coaching - murabbiylik
+fool - ahmoq; aldamoq
+jet - reaktiv samolyot, oqim
+lifestyle - turmush tarzi
+lighting - yoritish
+mall - savdo markazi
+polish - sayqallamoq; polyak, polyakcha
+relax - dam olmoq, bo'shashmoq
+ton - tonna
+wore - kiydi (wear)
+alarm - signal, budilnik, xavotir
+boil - qaynatmoq
+breathing - nafas olish
+globe - globus, yer shari
+logo - logotip
+peaceful - tinch, osoyishta
+photographer - fotograf, suratchi
+pin - to'g'nag'ich, pin-kod
+satisfied - mamnun, qoniqqan
+stranger - notanish odam, begona
+tap - jo'mrak; chertmoq, bosmoq
+tourism - turizm
+copper - mis
+hilarious - juda kulgili
+opera - opera
+breathe - nafas olmoq
+clip - klip, qisqich
+exam - imtihon
+instrument - asbob, cholg'u
+lover - sevgili, oshiq
+brick - g'isht
+garage - garaj
+gathering - yig'ilish, to'planish
+lonely - yolg'iz, tanho
+outer - tashqi
+pipe - quvur, trubka
+fry - qovurmoq
+poem - she'r
+powder - kukun, poroshok
+rude - qo'pol, odobsiz
+seventh - yettinchi
+signature - imzo
+spider - o'rgimchak
+bullet - o'q
+dirt - kir, loy, tuproq
+habit - odat
+pat - silamoq, ohista urmoq
+shoe - poyabzal, tufli
+spy - josus, ayg'oqchi; josuslik qilmoq
+tunnel - tunnel
+baker - novvoy
+brush - cho'tka; cho'tkalamoq
+differently - boshqacha, turlicha
+disgusting - jirkanch, yoqimsiz
+maker - ishlab chiqaruvchi, yaratuvchi
+outdoor - ochiq havodagi, tashqi
+palm - kaft, palma
+pole - ustun, qutb
+pub - pab, pivoxona
+reception - qabul, qabulxona
+chalk - bo'r
+rubber - rezina, kauchuk
+shed - shiypon, ombor; to'kmoq
+snake - ilon
+strict - qat'iy, qattiqqo'l
+bin - axlat qutisi, chelak
+biology - biologiya
+cruise - kruiz, dengiz sayohati
+delete - o'chirmoq
+dig - qazimoq
+employer - ish beruvchi
+fever - isitma
+handsome - kelishgan, chiroyli
+lightning - chaqmoq
+magical - sehrli
+outfit - kiyim, libos
+pleasant - yoqimli
+safely - xavfsiz, eson-omon
+touching - ta'sirli
+useless - foydasiz
+fence - devor, panjara, to'siq
+highlight - eng muhim lahza; ajratib ko'rsatmoq
+hood - kapyushon, kapot
+hung - osdi, osilgan (hang)
+nail - mix, tirnoq
+glue - yelim
+poet - shoir
+scientist - olim
+skip - o'tkazib yubormoq, sakramoq
+stole - o'g'irladi (steal)
+wealthy - boy, badavlat
+bronze - bronza
+caring - g'amxo'r
+cave - g'or
+communicate - muloqot qilmoq
+eighth - sakkizinchi
+flip - ag'darmoq, otmoq
+prisoner - mahbus, asir
+wrap - o'ramoq
+yoga - yoga
+beside - yonida
+boot - etik
+coin - tanga
+colored - rangli
+electronics - elektronika
+overnight - tunda, bir kechada
+poster - plakat, afisha
+tobacco - tamaki
+basement - yerto'la
+chill - salqinlik; sovutmoq, dam olmoq
+builder - quruvchi
+clue - ishora, kalit (topishmoq)
+costume - kostyum, libos
+garbage - axlat, chiqindi
+heating - isitish
+lap - tizza (o'tirganda), aylana (poyga)
+mixture - aralashma
+runner - yuguruvchi
+sadly - afsuski, g'amgin
+slept - uxladi (sleep)
+spray - purkagich, sprey; purkamoq
+barrel - bochka, (miltiq) stvoli
+boxing - boks
+dressing - (salat) sousi, bog'lam
+gentle - muloyim, yumshoq
+jam - murabbo, (yo'l) tirbandlik
+rat - kalamush
+shine - porlamoq, yaltiramoq
+ash - kul
+bubble - pufakcha, ko'pik
+gentleman - janob
+hammer - bolg'a
+icon - belgi, ikonka, timsol
+marathon - marafon
+hairdresser - sartarosh
+rocky - toshloq, qoyali
+scratch - tirnamoq, qashimoq; tirnalgan joy
+shy - uyatchan, tortinchoq
+strictly - qat'iy, faqat
+sunshine - quyosh nuri
+warrior - jangchi
+bacon - bekon (cho'chqa go'shti)
+burst - yorilmoq, portlamoq
+earthquake - zilzila, yer silkinishi
+elderly - keksa, qariyalar
+medication - dori, dori-darmon
+podcast - podkast
+wallet - hamyon
+awake - uyg'oq; uyg'onmoq
+buffalo - buyvol, bizon
+dining - ovqatlanish
+instruction - ko'rsatma, yo'riqnoma
+invitation - taklif, taklifnoma
+lean - suyanmoq, egilmoq; oriq
+pearl - marvarid, dur
+plug - vilka, tiqin
+scream - qichqirmoq, baqirmoq; qichqiriq
+stairs - zinapoya
+sweat - ter; terlamoq
+firefighter - o't o'chiruvchi
+teenage - o'smir, o'smirlik
+thunder - momaqaldiroq
+wrestling - kurash
+arrow - o'q, strelka
+bend - egilmoq, bukmoq; burilish
+cage - qafas
+cheers - salomat bo'ling, rahmat
+closet - shkaf, javon
+eagle - burgut
+eaten - yeyilgan (eat)
+gentlemen - janoblar (gentleman)
+helicopter - vertolyot
+mud - loy
+ski - chang'i; chang'i uchmoq
+skilled - malakali, mohir
+washing - yuvish, kir yuvish
+banner - banner, bayroq
+blew - puflad, esdi (blow)
+deer - bug'u, kiyik

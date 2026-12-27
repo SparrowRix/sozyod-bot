@@ -1,0 +1,256 @@
+# B1 daraja, 4-qism
+## O'rta daraja, B1 words, part 4
+#@ level B1
+arrival - kelish, yetib kelish
+badly - yomon, qattiq
+chase - quvmoq; quvish
+concrete - beton; aniq
+deeply - chuqur
+explanation - tushuntirish, izoh
+fiction - badiiy adabiyot, to'qima
+ideal - ideal, mukammal
+legend - afsona, rivoyat
+mood - kayfiyat
+muscle - muskul, mushak
+passion - ishtiyoq, ehtiros
+producer - prodyuser, ishlab chiqaruvchi
+rank - unvon, daraja
+retired - nafaqadagi
+savings - jamg'arma
+shadow - soya
+tag - yorliq, teg
+thread - ip
+wage - ish haqi, maosh
+confident - ishonchli, o'ziga ishongan
+custom - odat, urf; buyurtma bo'yicha
+electricity - elektr, elektr toki
+horror - dahshat, qo'rquv
+plain - oddiy, sodda; tekislik
+reveal - oshkor qilmoq, ochmoq
+afterwards - keyin, so'ngra
+anger - g'azab, jahl
+architecture - arxitektura, me'morchilik
+assist - yordam bermoq
+belt - kamar
+capture - qo'lga olmoq, tutmoq
+dressed - kiyingan
+economics - iqtisodiyot (fan)
+efficient - samarali
+electrical - elektr, elektrik
+hunting - ov, ovchilik
+lab - laboratoriya
+participate - qatnashmoq, ishtirok etmoq
+rarely - kamdan-kam, kam
+skill - mahorat, ko'nikma
+comfort - qulaylik; tasalli bermoq
+crack - yoriq; yorilmoq
+dramatic - keskin, dramatik
+illness - kasallik
+inspiration - ilhom
+lately - yaqinda, so'nggi paytlarda
+memorial - yodgorlik
+priority - ustuvorlik
+root - ildiz
+beet - lavlagi
+telephone - telefon
+abandoned - tashlab ketilgan, tashlandiq
+annoying - jonga tegadigan, zerikarli
+conclusion - xulosa
+confirm - tasdiqlamoq
+decent - munosib, odobli, durust
+delay - kechikish; kechiktirmoq
+insane - aqldan ozgan, telba
+landing - qo'nish
+layer - qatlam
+organic - organik
+recall - eslamoq; qaytarib olmoq
+smooth - silliq, ravon
+sudden - to'satdan, kutilmagan
+thrown - otilgan, tashlangan (throw)
+broadcast - efirga uzatmoq; eshittirish
+citizen - fuqaro
+compete - raqobatlashmoq, bellashmoq
+disaster - falokat, ofat
+equally - teng, bir xil darajada
+fallen - yiqilgan, tushgan (fall)
+fitness - fitnes, jismoniy tayyorgarlik
+friendship - do'stlik
+lifetime - umr, butun hayot
+liquid - suyuqlik; suyuq
+narrow - tor, ensiz
+physics - fizika
+reflect - aks ettirmoq, o'ylamoq
+refuse - rad etmoq, bosh tortmoq
+resource - resurs, manba
+shell - qobiq, chig'anoq
+translation - tarjima
+experiment - tajriba, eksperiment
+occasion - voqea, holat, munosabat
+pace - sur'at, qadam
+pope - Rim papasi
+possession - egalik, mulk
+sixth - oltinchi
+spin - aylanmoq, aylantirmoq
+suitable - mos, yaroqli
+vital - hayotiy, juda muhim
+agriculture - qishloq xo'jaligi
+currency - valyuta, pul birligi
+exhibition - ko'rgazma
+funeral - dafn marosimi
+introduce - tanishtirmoq, joriy etmoq
+publishing - noshirlik, nashr qilish
+regret - afsuslanmoq; afsus
+resort - kurort, dam olish maskani
+routine - kundalik tartib, odat
+seed - urug'
+summary - xulosa, qisqacha mazmun
+achievement - yutuq, muvaffaqiyat
+automatic - avtomatik
+begun - boshlangan (begin)
+behaviour - xulq-atvor, xatti-harakat
+divorce - ajrashish; ajrashmoq
+extraordinary - g'ayrioddiy, favqulodda
+frequency - chastota, takrorlanish
+gaming - kompyuter o'yinlari, geyming
+gene - gen
+heritage - meros
+landscape - manzara, landshaft
+organisation - tashkilot
+privacy - shaxsiy daxlsizlik, maxfiylik
+regard - hurmat, e'tibor; hisoblamoq
+roughly - taxminan, qo'pol
+script - ssenariy, skript, yozuv
+banking - bank ishi
+dozen - o'n ikkita, dyujina
+exception - istisno
+expand - kengaytirmoq, kengaymoq
+gorgeous - juda chiroyli, ajoyib
+grateful - minnatdor
+luxury - hashamat, dabdaba
+poll - so'rovnoma, ovoz berish
+absence - yo'qlik, kelmaslik
+bull - buqa
+contribute - hissa qo'shmoq
+deny - inkor qilmoq, rad etmoq
+extend - uzaytirmoq, kengaytirmoq
+fame - shuhrat, mashhurlik
+genetic - genetik
+impressed - qoyil qolgan, taassurot olgan
+instant - lahza; bir zumda, tezkor
+punishment - jazo
+reader - o'quvchi, kitobxon
+sum - summa, yig'indi
+upcoming - bo'lajak, yaqinlashayotgan
+alert - ogohlantirish, xavf signali; hushyor
+arena - arena, maydon
+boom - gumburlash, keskin o'sish
+column - ustun, kolonka
+crossing - o'tish joyi, chorraha
+elementary - boshlang'ich, oddiy
+genius - daho
+precious - qimmatbaho, aziz
+pregnancy - homiladorlik
+pretend - o'zini ko'rsatmoq, go'yo qilmoq
+reward - mukofot; mukofotlamoq
+spinach - ismaloq
+trap - tuzoq
+wildlife - yovvoyi tabiat
+aggressive - tajovuzkor, agressiv
+bang - gumburlash; urmoq
+complaint - shikoyat
+courage - jasorat
+cure - davo; davolamoq
+desperate - umidsiz, chorasiz
+eve - arafa
+feedback - fikr-mulohaza, qayta aloqa
+manual - qo'llanma; qo'lda bajariladigan
+nursing - hamshiralik, parvarish
+preparation - tayyorgarlik
+punch - musht; mushtlamoq
+railroad - temir yo'l
+romance - ishqiy munosabat, romantika
+trailer - treyler, tirkama
+underground - yer osti; metro
+announcement - e'lon
+biological - biologik
+chip - chip, bo'lakcha
+dare - jur'at qilmoq
+database - ma'lumotlar bazasi
+documentary - hujjatli film; hujjatli
+explore - o'rganmoq, tadqiq qilmoq
+fewer - kamroq (few)
+grave - qabr; jiddiy
+investigate - tergov qilmoq, tekshirmoq
+jazz - jaz
+laboratory - laboratoriya
+literary - adabiy
+presentation - taqdimot
+psychology - psixologiya
+steady - barqaror, bir tekis
+symbol - ramz, belgi
+terminal - terminal, bekat
+triple - uch karra, uchlik
+unlikely - ehtimoldan yiroq
+darkness - qorong'ilik
+edit - tahrir qilmoq
+fortune - boylik, omad
+hardware - apparat ta'minoti, temir buyumlar
+phrase - ibora
+physically - jismonan
+similarly - xuddi shunday
+accounting - buxgalteriya hisobi
+alien - o'zga sayyoralik, chet ellik
+awkward - noqulay
+certificate - sertifikat, guvohnoma
+default - standart (sukut bo'yicha); to'lamaslik
+disabled - nogiron; o'chirilgan
+drag - sudramoq
+educated - o'qimishli, bilimli
+furniture - mebel
+intelligent - aqlli
+loop - halqa, sikl
+recover - tuzalmoq, tiklamoq
+reliable - ishonchli
+rely - ishonmoq, tayanmoq
+ruling - qaror, hukm; hukmron
+sacrifice - qurbonlik; qurbon qilmoq
+succeed - muvaffaqiyat qozonmoq
+tale - ertak, hikoya
+timing - vaqtni tanlash, vaqt
+worship - ibodat, sig'inish; sig'inmoq
+bass - bas
+bloody - qonli
+filter - filtr; filtrlamoq
+galaxy - galaktika
+involve - jalb qilmoq, o'z ichiga olmoq
+knight - ritsar, (shaxmat) ot
+mature - yetuk; yetilmoq
+printing - chop etish, bosib chiqarish
+pump - nasos
+revenge - qasos, o'ch
+slip - sirpanmoq, toyilmoq
+spare - zaxira, ehtiyot; ayamoq
+specialist - mutaxassis
+submit - topshirmoq, yubormoq
+surprising - ajablanarli, kutilmagan
+volunteer - ko'ngilli
+acceptable - maqbul, qabul qilsa bo'ladigan
+challenging - qiyin, murakkab
+chaos - tartibsizlik, xaos
+concentration - diqqat, konsentratsiya
+dawn - tong, sahar
+frequent - tez-tez bo'ladigan
+shocked - hayratda qolgan, larzaga tushgan
+stroke - insult, zarba; silamoq
+tune - kuy, ohang; sozlamoq
+wherever - qayerda bo'lmasin
+announce - e'lon qilmoq
+bold - dadil, jasur; qalin (shrift)
+classical - klassik, mumtoz
+convince - ishontirmoq
+examination - imtihon, tekshiruv
+homeless - uysiz
+mainstream - asosiy oqim; keng tarqalgan
+panic - vahima, sarosima; vahimaga tushmoq
+worn - kiyilgan, eskirgan (wear)
+arrangement - kelishuv, tartib, joylashtirish

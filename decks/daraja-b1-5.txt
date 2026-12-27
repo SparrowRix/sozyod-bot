@@ -1,0 +1,257 @@
+# B1 daraja, 5-qism
+## O'rta daraja, B1 words, part 5
+#@ level B1
+dill - shivit
+enormous - ulkan, juda katta
+forgive - kechirmoq
+oxygen - kislorod
+screw - vint, shurup; burab mahkamlamoq
+shelter - boshpana, panoh
+artificial - sun'iy
+deposit - omonat, depozit; qo'ymoq
+destination - manzil, borish joyi
+diverse - xilma-xil, turli
+export - eksport; eksport qilmoq
+gather - yig'moq, to'planmoq
+jealous - rashkchi, hasadgo'y
+relate - bog'liq bo'lmoq, aloqador bo'lmoq
+toxic - zaharli
+upgrade - yangilash, takomillashtirish; yangilamoq
+actively - faol
+blessed - muborak, baxtli
+casual - oddiy, kundalik, tasodifiy
+discipline - intizom, fan sohasi
+essay - insho, esse
+instantly - darhol, bir zumda
+legendary - afsonaviy
+suggestion - taklif, maslahat
+unexpected - kutilmagan
+accidentally - tasodifan, bexosdan
+affordable - hamyonbop, arzon
+amateur - havaskor
+briefly - qisqacha
+canal - kanal, ariq
+departure - jo'nash, ketish
+explosion - portlash
+imagination - tasavvur, xayol
+leaf - barg
+nasty - yoqimsiz, jirkanch, yomon
+pension - pensiya, nafaqa
+permit - ruxsatnoma; ruxsat bermoq
+portrait - portret
+streaming - striming, onlayn translyatsiya
+twist - burilish; burmoq
+unemployment - ishsizlik
+backup - zaxira, zaxira nusxa
+beaten - yengilgan, kaltaklangan (beat)
+bitter - achchiq
+clinic - klinika, shifoxona
+correctly - to'g'ri
+creator - yaratuvchi, ijodkor
+detective - detektiv, tergovchi
+disability - nogironlik
+farming - dehqonchilik
+gradually - asta-sekin
+holder - egasi, ushlagich
+identical - bir xil, aynan o'xshash
+manufacturer - ishlab chiqaruvchi
+nonsense - bema'nilik, safsata
+repeatedly - qayta-qayta, takror
+sink - rakovina; cho'kmoq
+attract - jalb qilmoq, tortmoq
+demonstrate - ko'rsatmoq, namoyish qilmoq
+depend - bog'liq bo'lmoq, ishonmoq
+developer - dasturchi, ishlab chiquvchi
+generous - saxiy
+loyal - sodiq
+mentally - ruhan, aqlan
+opponent - raqib
+patch - yamoq; yamamoq
+patience - sabr, toqat
+pollution - ifloslanish
+punk - pank
+radar - radar
+regards - salom, hurmat bilan (regard)
+striking - ko'zga tashlanadigan, hayratlanarli
+villa - villa
+wireless - simsiz
+adopt - qabul qilmoq, asrab olmoq
+anytime - istalgan vaqt
+bacteria - bakteriyalar (bacterium)
+blade - tig', pichoq
+confusion - chalkashlik, sarosima
+customs - bojxona, urf-odatlar
+dealer - diler, sotuvchi
+destiny - taqdir
+distant - uzoq
+emotion - his-tuyg'u, hissiyot
+excitement - hayajon
+exploration - tadqiqot, o'rganish
+filling - to'ldirish, plomba (tish)
+graphics - grafika
+humor - hazil, yumor
+lit - yoqdi, yoritilgan (light)
+nightmare - dahshatli tush, qo'rqinchli tush
+preserve - saqlamoq, asramoq
+ranking - reyting, o'rin
+sandy - qumli
+situated - joylashgan
+uncomfortable - noqulay
+weakness - zaiflik
+widespread - keng tarqalgan
+accessible - ochiq, foydalanish oson
+animation - animatsiya
+assignment - topshiriq, vazifa
+parsley - petrushka
+balanced - muvozanatli
+contents - mundarija, tarkib (content)
+endless - cheksiz, tugamas
+examine - tekshirmoq, ko'rikdan o'tkazmoq
+grain - don, g'alla
+grid - to'r, panjara
+identification - aniqlash, shaxsni tasdiqlash
+liver - jigar
+parliamentary - parlament (ga oid)
+physician - shifokor
+rifle - miltiq
+stressed - stressga tushgan, asabiylashgan
+tropical - tropik
+unnecessary - keraksiz, ortiqcha
+vintage - eski uslubdagi, vintaj
+adoption - asrab olish, qabul qilish
+anonymous - anonim, noma'lum
+artistic - badiiy, san'atga oid
+aviation - aviatsiya
+beloved - sevimli, aziz
+bless - duo qilmoq, baraka bermoq
+crush - ezmoq, maydalamoq; (yashirin) sevgi
+decrease - kamaymoq, kamaytirmoq; kamayish
+diabetes - qandli diabet
+genre - janr
+lens - linza, ob'ektiv
+magnetic - magnitli, magnit
+mysterious - sirli, jumboqli
+reflection - aks, mulohaza
+scandal - janjal, mojaro
+treasure - xazina, boylik
+trophy - kubok, sovrin
+unfair - adolatsiz, nohaq
+apologize - kechirim so'ramoq, uzr so'ramoq
+creature - maxluq, jonzot
+deadly - halokatli, o'ldiradigan
+flew - uchdi (fly)
+ours - bizniki
+parade - parad, namoyish
+paradise - jannat
+politician - siyosatchi
+presidency - prezidentlik
+react - munosabat bildirmoq, javob qaytarmoq
+realistic - real, haqqoniy
+satisfaction - qoniqish, mamnunlik
+sometime - qachondir, bir kuni
+sporting - sportga oid, sport
+convenient - qulay
+crop - hosil, ekin
+embarrassing - uyatli, noqulay
+harbor - bandargoh, port
+inform - xabar bermoq, ma'lum qilmoq
+quietly - jimgina, sekin
+scholarship - stipendiya, grant
+screening - tekshiruv, ko'rik; (film) namoyishi
+tackle - hal qilmoq, kurashmoq
+timeline - xronologiya, vaqt jadvali
+urgent - shoshilinch, zudlik bilan
+workshop - ustaxona, seminar
+aboard - bortda, (kema) ichida
+accent - talaffuz, urg'u, aksent
+beam - nur, to'sin
+blank - bo'sh, toza
+depressed - tushkun, ruhan ezilgan
+horn - shox, (avtomobil) signali
+install - o'rnatmoq
+inventory - inventar, ro'yxat
+lecture - ma'ruza
+meaningful - mazmunli, ma'noli
+motivated - g'ayratli, rag'batlangan
+organ - a'zo, organ
+patrol - patrul, qo'riqlash
+peer - tengdosh; tikilmoq
+pile - uyum, to'da
+rod - tayoq, sterjen
+tragedy - fojia
+activist - faol, aktivist
+boundary - chegara
+cabin - kabina, kulba
+combine - birlashtirmoq, qo'shmoq
+companion - hamroh, yo'ldosh
+controller - nazoratchi, kontroller
+disc - disk
+fascinating - maftunkor, juda qiziqarli
+flexible - moslashuvchan, egiluvchan
+goodness - yaxshilik, ezgulik
+guilt - aybdorlik, ayb
+haven - boshpana, panoh
+iconic - ramziy, mashhur
+lip - lab
+mechanics - mexanika
+miracle - mo'jiza
+observation - kuzatish, kuzatuv
+owe - qarzdor bo'lmoq
+profession - kasb
+publisher - nashriyot, noshir
+theft - o'g'irlik
+valve - klapan, ventil
+visa - viza
+athletic - sportga oid, baquvvat
+charm - joziba, maftunkorlik, tumor
+tailor - tikuvchi
+climbing - alpinizm, ko'tarilish
+cruel - shafqatsiz, berahm
+deadline - oxirgi muddat
+dive - sho'ng'imoq
+divide - bo'lmoq, ajratmoq
+heal - davolamoq, tuzalmoq
+journalism - jurnalistika
+resume - davom ettirmoq; rezyume
+ridge - tizma, qir
+tribe - qabila
+unfortunate - baxtsiz, omadsiz
+ace - tuz (karta), usta
+artwork - san'at asari
+attraction - diqqatga sazovor joy, jozibadorlik
+defender - himoyachi
+dental - tish, stomatologik
+entertaining - qiziqarli, ko'ngilochar
+grip - ushlash, changal; mahkam ushlamoq
+handful - bir hovuch, ozgina
+nowadays - hozirgi kunda, bugungi kunda
+overview - umumiy sharh
+preference - afzallik, tanlov
+respected - hurmatli, obro'li
+selfish - xudbin, egoist
+silk - ipak
+booth - kabina, stend
+citizenship - fuqarolik
+cycling - velosipedda yurish, velosport
+facial - yuzga oid, yuz
+hunger - ochlik
+import - import; olib kirmoq
+matching - mos, mos keladigan
+poorly - yomon, sifatsiz
+pose - keltirib chiqarmoq, (rasmga) tushmoq; poza
+provider - ta'minotchi, provayder
+publish - nashr qilmoq, chop etmoq
+rental - ijara
+shocking - dahshatli, hayratlanarli
+anxious - xavotirli, bezovta
+darling - azizim, jonim
+delighted - juda xursand, mamnun
+heated - qizg'in, isitilgan
+invisible - ko'rinmas
+leak - sizish, oqish; sizib chiqmoq, oqmoq
+receiver - qabul qiluvchi, (telefon) go'shagi
+recommendation - tavsiya
+setup - sozlash, o'rnatish, tuzilma
+slot - tirqish, uyacha, vaqt oralig'i
+smash - sindirmoq, parchalamoq
+statue - haykal

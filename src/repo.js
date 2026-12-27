@@ -144,18 +144,18 @@ export function countDue(db, userId, now = Date.now()) {
   return db.prepare('SELECT COUNT(*) n FROM cards WHERE user_id = ? AND box > 0 AND due_at <= ?').get(userId, now).n;
 }
 
-/** Yangi so'zlar: avval tanlangan mavzulardagisi (aks holda 500 talik to'plam orqasida qolib ketadi), keyin qo'shilish tartibida. */
+/** Yangi so'zlar: avval tanlangan mavzulardagisi, keyin darajadagisi (aks holda 500 talik to'plam orqasida qolib ketadi), keyin qo'shilish tartibida. */
 export function newCards(db, userId, limit) {
   if (limit <= 0) return [];
   return db
     .prepare(
       `SELECT * FROM cards WHERE user_id = ? AND box = 0
-       ORDER BY (word, translation) IN (
-         SELECT w.word, w.translation FROM user_decks u JOIN decks d ON d.id = u.deck_id AND d.category = 'topic'
+       ORDER BY ${['topic', 'level'].map((c) => `(word, translation) IN (
+         SELECT w.word, w.translation FROM user_decks u JOIN decks d ON d.id = u.deck_id AND d.category = '${c}'
          JOIN deck_words w ON w.deck_id = d.id WHERE u.user_id = ?
-       ) DESC, id LIMIT ?`,
+       ) DESC`).join(', ')}, id LIMIT ?`,
     )
-    .all(userId, userId, limit);
+    .all(userId, userId, userId, limit);
 }
 
 /** Bugun yana nechta yangi so'z o'rganish mumkin. */
@@ -305,7 +305,7 @@ export function listDecks(db, userId) {
       `SELECT d.id, d.name, d.description, d.category, d.level,
               (SELECT COUNT(*) FROM deck_words w WHERE w.deck_id = d.id) AS words,
               EXISTS (SELECT 1 FROM user_decks u WHERE u.deck_id = d.id AND u.user_id = ?) AS subscribed
-       FROM decks d ORDER BY d.category IS NOT 'topic', d.level, d.name COLLATE NOCASE`,
+       FROM decks d ORDER BY CASE d.category WHEN 'topic' THEN 0 WHEN 'level' THEN 1 ELSE 2 END, d.level, d.name COLLATE NOCASE`,
     )
     .all(userId);
 }

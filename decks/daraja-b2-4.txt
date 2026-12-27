@@ -1,0 +1,253 @@
+# B2 daraja, 4-qism
+## O'rtadan yuqori daraja, B2 words, part 4
+#@ level B2
+excellence - mukammallik, a'lo sifat
+momentum - sur'at, impuls
+nationwide - butun mamlakat bo'ylab, umummilliy
+nomination - nomzod qilib ko'rsatish, nominatsiya
+notable - diqqatga sazovor, mashhur
+obligation - majburiyat
+optical - optik
+specialized - ixtisoslashgan, maxsus
+submission - topshirish, taqdim etish, bo'ysunish
+tremendous - ulkan, juda katta, ajoyib
+valued - qadrli, qimmatli
+accommodation - turar joy, yashash joyi
+assure - ishontirmoq, kafolatlamoq
+ballot - saylov byulleteni, ovoz berish
+blessing - baraka, duo, ne'mat
+cemetery - qabriston
+compact - ixcham, zich
+consulting - konsalting, maslahat berish
+demonstration - namoyish, ko'rsatish
+detection - aniqlash, topish
+expertise - mahorat, bilim, ekspertiza
+indication - belgi, ishora, alomat
+intensive - jadal, intensiv
+intimate - yaqin, samimiy, shaxsiy
+politically - siyosiy jihatdan
+rational - oqilona, ratsional
+spectacular - ajoyib, hayratlanarli
+streak - chiziq, ketma-ketlik
+technological - texnologik
+temporarily - vaqtincha
+tolerance - bag'rikenglik, chidamlilik
+accomplish - bajarmoq, amalga oshirmoq
+adequate - yetarli, munosib
+alter - o'zgartirmoq
+comeback - qaytish, qayta tiklanish
+diesel - dizel
+disturbing - bezovta qiluvchi, tashvishli
+effectiveness - samaradorlik
+exceptional - alohida, favqulodda, istisno
+frankly - ochig'i, ochiqchasiga
+hatred - nafrat
+ignorant - johil, nodon, bexabar
+majesty - ulug'vorlik, oliy hazrat
+medieval - o'rta asrlarga oid
+mobility - harakatchanlik, mobillik
+orientation - yo'nalish, mo'ljal, orientatsiya
+savage - yovvoyi, vahshiy
+sophisticated - murakkab, nafis, zamonaviy
+static - statik, harakatsiz
+supportive - qo'llab-quvvatlovchi
+warfare - urush, jang olib borish
+withdraw - (pul) yechib olmoq, chekinmoq, qaytarib olmoq
+withdrawal - chekinish, (pul) yechish
+aging - qarish, keksayish
+authentic - haqiqiy, asl
+collar - yoqa
+comply - bo'ysunmoq, rioya qilmoq
+enhance - yaxshilamoq, oshirmoq
+finale - final, yakuniy qism
+ignorance - johillik, bilmaslik
+intermediate - o'rta (daraja), oraliq
+opposing - qarama-qarshi, raqib
+placement - joylashtirish, ishga joylash
+shallow - sayoz, yuzaki
+strengthen - mustahkamlamoq, kuchaytirmoq
+thermal - issiqlik, termal
+analyst - tahlilchi
+cease - to'xtatmoq, to'xtamoq
+chapel - kichik cherkov, ibodatxona
+dimensional - o'lchovli
+eager - ishtiyoqli, intiluvchan
+elect - saylamoq
+essence - mohiyat, asos
+mob - olomon, to'da
+modest - kamtar, oddiy
+orbit - orbita
+passive - passiv, sust
+peninsula - yarim orol
+reasonably - ancha, oqilona
+remainder - qoldiq
+supplement - qo'shimcha, ilova; to'ldirmoq
+uncertainty - noaniqlik
+varied - xilma-xil, turli
+abandon - tashlab ketmoq, voz kechmoq
+accordingly - shunga muvofiq, tegishlicha
+algorithm - algoritm
+anchor - langar; boshlovchi (TV)
+axis - o'q (koordinata)
+bizarre - g'alati, ajabtovur
+complexity - murakkablik
+consultation - maslahat, konsultatsiya
+continental - qit'aviy, kontinental
+deliberately - ataylab, qasddan
+dignity - qadr-qimmat, sha'n
+dimension - o'lcham
+enthusiasm - ishtiyoq, g'ayrat
+equation - tenglama
+extract - chiqarib olmoq; parcha, ekstrakt
+flexibility - moslashuvchanlik, egiluvchanlik
+isolation - yakkalanish, izolyatsiya
+keeper - qo'riqchi, darvozabon
+pending - kutilayotgan, hal qilinmagan
+possess - ega bo'lmoq
+probability - ehtimollik
+resignation - iste'fo
+ritual - marosim, rasm-rusum
+adaptation - moslashish, moslashtirish
+civilization - sivilizatsiya, tamaddun
+evaluate - baholamoq
+formally - rasman, rasmiy ravishda
+precision - aniqlik
+preservation - saqlash, muhofaza
+reasoning - mulohaza, fikrlash
+sheer - sof, mutlaq; tik
+theoretical - nazariy
+timber - yog'och, taxta
+transparent - shaffof
+void - bo'shliq; haqiqiy emas
+voluntary - ixtiyoriy
+considerably - ancha, sezilarli darajada
+disclosure - oshkor qilish
+disposal - yo'q qilish, ixtiyor
+distinctive - o'ziga xos
+drone - dron
+escort - kuzatib bormoq; qo'riqchi
+firmly - qat'iy, mahkam
+indirect - bilvosita
+outlet - rozetka, savdo nuqtasi
+publicity - reklama, shuhrat
+recruitment - ishga yollash
+asylum - boshpana
+consistency - izchillik, barqarorlik
+denial - inkor, rad etish
+expectation - kutish, umid
+expedition - ekspeditsiya
+fossil - qazilma
+founding - asos solish
+freight - yuk
+inappropriate - nomunosib, noo'rin
+injection - ukol, in'ektsiya
+interference - aralashuv, xalaqit
+negotiate - muzokara olib bormoq
+outbreak - (kasallik) tarqalishi, boshlanish
+perfection - mukammallik
+probe - tekshirmoq; tergov, zond
+resistant - chidamli
+speculation - taxmin, chayqovchilik
+successor - voris
+dense - zich, quyuq
+desperately - umidsizlik bilan, juda qattiq
+habitat - yashash muhiti
+hydrogen - vodorod
+intake - iste'mol, qabul
+irrelevant - aloqasiz, ahamiyatsiz
+manufacture - ishlab chiqarmoq
+prey - o'lja
+armor - zirh, sovut
+autism - autizm
+caution - ehtiyotkorlik; ogohlantirmoq
+characteristic - xususiyat; xos
+clash - to'qnashuv; to'qnashmoq
+compatible - mos, muvofiq
+convincing - ishonarli
+explosive - portlovchi; portlovchi modda
+frontier - chegara
+frustration - asabiylik, hafsala pir bo'lishi
+licence - litsenziya, guvohnoma
+mandate - vakolat, mandat
+randomly - tasodifiy ravishda
+tactical - taktik
+tuition - o'qish to'lovi, ta'lim
+tumor - o'sma
+wholesale - ulgurji
+architectural - me'moriy
+artillery - artilleriya
+canyon - kanyon, dara
+clearance - ruxsat; tozalash
+countless - son-sanoqsiz
+dedication - sadoqat, bag'ishlash
+detention - hibs, qamoq
+enforce - ijro etilishini ta'minlamoq, majburlamoq
+explicitly - aniq, ochiqchasiga
+renowned - mashhur, taniqli
+scholar - olim
+stir - aralashtirmoq
+substantially - sezilarli darajada
+superb - ajoyib
+supposedly - go'yoki
+tendency - moyillik, tendensiya
+trek - uzoq piyoda sayohat
+triumph - g'alaba, zafar
+wit - zehn, hazilkashlik
+wreck - halokat, vayrona; buzmoq
+absurd - bema'ni
+appealing - jozibali, yoqimli
+bargain - arzon xarid; savdolashmoq
+collision - to'qnashuv
+compassion - rahm-shafqat, hamdardlik
+correction - tuzatish
+distress - iztirob, qayg'u
+execute - bajarmoq, ijro etmoq; qatl qilmoq
+hollow - ichi bo'sh, kovak
+homeland - vatan
+philosophical - falsafiy
+plea - iltijo, o'tinch
+reservation - bron qilish, oldindan buyurtma
+salvation - najot
+sensitivity - sezgirlik, ta'sirchanlik
+sigh - xo'rsinmoq; xo'rsinish
+synthetic - sun'iy, sintetik
+wilderness - yovvoyi tabiat, cho'l
+composite - tarkibiy, kompozit
+consequently - natijada, shuning uchun
+grind - maydalamoq, yanchmoq
+idol - but, sanam; ideal (inson)
+junction - chorraha, tutashgan joy
+leap - sakramoq; sakrash
+masses - omma, xalq ommasi
+motive - sabab, motiv
+networking - tanishlar orttirish, tarmoq aloqalari
+rebellion - qo'zg'olon, isyon
+recipient - oluvchi, qabul qiluvchi
+simulation - simulyatsiya, taqlid
+swept - supurdi, supurilgan (sweep)
+arise - paydo bo'lmoq, yuzaga kelmoq
+battlefield - jang maydoni
+costly - qimmat, qimmatga tushadigan
+directory - katalog, ma'lumotnoma
+dodge - chap bermoq, chetlab o'tmoq
+drilling - burg'ulash
+elimination - yo'q qilish, chiqarib tashlash
+halt - to'xtatmoq; to'xtash
+inability - qila olmaslik, qobiliyatsizlik
+merchandise - tovar, mahsulot
+norm - me'yor, norma
+overhead - tepada, bosh ustida; ustama xarajatlar
+prone - moyil; yuzi bilan yotgan
+revival - qayta tiklanish
+sanctuary - boshpana, muqaddas joy
+sustain - saqlab turmoq, qo'llab-quvvatlamoq
+texture - tuzilish, tekstura
+affection - mehr, muhabbat
+altitude - balandlik
+competent - malakali, qobiliyatli
+debris - vayronalar, qoldiqlar
+exceed - oshib ketmoq, ortmoq
+excluding - hisobga olmaganda, -dan tashqari
+gratitude - minnatdorlik
+indicator - ko'rsatkich
+inequality - tengsizlik

@@ -527,7 +527,7 @@
 
   // ---------------- To'plamlar ----------------
 
-  const DECK_TABS = { topic: 'Mavzular', freq: "Ko'p ishlatiladigan", other: 'Boshqalar' };
+  const DECK_TABS = { topic: 'Mavzular', level: 'Darajalar', freq: "Ko'p ishlatiladigan", other: 'Boshqalar' };
   const deckCat = (d) => (DECK_TABS[d.category] ? d.category : 'other');
   let deckTab = 'topic';
 
@@ -551,7 +551,7 @@
       .filter((d) => deckCat(d) === deckTab)
       .map((d) => `<div class="item deck" data-id="${d.id}" data-words="${d.words}">
         <div class="grow"><div class="w">${esc(d.name)}</div>
-        <div class="t">${d.level ? `${d.level} · ` : ''}${d.words} so'z${d.description ? ` · ${esc(d.description)}` : ''}</div></div>
+        <div class="t">${d.level && d.category === 'topic' ? `${d.level} · ` : ''}${d.words} so'z${d.description ? ` · ${esc(d.description)}` : ''}</div></div>
         <button class="toggle ${d.subscribed ? 'on' : ''}">${d.subscribed ? '✓ Qo\'shilgan' : '+ Qo\'shish'}</button></div>`)
       .join('')}</div>
       <p class="muted" style="margin:10px 4px">To'plamni olib tashlasangiz, hali boshlanmagan so'zlari o'chadi, o'rganilayotganlari qoladi.</p>`;
@@ -863,7 +863,7 @@
     $app.innerHTML = `${subHead('Yangi vazifa')}
       <div class="card form"><div class="seg" id="aSource"><button data-v="deck">To'plamdan</button><button data-v="list">O'z ro'yxatim</button></div>
         <div id="aDeck" class="form">${decks.length ? `<label>To'plam<select id="aDeckId">${Object.entries(DECK_TABS).map(([k, label]) => [label, decks.filter((d) => deckCat(d) === k)]).filter(([, l]) => l.length)
-            .map(([label, l]) => `<optgroup label="${label}">${l.map((d) => `<option value="${d.id}">${esc(d.name)}${d.level ? ` (${d.level})` : ''}</option>`).join('')}</optgroup>`).join('')}</select></label>
+            .map(([label, l]) => `<optgroup label="${label}">${l.map((d) => `<option value="${d.id}">${esc(d.name)}${d.level && d.category === 'topic' ? ` (${d.level})` : ''}</option>`).join('')}</optgroup>`).join('')}</select></label>
           <div class="seg" id="aCount">${[10, 20, 30, 50].map((n) => `<button data-v="${n}">${n} ta</button>`).join('')}</div>
           <div class="muted" id="aPreview"></div>` : `<div class="muted">Tayyor to'plam qolmagan. O'z ro'yxatingizni yozing.</div>`}</div>
         <label id="aList">So'zlar, har qatorda bittadan<textarea id="aText" rows="7" placeholder="apple - olma&#10;bread - non"></textarea></label></div>

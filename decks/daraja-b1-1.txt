@@ -1,0 +1,257 @@
+# B1 daraja, 1-qism
+## O'rta daraja, B1 words, part 1
+#@ level B1
+might - balki, mumkin
+done - qilingan, tayyor (do)
+god - xudo
+government - hukumat
+public - ommaviy, jamoat
+system - tizim
+case - holat, ish (sud), quti
+mean - anglatmoq, nazarda tutmoq; xasis
+based - asoslangan
+national - milliy
+though - garchi, ammo
+actually - aslida, haqiqatan
+american - amerikalik, amerika
+season - fasl, mavsum
+general - umumiy; general
+united - birlashgan
+area - hudud, soha
+following - quyidagi, keyingi
+law - qonun, huquq
+per - har bir, -ga
+president - prezident
+means - vosita, usul
+court - sud, maydon (sport)
+given - berilgan (give)
+level - daraja, saviya
+mind - aql, fikr; qarshi bo'lmoq
+single - yagona, bitta; bo'ydoq
+control - nazorat; boshqarmoq
+known - ma'lum, taniqli (know)
+research - tadqiqot
+several - bir nechta
+matter - masala; ahamiyatga ega bo'lmoq
+cause - sabab; sabab bo'lmoq
+due - tufayli; muddati kelgan
+series - seriya, turkum
+data - ma'lumotlar
+either - ikkisidan biri; ham (inkorda)
+low - past
+deal - kelishuv, bitim
+rather - ancha, aksincha
+report - hisobot; xabar bermoq
+whether - -mi, yoki
+among - orasida
+development - rivojlanish
+form - shakl, anketa
+further - yanada, keyingi
+act - harakat qilmoq; harakat, qonun
+major - asosiy, katta; mayor
+media - media, OAV
+political - siyosiy
+according - -ga ko'ra (according to)
+available - mavjud, bo'sh
+final - yakuniy; final
+former - sobiq
+current - hozirgi, joriy; oqim
+process - jarayon
+across - bo'ylab, orqali, narigi tomonida
+self - o'z, shaxs
+board - taxta, doska; kengash
+field - dala, soha
+held - ushladi, o'tkazildi (hold)
+main - asosiy
+department - bo'lim, vazirlik
+energy - energiya, kuch
+force - kuch; majburlamoq
+term - atama, muddat
+shot - o'q uzish; otdi (shoot)
+site - sayt, joy
+account - hisob, akkaunt
+include - o'z ichiga olmoq, kiritmoq
+period - davr, muddat
+position - lavozim, holat, joy
+record - yozuv, rekord; yozib olmoq
+total - jami, umumiy
+common - umumiy, keng tarqalgan
+lead - boshqarmoq, yetaklamoq
+likely - ehtimol, ehtimoliy
+military - harbiy
+personal - shaxsiy
+security - xavfsizlik
+share - ulashmoq, bo'lishmoq; ulush
+industry - sanoat, soha
+private - shaxsiy, xususiy
+sense - his, ma'no
+british - britaniyalik
+society - jamiyat
+alone - yolg'iz
+average - o'rtacha
+original - asl, original
+performance - ijro, samaradorlik
+press - bosmoq; matbuot
+role - rol
+sent - yubordi (send)
+themselves - o'zlari
+worth - arzigulik, qiymat
+became - bo'ldi (become)
+exactly - aynan, aniq
+ground - yer
+provide - ta'minlamoq
+relationship - munosabat
+pomegranate - anor
+source - manba
+value - qiymat
+evidence - dalil
+official - rasmiy
+production - ishlab chiqarish
+rate - stavka, daraja, tezlik
+tax - soliq
+amount - miqdor
+management - boshqaruv
+trust - ishonch; ishonmoq
+review - sharh, ko'rib chiqish
+science - fan
+trade - savdo
+upon - ustida, -da
+various - turli
+cannot - qila olmaydi, mumkin emas (can not)
+character - xarakter, fe'l-atvor, qahramon (asarda)
+chief - boshliq, rahbar; bosh, asosiy
+property - mulk, xususiyat
+vote - ovoz bermoq; ovoz
+economic - iqtisodiy
+involved - ishtirok etgan, aloqador
+itself - o'zi (narsa), o'zini
+stage - bosqich, sahna
+attack - hujum; hujum qilmoq
+entire - butun, yaxlit
+release - ozod qilmoq, chiqarmoq; chiqarilish
+situation - vaziyat, holat
+technology - texnologiya
+code - kod
+council - kengash
+election - saylov
+european - yevropalik, Yevropa (sifat)
+financial - moliyaviy
+foreign - chet el, xorijiy
+increase - oshirmoq, ko'paymoq; o'sish
+legal - qonuniy, huquqiy
+super - zo'r, ajoyib; juda
+union - ittifoq, kasaba uyushmasi
+loss - yo'qotish, zarar
+australia - Avstraliya
+success - muvaffaqiyat
+base - asos, baza
+offer - taklif; taklif qilmoq
+pass - o'tmoq, uzatmoq, (imtihondan) o'tmoq
+professional - professional, kasbiy
+risk - xavf, tavakkal
+india - Hindiston
+mine - meniki; kon, shaxta
+note - eslatma, qayd; e'tibor bermoq
+percent - foiz
+recent - yaqindagi, so'nggi
+officer - ofitser, xodim, mansabdor
+respect - hurmat; hurmat qilmoq
+response - javob, munosabat
+shall - -moqchi, -adi (kelasi zamon), kerak
+specific - aniq, muayyan, o'ziga xos
+create - yaratmoq
+effect - ta'sir, natija
+limited - cheklangan
+network - tarmoq
+required - talab qilinadigan, zarur
+track - iz, yo'l, trek; kuzatmoq
+addition - qo'shimcha, qo'shish
+allow - ruxsat bermoq
+expect - kutmoq, umid qilmoq
+population - aholi
+potential - salohiyat, imkoniyat; potensial
+pressure - bosim
+treatment - davolash, muomala
+western - g'arbiy
+campaign - kampaniya
+certainly - albatta, shubhasiz
+completely - butunlay, to'liq
+content - mazmun, tarkib, kontent; mamnun
+cross - kesib o'tmoq; xoch; jahldor
+despite - -ga qaramay
+focus - diqqat markazi; e'tiborni qaratmoq
+individual - shaxs; alohida, shaxsiy
+leading - yetakchi, asosiy
+particular - muayyan, alohida, o'ziga xos
+previous - oldingi
+region - mintaqa, viloyat
+section - bo'lim, qism
+sort - tur, xil; saralamoq
+consider - hisoblamoq, o'ylab ko'rmoq
+positive - ijobiy, musbat
+throughout - davomida, bo'ylab
+absolutely - mutlaqo, albatta
+additional - qo'shimcha
+beyond - narigi tomonida, -dan tashqari
+earlier - oldinroq, ilgari (early)
+minute - daqiqa, minut
+significant - muhim, sezilarli
+unless - agar ... bo'lmasa
+canada - Kanada
+movement - harakat
+scene - sahna, voqea joyi
+statement - bayonot, bayon
+ability - qobiliyat
+coach - murabbiy; avtobus (shaharlararo)
+quince - behi
+collection - to'plam, kolleksiya
+definitely - albatta, shubhasiz
+knowledge - bilim
+particularly - ayniqsa, xususan
+subject - mavzu, fan (maktab)
+author - muallif
+centre - markaz
+developed - rivojlangan
+fear - qo'rquv; qo'rqmoq
+generally - umuman, odatda
+german - nemis, nemischa
+global - global, jahon miqyosidagi
+judge - sudya; baho bermoq
+leader - rahbar, yetakchi
+material - material, ashyo
+opportunity - imkoniyat
+plus - qo'shuv, plyus; ustiga
+product - mahsulot
+regular - muntazam, odatiy
+secretary - kotib, kotiba
+annual - yillik
+battle - jang
+contract - shartnoma
+degree - daraja, gradus, diplom
+france - Fransiya
+meant - nazarda tutdi, anglatdi (mean)
+reach - yetmoq, yetib bormoq
+seriously - jiddiy, rostdan
+australian - avstraliyalik
+civil - fuqarolik, fuqaroviy
+independent - mustaqil
+stock - zaxira, aksiya
+effort - harakat, sa'y, kuch
+lack - yetishmovchilik; yetishmaslik
+latest - eng so'nggi, eng yangi (late)
+operation - operatsiya, amaliyot
+organization - tashkilot
+senior - katta (yoshda), yuqori lavozimli
+anyway - baribir, har holda
+direct - to'g'ridan-to'g'ri; yo'naltirmoq
+indian - hind, hindistonlik
+marriage - nikoh, turmush
+necessary - zarur, kerakli
+supposed - (be supposed to) ...ishi kerak, taxminiy
+damage - zarar, shikast; shikastlamoq
+directly - to'g'ridan-to'g'ri, bevosita
+doubt - shubha; shubhalanmoq
+overall - umumiy; umuman olganda
+professor - professor
+captain - kapitan
+crime - jinoyat

@@ -63,7 +63,7 @@ export function parseLines(text) {
 
 /**
  * To'plam fayli: birinchi "# Nomi" qatori — nom, "## tavsif" — tavsif (ixtiyoriy).
- * "#@ topic A1" — bo'lim (topic — mavzu, freq — ko'p ishlatiladigan) va daraja (ixtiyoriy).
+ * "#@ topic A1" — bo'lim (topic — mavzu, level — daraja, freq — ko'p ishlatiladigan) va daraja (ixtiyoriy).
  * CSV ham qabul qilinadi: "word,translation" (vergul faqat birinchisi ajratadi).
  */
 export function parseDeckFile(text, fallbackName) {
@@ -74,7 +74,7 @@ export function parseDeckFile(text, fallbackName) {
   const lines = [];
   for (const raw of String(text).replace(/^\uFEFF/, '').split(/\r?\n/)) {
     const line = raw.trim();
-    const meta = line.match(/^#@\s*(topic|freq)(?:\s+(A1|A2|B1|B2|C1|C2))?$/);
+    const meta = line.match(/^#@\s*(topic|level|freq)(?:\s+(A1|A2|B1|B2|C1|C2))?$/);
     if (meta) {
       category = meta[1];
       level = meta[2] ?? null;

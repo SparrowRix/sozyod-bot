@@ -132,7 +132,7 @@ function migrate(db) {
     addColumn(db, t, 'imagery', 'TEXT');
     addColumn(db, t, 'mnemonic', 'TEXT');
   }
-  // v1.6: to'plam bo'limi (topic | freq) va darajasi (A1..C2).
+  // v1.6: to'plam bo'limi (topic | level | freq) va darajasi (A1..C2).
   addColumn(db, 'decks', 'category', 'TEXT');
   addColumn(db, 'decks', 'level', 'TEXT');
   // v1.4: kuzatuv — oxirgi kirgan vaqti, «Ota-ona yoki ustozman», kuzatuvchi eslatmasi sanasi.

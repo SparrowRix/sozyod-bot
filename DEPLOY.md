@@ -70,7 +70,7 @@ Botga admin sifatida `decks/en-uz-boshlangich.txt` faylini yuboring (Telegram'da
 Fayl formati: 1-qator `# Nomi`, ixtiyoriy `## tavsif`, keyin `so'z - tarjima` yoki
 `so'z - tarjima | obraz | garmonizatsiya` (TOG usuli). Shu nomli to'plam
 qayta yuklansa — faqat yangi so'zlar qo'shiladi (obunachilarga ham).
-Ixtiyoriy `#@ topic A1` qatori to'plamni «Mavzular» bo'limiga qo'yadi (`#@ freq` — «Ko'p ishlatiladigan»).
+Ixtiyoriy `#@ topic A1` qatori to'plamni «Mavzular» bo'limiga qo'yadi (`#@ level A1` — «Darajalar», `#@ freq` — «Ko'p ishlatiladigan»).
 
 ### Ko'p to'plamni birdaniga yuklash (Telegram'siz)
 

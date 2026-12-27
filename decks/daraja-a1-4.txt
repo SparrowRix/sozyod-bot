@@ -1,0 +1,225 @@
+# A1 daraja, 4-qism
+## Boshlang'ich daraja, A1 words, part 4
+#@ level A1
+sing - kuylamoq, qo'shiq aytmoq
+wet - ho'l, nam
+bike - velosiped
+spoon - qoshiq
+cake - tort, pirog
+hat - shlyapa, bosh kiyim
+princess - malika, shahzoda qiz
+paint - bo'yoq; bo'yamoq, rasm chizmoq
+pilot - uchuvchi
+pink - pushti
+singer - qo'shiqchi
+tall - baland bo'yli, baland
+cap - kepka, qalpoq, qopqoq
+nose - burun
+bread - non
+pupil - o'quvchi
+engineer - muhandis
+shoulder - yelka
+shower - dush, jala
+chocolate - shokolad
+finger - barmoq
+grey - kulrang
+guitar - gitara
+meal - ovqat, taom
+pants - shim
+soccer - futbol
+lesson - dars, saboq
+notebook - daftar
+mirror - ko'zgu, oyna
+bedroom - yotoqxona
+cloud - bulut
+egg - tuxum
+wash - yuvmoq
+angel - farishta
+castle - qal'a, qasr
+cooking - ovqat pishirish, pazandachilik
+gray - kulrang
+math - matematika
+pet - uy hayvoni
+eraser - o'chirg'ich
+uncle - amaki, tog'a
+bath - vanna, cho'milish
+boring - zerikarli
+clock - soat (devoriy)
+desk - parta, yozuv stoli
+ear - quloq
+gym - sport zali
+pizza - pitsa
+swimming - suzish
+ghost - arvoh
+hockey - xokkey
+ruler - chizg'ich
+stomach - oshqozon, qorin
+ugly - xunuk, badbashara
+cousin - amakivachcha, xolavachcha
+knife - pichoq
+mum - oyi, ona
+butter - sariyog'
+congratulations - tabriklayman, tabrik
+desert - cho'l, sahro
+hop - sakramoq
+marry - turmushga chiqmoq, uylanmoq
+nurse - hamshira
+rugby - regbi
+scissors - qaychi
+bye - xayr
+cleaning - tozalash, yig'ishtirish
+pen - ruchka
+thirty - o'ttiz
+honey - asal; azizim
+juice - sharbat
+knock - taqillatmoq; taqillatish
+tennis - tennis
+theater - teatr
+twelve - o'n ikki
+wolf - bo'ri
+dentist - tish shifokori
+glasses - ko'zoynak (glass)
+knee - tizza
+jacket - kurtka, kamzul
+purple - binafsharang
+mouse - sichqon
+piano - pianino, fortepiano
+toilet - hojatxona
+calendar - taqvim, kalendar
+invite - taklif qilmoq
+tiger - yo'lbars
+toy - o'yinchoq
+waiter - ofitsiant
+beef - mol go'shti
+candy - konfet, shirinlik
+fifty - ellik
+autumn - kuz
+menu - menyu
+lion - sher, arslon
+grandfather - bobo
+lazy - dangasa, yalqov
+robot - robot
+chef - oshpaz, bosh oshpaz
+complain - shikoyat qilmoq
+police officer - politsiyachi
+laptop - noutbuk
+photograph - fotosurat; suratga olmoq
+recipe - retsept
+climb - chiqmoq, tirmashmoq
+clever - aqlli, zukko
+dish - taom, likopcha
+duck - o'rdak
+swim - suzmoq
+bored - zerikkan
+bug - hasharot, xato (dasturda)
+forty - qirq
+supermarket - supermarket
+tourist - sayyoh, turist
+corn - makkajo'xori
+pie - pirog
+sheep - qo'y
+taxi - taksi
+cancel - bekor qilmoq
+carpet - gilam
+ceiling - shift
+cherry - olcha, gilos
+metro - metro
+soap - sovun
+post office - pochta
+cinema - kino, kinoteatr
+couch - divan
+grammar - grammatika
+aunt - xola, amma
+classroom - sinf xonasi
+farmer - fermer, dehqon
+mathematics - matematika
+salad - salat
+soup - sho'rva, suyuq ovqat
+cow - sigir
+fifteen - o'n besh
+grandmother - buvi
+police station - politsiya bo'limi
+hurry - shoshilmoq; shoshilish
+pepper - qalampir, murch
+pig - cho'chqa
+zoo - hayvonot bog'i
+homework - uy vazifasi
+sandwich - buterbrod, sendvich
+eleven - o'n bir
+grandma - buvi, buvijon
+neighbor - qo'shni
+potato - kartoshka
+witch - jodugar
+bus stop - avtobus bekati
+lemon - limon
+bee - ari
+cafe - kafe
+diary - kundalik
+disagree - rozi bo'lmaslik, qo'shilmaslik
+jeans - jinsi shim
+meter - metr, hisoblagich
+teenager - o'smir
+elephant - fil
+tooth - tish
+beard - soqol
+train station - temir yo'l vokzali
+blanket - adyol, ko'rpa
+burger - burger
+cookie - pechenye
+monkey - maymun
+motorcycle - mototsikl
+rainbow - kamalak
+shorts - shorti, kalta shim
+sunny - quyoshli
+toe - oyoq barmog'i
+shout - baqirmoq, qichqirmoq; qichqiriq
+lamp - chiroq, lampa
+traffic light - svetofor
+oven - pech, duxovka
+passport - pasport
+rabbit - quyon
+tent - chodir
+blonde - sariq sochli
+cloth - mato, latta
+fork - vilka, sanchqi, ayri
+paragraph - xatboshi, paragraf
+dictionary - lug'at
+fridge - muzlatgich
+shelf - javon, tokcha
+wake up - uyg'onmoq
+musician - musiqachi, sozanda
+nephew - jiyan (o'g'il)
+visitor - tashrif buyuruvchi, mehmon
+banana - banan
+borrow - qarz olmoq
+minus - minus, ayirish
+puppy - kuchukcha
+dancer - raqqos, raqqosa
+bean - loviya, dukkak
+bicycle - velosiped
+circus - sirk
+geography - geografiya
+get up - o'rnidan turmoq
+kitty - mushukcha
+organize - tashkil qilmoq
+berry - rezavor meva
+headache - bosh og'rig'i
+hers - uniki (ayol)
+pillow - yostiq
+puzzle - jumboq, boshqotirma
+skirt - yubka
+businessman - tadbirkor, biznesmen
+sixteen - o'n olti
+chess - shaxmat
+thirsty - chanqagan
+hobby - sevimli mashg'ulot, hobbi
+towel - sochiq
+vegetable - sabzavot
+butterfly - kapalak
+clown - masxaraboz, kloun
+painter - rassom, bo'yoqchi
+sixty - oltmish
+airplane - samolyot
+beautifully - chiroyli tarzda, go'zal
+countryside - qishloq joy, dala
+garlic - sarimsoq

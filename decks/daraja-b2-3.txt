@@ -1,0 +1,253 @@
+# B2 daraja, 3-qism
+## O'rtadan yuqori daraja, B2 words, part 3
+#@ level B2
+charter - ustav, nizom; ijaraga olmoq
+civilian - tinch fuqaro; fuqarolik
+coalition - koalitsiya, ittifoq
+controversial - bahsli, munozarali
+dominant - ustun, hukmron
+expense - xarajat, sarf
+furthermore - bundan tashqari, qolaversa
+graphic - grafik, tasviriy
+healing - davolash, shifo
+invasion - bosqin, istilo
+serial - serial; ketma-ket
+substance - modda, mohiyat
+syndrome - sindrom
+usage - foydalanish, qo'llanish
+completion - tugallash, yakunlash
+fluid - suyuqlik; suyuq
+folk - odamlar, xalq; xalq (musiqasi)
+generate - hosil qilmoq, ishlab chiqarmoq
+integration - integratsiya, birlashuv
+interpretation - talqin, izoh, og'zaki tarjima
+motivation - motivatsiya, rag'bat
+productive - samarali, unumli
+slight - ozgina, arzimas
+tension - keskinlik, taranglik
+unity - birlik, hamjihatlik
+blown - puflangan, uchirib ketilgan (blow)
+continuous - uzluksiz, to'xtovsiz
+criteria - mezonlar (criterion)
+evaluation - baholash
+excess - ortiqcha
+gravity - tortishish kuchi, jiddiylik
+legally - qonuniy ravishda
+operational - ishlaydigan, operatsion
+snap - sindirmoq, chirsillatmoq
+transaction - tranzaksiya, bitim
+transformation - o'zgarish, transformatsiya
+veteran - faxriy, veteran
+vulnerable - zaif, himoyasiz
+additionally - qo'shimcha ravishda, bundan tashqari
+chronic - surunkali
+dealt - shug'ullandi (deal)
+diagnosis - tashxis
+distinguished - taniqli, hurmatli
+dose - doza, miqdor
+flesh - et, tana
+laser - lazer
+occupation - kasb, ishg'ol
+precisely - aniq, aynan
+privilege - imtiyoz
+resist - qarshilik ko'rsatmoq
+transit - tranzit, transport
+bulk - asosiy qism, ulgurji
+cargo - yuk
+coastal - sohilbo'yi, qirg'oq (ga oid)
+commentary - sharh, izoh
+emphasis - urg'u, e'tibor
+ethics - axloq, etika
+insight - chuqur tushuncha, idrok
+nerve - asab, nerv
+partially - qisman
+practically - deyarli, amalda
+qualify - saralashdan o'tmoq, malakaga ega bo'lmoq
+raid - reyd, bosqin
+respective - tegishli, har birining
+scenario - ssenariy, holat
+sustainable - barqaror
+trace - iz; izidan bormoq
+acknowledge - tan olmoq
+bare - yalang'och, ochiq
+classification - tasnif
+collapse - qulash; qulamoq
+compound - birikma, majmua
+conscious - ongli, xabardor
+devoted - sodiq, berilgan
+oak - eman
+patent - patent
+perception - idrok, qabul qilish
+proceed - davom etmoq
+proceedings - sud jarayoni, materiallar
+restore - tiklamoq
+rival - raqib
+significance - ahamiyat
+structural - tuzilmaviy, strukturaviy
+suite - lyuks (xona), to'plam
+attendance - qatnashish, davomat
+colonial - mustamlakaga oid, mustamlakachilik
+contrary - qarama-qarshi, aksincha
+dam - to'g'on
+loyalty - sadoqat, vafodorlik
+partial - qisman, to'liq bo'lmagan
+revolutionary - inqilobiy; inqilobchi
+simultaneously - bir vaqtda, bir paytning o'zida
+substitute - almashtirmoq; o'rinbosar
+tactics - taktika
+underlying - asosiy, tub
+acceptance - qabul qilish, rozilik
+annually - har yili, yillik
+determination - qat'iyat, aniqlash
+exhibit - namoyish qilmoq; eksponat
+infinite - cheksiz, abadiy
+installation - o'rnatish, qurilma
+liability - javobgarlik, majburiyat
+moreover - bundan tashqari, qolaversa
+retain - saqlab qolmoq, ushlab turmoq
+shade - soya, tus
+tier - qavat, daraja
+vocal - ovozli, vokal
+accomplished - mohir, tajribali; bajarilgan
+admission - kirish, qabul, tan olish
+barrier - to'siq
+cattle - qoramol, chorva
+compromise - murosa, kelishuv; murosaga kelmoq
+eliminate - yo'q qilmoq, bartaraf etmoq
+portfolio - portfel, portfolio
+productivity - unumdorlik, samaradorlik
+protocol - protokol, bayonnoma
+strain - zo'riqish, (o'simlik) navi; zo'riqtirmoq
+swift - tez, chaqqon
+vertical - vertikal, tik
+violation - buzish, qoidabuzarlik
+abstract - mavhum, abstrakt; annotatsiya
+addiction - qaramlik, odatlanib qolish
+binding - majburiy, bog'lovchi
+corrupt - poraxo'r, buzuq; buzmoq
+curve - egri chiziq, burilish
+duration - davomiylik, muddat
+encouraging - umidbaxsh, rag'batlantiruvchi
+harsh - qattiq, qo'pol, shafqatsiz
+immune - immunitetli, chidamli
+inflation - inflyatsiya
+inspection - tekshiruv, nazorat
+intensity - shiddat, kuchlilik
+justify - oqlamoq, asoslamoq
+logical - mantiqiy
+migration - migratsiya, ko'chish
+missile - raketa
+statistical - statistik
+trauma - jarohat, ruhiy jarohat
+acquire - egallamoq, sotib olmoq
+availability - mavjudlik, mavjud bo'lish
+consciousness - ong, hush
+consultant - maslahatchi, konsultant
+demanding - talabchan, og'ir
+embassy - elchixona
+engaging - qiziqarli, jozibali
+financing - moliyalashtirish
+keen - ishtiyoqmand, o'tkir
+mere - oddiy, shunchaki
+phenomenon - hodisa, fenomen
+precise - aniq
+prospect - istiqbol, imkoniyat
+protective - himoya qiluvchi, himoyaviy
+retreat - chekinmoq; chekinish
+separation - ajralish, bo'linish
+surgeon - jarroh
+appreciation - minnatdorlik, qadrlash
+colony - mustamlaka, koloniya
+curriculum - o'quv dasturi
+electoral - saylov, saylovga oid
+excessive - ortiqcha, haddan tashqari
+interface - interfeys
+linear - chiziqli
+occasional - vaqti-vaqti bilan bo'ladigan, ahyon-ahyonda
+pursuit - intilish, ta'qib
+variable - o'zgaruvchan; o'zgaruvchi
+worrying - tashvishli, xavotirli
+alternate - navbatma-navbat, muqobil; almashinmoq
+closure - yopilish
+convert - aylantirmoq, o'zgartirmoq
+diplomatic - diplomatik
+editorial - tahririyatga oid; bosh maqola
+eternal - abadiy, mangu
+harmony - uyg'unlik, ahillik
+humble - kamtar, oddiy
+hybrid - gibrid, duragay
+lasting - uzoq davom etadigan, barqaror
+minimal - minimal, eng kam
+molecular - molekulyar
+openly - ochiqchasiga
+pathetic - achinarli, ayanchli
+promising - istiqbolli, umidli
+proportion - nisbat, ulush
+rage - g'azab, qahr
+restoration - tiklash, ta'mirlash
+throne - taxt
+urge - undamoq, chaqirmoq; ishtiyoq
+voter - saylovchi
+ally - ittifoqchi
+breakdown - buzilish, ishdan chiqish
+brutal - shafqatsiz, vahshiy
+declaration - deklaratsiya, bayonot
+distinction - farq, ajratish
+faithful - sodiq, vafodor
+fatal - halokatli, o'limga olib keluvchi
+fitting - mos, munosib; kiyib ko'rish
+genuinely - chin dildan, haqiqatan
+innovative - innovatsion, yangicha
+mighty - qudratli, kuchli
+nutrition - ovqatlanish, oziqlanish
+ore - ruda
+purely - faqat, sof
+seemingly - ko'rinishidan, go'yo
+severely - qattiq, jiddiy
+technically - texnik jihatdan, rasman
+unlimited - cheksiz, cheklanmagan
+forecast - prognoz, bashorat; bashorat qilmoq
+importantly - muhimi, eng muhimi
+influential - nufuzli, ta'sirli
+intend - niyat qilmoq, mo'ljallamoq
+passionate - ehtirosli, qizg'in, ishqiboz
+riot - g'alayon, tartibsizlik
+servant - xizmatkor
+surrender - taslim bo'lmoq; taslim bo'lish
+suspicious - shubhali, gumonsiragan
+tender - mayin, nozik, yumshoq; tender (savdo)
+thoroughly - puxta, sinchiklab, butunlay
+basin - havza, tog'ora
+beneficial - foydali
+breed - zot; ko'paytirmoq, urchitmoq
+comparable - taqqoslanadigan, o'xshash
+confirmation - tasdiq, tasdiqlash
+contractor - pudratchi
+diameter - diametr
+dynamics - dinamika
+grief - qayg'u, g'am
+historically - tarixan, tarixiy jihatdan
+hub - markaz, tugun
+inevitable - muqarrar, qochib bo'lmaydigan
+layout - joylashuv, maket, tartib
+lodge - kulba, uycha; joylashtirmoq
+merchant - savdogar
+obsessed - berilib ketgan, mukkasidan ketgan
+overwhelming - juda katta, haddan tashqari
+permanently - doimiy ravishda, butunlay
+pressing - dolzarb, shoshilinch
+rotation - aylanish, navbatma-navbatlik
+subtle - nozik, sezilar-sezilmas
+toll - yo'l haqi, to'lov, (qurbonlar) soni
+tragic - fojiali
+underneath - ostida, tagida
+variation - o'zgarish, variant, farq
+viral - virusli, tez tarqaluvchi
+warehouse - ombor
+administrator - ma'mur, administrator
+altogether - butunlay, jami
+assess - baholamoq
+assumption - taxmin, faraz
+assured - ishonchli, kafolatlangan
+capability - qobiliyat, imkoniyat
+ethical - axloqiy, etik

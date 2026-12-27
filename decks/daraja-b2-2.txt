@@ -1,0 +1,254 @@
+# B2 daraja, 2-qism
+## O'rtadan yuqori daraja, B2 words, part 2
+#@ level B2
+procedure - tartib, protsedura
+replacement - almashtirish, o'rinbosar
+commitment - majburiyat, sadoqat
+output - natija, mahsulot, chiqish
+pitch - maydon; tovush balandligi
+rear - orqa; orqa tomon
+strategic - strategik
+welfare - farovonlik, ijtimoiy yordam
+behalf - (on behalf of) nomidan
+essentially - mohiyatan, aslida
+establishment - muassasa, tashkil etish
+aspect - jihat, tomon
+boost - oshirmoq, kuchaytirmoq
+bureau - byuro, idora
+deck - paluba; karta dastasi
+evolution - evolyutsiya, rivojlanish
+institution - muassasa, institut
+minority - ozchilik
+promotion - lavozimga ko'tarilish, reklama
+remote - uzoq, masofaviy; pult
+whereas - holbuki, vaholanki
+alliance - ittifoq
+bid - taklif (narx); taklif qilmoq
+convinced - ishongan, amin
+crystal - billur, kristall
+dean - dekan
+decline - pasayish; rad etmoq
+elite - elita, saralangan
+obtain - olmoq, qo'lga kiritmoq
+ownership - egalik, mulkdorlik
+spiritual - ma'naviy, ruhiy
+associate - bog'lamoq; sherik
+intense - kuchli, shiddatli
+mortgage - ipoteka
+narrative - hikoya, rivoya
+occasionally - ba'zan, vaqti-vaqti bilan
+potentially - ehtimol, potensial jihatdan
+reduction - qisqartirish, kamayish
+subsequent - keyingi
+visible - ko'rinadigan
+amendment - tuzatish, o'zgartirish
+commonly - odatda, ko'pincha
+defensive - himoyaviy, mudofaa
+efficiency - samaradorlik
+enterprise - korxona, tashabbus
+hence - shuning uchun, demak
+increasingly - tobora, borgan sari
+incredibly - nihoyatda, aql bovar qilmas darajada
+rapid - tez, jadal
+regulation - qoida, tartibga solish
+resident - aholi, yashovchi
+valid - haqiqiy, amal qiladigan
+alleged - go'yoki, taxmin qilingan
+commerce - savdo, tijorat
+creek - soy, irmoq
+fraud - firibgarlik
+genuine - haqiqiy, samimiy
+legacy - meros
+log - xoda, g'o'la; jurnal (yozuv)
+merely - faqat, shunchaki
+monitor - monitor; kuzatmoq
+ratio - nisbat
+reverse - teskari; orqaga qaytarmoq
+settle - hal qilmoq, joylashmoq
+sin - gunoh
+survival - omon qolish, tirik qolish
+ward - palata, (shahar) okrugi
+comprehensive - har tomonlama, keng qamrovli
+consent - rozilik; rozi bo'lmoq
+destruction - vayron qilish, yo'q qilish
+engage - jalb qilmoq, shug'ullanmoq
+fate - taqdir
+glory - shon-shuhrat, shuhrat
+headquarters - bosh qarorgoh, shtab-kvartira
+initiative - tashabbus
+logic - mantiq
+objective - maqsad; xolis, ob'ektiv
+residence - qarorgoh, yashash joyi
+ambassador - elchi
+consumption - iste'mol
+corruption - korrupsiya, poraxo'rlik
+epic - doston, epos; ajoyib
+impression - taassurot
+indicate - ko'rsatmoq, bildirmoq
+input - kiritish, hissa
+ought - kerak, lozim (ought to)
+outcome - natija, oqibat
+removal - olib tashlash, chiqarish
+sequence - ketma-ketlik
+agricultural - qishloq xo'jaligiga oid
+contribution - hissa
+ease - osonlik, yengillik; yengillatmoq
+liberty - erkinlik, ozodlik
+monitoring - kuzatuv, monitoring
+principle - tamoyil, prinsip
+progressive - ilg'or, progressiv
+rally - miting, yig'ilish
+rapidly - tez, jadal
+representation - vakillik, tasvir
+commit - sodir etmoq, majburiyat olmoq
+compensation - tovon, kompensatsiya
+composition - tarkib, kompozitsiya, insho
+conservation - muhofaza, saqlash
+density - zichlik
+ethnic - etnik, milliy
+fleet - flot
+foster - tarbiyalamoq, rivojlantirmoq; asrandi
+fundamental - asosiy, fundamental
+greatly - juda, ancha
+guidance - yo'l-yo'riq, rahbarlik
+infection - infeksiya, yuqumli kasallik
+intention - niyat, maqsad
+mechanical - mexanik
+participation - ishtirok
+premium - mukofot, sug'urta badali; yuqori sifatli
+prominent - taniqli, ko'zga ko'ringan
+proven - isbotlangan (prove)
+radical - radikal, tub
+residential - turar-joy
+satellite - sun'iy yo'ldosh
+substantial - sezilarli, katta
+transmission - uzatish, translyatsiya
+apparent - aniq, ko'rinib turgan
+blast - portlash
+component - tarkibiy qism, komponent
+diversity - xilma-xillik
+humanity - insoniyat, insonparvarlik
+innovation - innovatsiya, yangilik
+invest - sarmoya kiritmoq
+legislative - qonun chiqaruvchi
+listing - ro'yxat
+occupied - band; bosib olingan
+ongoing - davom etayotgan
+operator - operator
+registration - ro'yxatdan o'tish
+sufficient - yetarli
+tissue - to'qima, salfetka
+versus - qarshi
+virtual - virtual
+wounded - yarador
+concerning - haqida, ga oid
+define - aniqlamoq, ta'riflamoq
+discrimination - kamsitish
+disorder - buzilish, tartibsizlik
+domain - soha, domen
+dynamic - dinamik, faol
+engagement - unashtiruv, jalb qilish
+favour - yaxshilik, iltifot
+footage - video yozuv, kadrlar
+relation - munosabat, aloqa
+ruin - xaroba, vayrona; buzmoq
+stability - barqarorlik
+affair - ish, masala; ishqiy aloqa
+agenda - kun tartibi
+collective - jamoaviy; jamoa
+cooperation - hamkorlik
+craft - hunar, kema
+enable - imkon bermoq, yoqmoq
+intellectual - intellektual, aqliy
+involvement - ishtirok, aralashuv
+partly - qisman
+racial - irqiy
+seal - muhr, tyulen; muhrlamoq
+shield - qalqon
+summit - cho'qqi, sammit
+carrier - tashuvchi
+clay - loy, gil
+dialogue - muloqot, dialog
+distinct - alohida, aniq
+estimate - taxmin, baho; baholamoq
+framework - asos, doira
+franchise - franshiza
+interaction - o'zaro ta'sir, muloqot
+overseas - chet elda, xorijiy
+remarkable - ajoyib, diqqatga sazovor
+sole - yagona; taglik
+worthy - munosib, loyiq
+collaboration - hamkorlik
+consideration - e'tibor, mulohaza
+crucial - hal qiluvchi, juda muhim
+dependent - qaram, bog'liq
+dual - qo'sh, ikki tomonlama
+experimental - tajribaviy, eksperimental
+intent - niyat, maqsad
+judgment - hukm, mulohaza
+odds - ehtimollik, imkoniyat
+prevention - oldini olish
+publicly - ochiq, oshkora
+auction - auksion, kim oshdi savdosi
+dispute - nizo, bahs; bahslashmoq
+earnings - daromad, ish haqi
+margin - hoshiya, chet, farq
+mechanism - mexanizm
+moderate - mo'tadil, o'rtacha
+overcome - yengmoq, bartaraf etmoq
+parallel - parallel
+passage - o'tish joyi, (matn) parcha
+pit - chuqur, o'ra
+psychological - psixologik
+quest - izlanish
+radiation - radiatsiya, nurlanish
+stunning - hayratlanarli, juda chiroyli
+utility - kommunal xizmat, foydalilik
+classified - maxfiy; tasniflangan
+conspiracy - fitna, til biriktirish
+controversy - bahs, munozara
+encounter - duch kelmoq; to'qnashuv, uchrashuv
+equality - tenglik
+guardian - vasiy, qo'riqchi
+intervention - aralashuv
+mutual - o'zaro
+offense - huquqbuzarlik, haqorat, hujum
+oral - og'zaki
+pursue - intilmoq, ta'qib qilmoq
+requirement - talab
+scope - ko'lam, doira
+segment - bo'lak, qism, segment
+terror - dahshat, terror
+virtually - deyarli, amalda
+considerable - sezilarli, katta
+conventional - an'anaviy, odatiy
+emperor - imperator
+inquiry - so'rov, surishtiruv, tergov
+inspector - inspektor, nazoratchi
+mercy - rahm, shafqat
+nevertheless - shunga qaramay, baribir
+racism - irqchilik
+tribute - hurmat belgisi, ehtirom
+trigger - tepki; qo'zg'atmoq
+vary - farq qilmoq, o'zgarmoq
+venue - o'tkaziladigan joy, maydon
+accuracy - aniqlik
+beneath - ostida, tagida
+consistently - doimiy ravishda, izchil
+conversion - aylantirish, o'zgartirish
+copyright - mualliflik huquqi
+exclusively - faqat, faqatgina
+formerly - ilgari, avval
+functional - funksional, ishlaydigan
+isolated - ajratilgan, yakkalangan, alohida
+municipal - shahar (ga oid), munitsipal
+naval - harbiy-dengiz, dengiz floti (ga oid)
+neutral - betaraf, neytral
+noble - olijanob; zodagon
+popularity - mashhurlik, ommaboplik
+sacred - muqaddas
+suspension - to'xtatib qo'yish, chetlatish
+warrant - order (hujjat), ruxsatnoma
+wound - jarohat, yara; yaralamoq
+asset - aktiv, boylik, qimmatli narsa
+burden - yuk, og'irlik

@@ -1,0 +1,254 @@
+# A2 daraja, 2-qism
+## Asosiy daraja, A2 words, part 2
+#@ level A2
+missing - yo'qolgan, yetishmayotgan
+truth - haqiqat
+build - qurmoq
+piece - bo'lak, parcha, dona
+straight - to'g'ri, tekis; to'g'ri (yo'nalish)
+wrote - yozdi (write)
+culture - madaniyat
+growth - o'sish
+married - uylangan, turmushga chiqqan
+pain - og'riq
+rock - tosh, qoya; rok (musiqa)
+tonight - bugun kechqurun
+album - albom
+century - asr
+charge - to'lov, ayblov; zaryadlamoq, haq olmoq
+moving - ta'sirli, harakatlanuvchi
+recently - yaqinda, so'nggi paytda
+spent - sarfladi, o'tkazdi (spend)
+weight - vazn, og'irlik
+eggplant - baqlajon
+ahead - oldinda, oldinga
+beat - urmoq, yengmoq; ritm
+brown - jigarrang
+difference - farq
+double - ikki baravar, qo'sh; ikki baravar oshirmoq
+gas - gaz, benzin
+island - orol
+normal - odatiy, normal
+text - matn; SMS yozmoq
+beginning - boshlanish, boshi
+female - ayol, urg'ochi; ayol (jins)
+interesting - qiziqarli
+join - qo'shilmoq, a'zo bo'lmoq
+kept - saqladi, ushlab turdi (keep)
+nearly - deyarli
+speed - tezlik
+contact - aloqa; bog'lanmoq
+drop - tushirib yubormoq, tushmoq; tomchi
+fair - adolatli, halol; yarmarka
+link - havola, bog'lanish; bog'lamoq
+sale - sotuv, chegirma
+tour - sayohat, gastrol, ekskursiya
+extra - qo'shimcha, ortiqcha
+immediately - darhol, zudlik bilan
+pumpkin - qovoq
+nature - tabiat
+quick - tez, chaqqon
+agree - rozi bo'lmoq, kelishmoq
+construction - qurilish
+episode - qism (serial), epizod
+income - daromad
+manager - menejer, boshqaruvchi
+safety - xavfsizlik
+sold - sotdi, sotilgan (sell)
+spend - sarflamoq, (vaqt) o'tkazmoq
+gun - qurol, miltiq, to'pponcha
+heavy - og'ir
+search - qidirmoq; qidiruv
+wide - keng
+wow - voy, vau
+fit - mos kelmoq; sog'lom, chiniqqan
+interested - qiziqqan, qiziquvchi
+lady - xonim, ayol
+nobody - hech kim
+unit - birlik, bo'linma
+anymore - endi (inkorda), boshqa
+brain - miya
+hurt - og'ritmoq, shikast yetkazmoq; og'rimoq
+pea - no'xat
+image - tasvir, rasm, obraz
+opening - ochilish, teshik; bo'sh ish o'rni
+opinion - fikr
+physical - jismoniy, fizik
+pro - professional; tarafdor
+rule - qoida; boshqarmoq
+stupid - ahmoq, tentak
+successful - muvaffaqiyatli
+active - faol
+cancer - saraton, rak
+direction - yo'nalish
+master - usta, xo'jayin; o'zlashtirmoq
+none - hech biri, hech qaysi
+ship - kema; jo'natmoq
+wonder - qiziqmoq, hayron bo'lmoq; mo'jiza
+worst - eng yomon (bad)
+awesome - zo'r, ajoyib
+band - guruh (musiqa), tasma
+cash - naqd pul
+clearly - aniq, ravshan
+fan - muxlis; yelpig'ich, ventilyator
+imagine - tasavvur qilmoq
+learning - o'rganish, ta'lim
+multiple - ko'p, bir nechta
+lettuce - salat bargi
+protect - himoya qilmoq
+secret - sir; maxfiy
+spring - bahor; buloq, prujina
+choose - tanlamoq
+competition - musobaqa, raqobat
+grand - ulkan, buyuk, katta
+luck - omad, baxt
+touch - tegmoq, ushlamoq; teginish
+caught - ushladi, tutdi (catch)
+closed - yopiq
+disease - kasallik
+glad - xursand, mamnun
+machine - mashina, dastgoh
+notice - sezmoq, payqamoq; e'lon
+planning - rejalashtirish
+shown - ko'rsatilgan (show)
+basic - asosiy, oddiy
+carry - ko'tarmoq, olib yurmoq
+explain - tushuntirmoq
+spot - joy, dog'; payqamoq
+worse - yomonroq (bad)
+advice - maslahat
+block - blok, kvartal; to'smoq
+broken - singan, buzilgan (break)
+mushroom - qo'ziqorin
+comment - izoh, fikr; izoh bermoq
+holy - muqaddas
+lots - ko'p (lots of)
+sick - kasal, betob
+teacher - o'qituvchi
+avoid - qochmoq, oldini olmoq
+drug - dori, giyohvand modda
+foot - oyoq (panja), fut
+hall - zal, dahliz
+ran - yugurdi (run)
+activity - faoliyat, mashg'ulot
+app - ilova
+flight - parvoz, reys
+heat - issiqlik, jazirama; isitmoq
+interview - suhbat, intervyu
+accept - qabul qilmoq
+broke - sindirdi, buzdi (break); puli yo'q
+fell - yiqildi, tushdi (fall)
+finding - topilma, xulosa
+ride - minmoq, haydamoq; sayr
+screen - ekran
+serve - xizmat qilmoq, tortmoq (taom)
+traffic - transport harakati, tirbandlik
+camel - tuya
+whom - kimni, kimga
+bottom - tub, pastki qism
+everybody - hamma, har bir kishi
+partner - sherik, hamkor
+southern - janubiy
+square - kvadrat, maydon
+cent - sent
+count - sanamoq, hisoblamoq; graf
+mostly - asosan, ko'pincha
+owner - ega, egasi, xo'jayin
+realize - anglamoq, tushunib yetmoq
+remain - qolmoq
+score - hisob, ball; ochko olmoq
+smart - aqlli
+throw - otmoq, tashlamoq
+arms - qurol-yarog'; qo'llar (arm)
+budget - byudjet
+fashion - moda
+pull - tortmoq
+push - itarmoq, turtmoq
+rose - atirgul; ko'tarildi (rise)
+seat - o'rindiq, joy
+village - qishloq
+apply - qo'llamoq, ariza bermoq
+rooster - xo'roz
+enter - kirmoq; kiritmoq
+memory - xotira
+ring - uzuk, halqa; jiringlamoq
+silver - kumush
+weird - g'alati
+adult - katta yoshli, voyaga yetgan
+grade - sinf, baho, daraja
+prison - qamoqxona
+somebody - kimdir
+stone - tosh
+wild - yovvoyi
+bet - garov, tikish; garov o'ynamoq
+camp - lager, qarorgoh
+correct - to'g'ri; tuzatmoq
+improve - yaxshilamoq
+leaves - barglar (leaf); ketadi (leave)
+till - gacha
+trouble - muammo, tashvish
+decide - qaror qilmoq
+eastern - sharqiy
+shut - yopmoq
+wood - yog'och; o'rmon
+birth - tug'ilish
+goose - g'oz
+copy - nusxa; nusxa ko'chirmoq
+dear - aziz, qadrli
+length - uzunlik
+lucky - omadli
+prove - isbotlamoq
+tough - qiyin, mustahkam
+alive - tirik
+stick - tayoq; yopishmoq
+vehicle - transport vositasi, mashina
+wake - uyg'onmoq, uyg'otmoq
+beauty - go'zallik
+billion - milliard
+file - fayl
+guide - yo'lboshchi, gid, qo'llanma
+raise - ko'tarmoq
+surprise - syurpriz, ajablanish; hayratga solmoq
+youth - yoshlik, yoshlar
+dry - quruq; quritmoq
+excited - hayajonlangan
+forever - abadiy, doimo
+lovely - yoqimli, chiroyli
+prepared - tayyor, tayyorlangan
+somewhere - qayerdadir
+web - veb, internet; to'r
+giraffe - jirafa
+wine - vino, sharob
+blog - blog
+excellent - a'lo, ajoyib
+honest - halol, rostgo'y
+medicine - dori; tibbiyot
+shoot - otmoq; suratga olmoq
+taste - ta'm; tatib ko'rmoq
+victory - g'alaba
+electric - elektr, elektrik
+ill - kasal, betob
+kick - tepmoq
+mail - pochta, xat
+plenty - ko'p, mo'l
+quarter - chorak
+shape - shakl
+valley - vodiy
+accident - baxtsiz hodisa, avariya
+anywhere - istalgan joyda, hech qayerda
+cheap - arzon
+fantastic - ajoyib
+path - yo'l, so'qmoq
+promise - va'da; va'da bermoq
+rain - yomg'ir
+turtle - toshbaqa
+terrible - dahshatli
+enemy - dushman
+ocean - okean
+asian - osiyolik
+grew - o'sdi (grow)
+honestly - rostini aytganda, halol
+jump - sakramoq
+suddenly - to'satdan
+update - yangilanish; yangilamoq
+user - foydalanuvchi

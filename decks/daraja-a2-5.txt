@@ -1,0 +1,253 @@
+# A2 daraja, 5-qism
+## Asosiy daraja, A2 words, part 5
+#@ level A2
+easter - Pasxa (bayram)
+jewelry - zargarlik buyumlari, taqinchoqlar
+jungle - changalzor, jangal
+reminder - eslatma
+programmer - dasturchi
+athlete - sportchi
+drum - baraban, nog'ora
+freeze - muzlamoq, muzlatmoq
+happily - baxtiyor, xursand holda
+keyboard - klaviatura
+locally - mahalliy, joyida
+mild - yumshoq, mo'tadil
+noon - tush payti, peshin
+stamp - marka, muhr
+belly - qorin
+cliff - jarlik, qoya
+fig - anjir
+hurricane - dovul, bo'ron
+laughter - kulgi
+lung - o'pka
+pine - qarag'ay
+pour - quymoq
+sang - kuyladi (sing)
+shark - akula
+advise - maslahat bermoq
+dairy - sut mahsulotlari, sutxona
+disappear - g'oyib bo'lmoq, yo'qolmoq
+drill - parma, mashq; burg'ulamoq
+hug - quchoqlamoq; quchoq
+pharmacy - dorixona
+indoor - yopiq (bino ichidagi), ichki
+lighter - zajigalka; yengilroq (light)
+mice - sichqonlar (mouse)
+olive - zaytun
+skull - bosh suyagi
+vacuum - vakuum, bo'shliq, changyutgich
+bride - kelin
+bud - kurtak, g'uncha
+cartoon - multfilm, karikatura
+chick - jo'ja
+dump - axlatxona; tashlamoq, to'kmoq
+duo - duet, juftlik
+fairy - pari
+fold - buklamoq, taxlamoq; burma
+gently - muloyimlik bilan, ohista
+pale - rangpar, oqarib ketgan, och (rang)
+poison - zahar; zaharlamoq
+trainer - murabbiy, trener, krossovka
+wives - xotinlar (wife)
+basket - savat
+bucket - chelak
+flame - alanga, olov
+ink - siyoh
+mosque - masjid
+inn - mehmonxona, karvonsaroy
+nest - uya, in
+nicely - yaxshi, chiroyli
+ninth - to'qqizinchi
+penny - penni, tiyin
+scan - skanerlamoq, ko'zdan kechirmoq; skanerlash
+scare - qo'rqitmoq; qo'rquv
+supporter - tarafdor, muxlis
+ambulance - tez yordam mashinasi
+cheat - aldamoq, ko'chirmoq (imtihonda); firibgar
+cheer - olqishlamoq, ruhlantirmoq; olqish
+cigarette - sigaret
+cooling - sovutish
+doll - qo'g'irchoq
+fiber - tola
+fried - qovurilgan (fry)
+grocery - oziq-ovqat (do'koni), baqqollik
+laundry - kir, kir yuvish, kirxona
+northeast - shimoli-sharq
+password - parol
+rope - arqon
+smartphone - smartfon
+unhappy - baxtsiz, norozi
+beg - yolvormoq, tilanchilik qilmoq
+tram - tramvay
+bowling - bouling
+brass - latun, jez
+buzz - g'uvillash; g'uvillamoq
+dip - botirmoq; pasayish, cho'milish
+dot - nuqta
+freezing - juda sovuq, muzlatuvchi
+retire - nafaqaga chiqmoq
+shook - silkitdi, titradi (shake)
+shooter - otuvchi, o'q uzuvchi
+slim - ozg'in, xipcha
+someday - qachondir, bir kun
+subway - metro, yer osti yo'li
+tablet - planshet, tabletka
+warming - isish, isitish
+airline - aviakompaniya
+creepy - qo'rqinchli, vahimali
+divorced - ajrashgan
+donate - xayriya qilmoq, hadya qilmoq
+dried - quritilgan (dry)
+echo - aks-sado, exo
+flavor - ta'm, maza
+nut - yong'oq, gayka
+sketch - eskiz, chizgi; chizmoq
+soda - gazli ichimlik, soda
+traffic jam - tirbandlik
+sunset - quyosh botishi, shom
+burnt - kuygan (burn)
+buyer - xaridor
+container - idish, konteyner
+fur - mo'yna, jun
+kidney - buyrak
+ladder - narvon, zina
+lobby - vestibyul, lobbi; lobbichilik qilmoq
+mineral - mineral, ma'dan
+pill - tabletka, dori
+pork - cho'chqa go'shti
+ranch - ferma, rancho
+tin - qalay, konserva bankasi
+trunk - (daraxt) tanasi, yukxona, (fil) xartumi
+vampire - vampir
+badge - nishon, bejik
+confusing - chalkash, tushunarsiz
+disappointing - umidsizlantiruvchi, hafsalani pir qiluvchi
+diving - sho'ng'ish
+ferry - parom
+fisher - baliqchi
+goat - echki
+gut - ichak, qorin; sezgi
+fog - tuman
+helmet - dubulg'a, kaska
+lamb - qo'zi
+liar - yolg'onchi
+mansion - qasr, hashamatli uy
+rider - chavandoz, haydovchi
+slam - qarsillatib yopmoq, urmoq
+subscribe - obuna bo'lmoq
+tire - shina; charchamoq
+warn - ogohlantirmoq
+workout - mashq, trenirovka
+disk - disk
+loser - yutqazuvchi, omadsiz
+massage - massaj; uqalamoq
+pad - yostiqcha, bloknot
+relaxed - bo'shashgan, xotirjam
+sail - yelkan; suzmoq
+salmon - losos, qizil baliq
+seller - sotuvchi
+thumb - bosh barmoq
+vitamin - vitamin
+wheat - bug'doy
+whip - qamchi; savalamoq
+wipe - artmoq
+wolves - bo'rilar (wolf)
+sour - nordon
+wrist - bilak
+arrange - tartibga solmoq, tashkil qilmoq
+behave - o'zini tutmoq
+camping - lagerda dam olish, kemping
+chin - iyak
+cottage - dala hovli, kottej
+flour - un
+kindly - marhamat qilib, mehribonlik bilan
+pause - pauza, to'xtalish; to'xtab turmoq
+slice - bo'lak, tilim; to'g'ramoq
+spelling - imlo
+barn - omborxona, molxona
+bent - bukdi, egdi (bend); egri
+cathedral - sobor
+deaf - kar
+dock - prichal, dok
+neat - ozoda, toza
+roller - g'altak, rolik
+sailing - suzish, yelkanli sport
+skinny - ozg'in, oriq
+sneak - yashirincha kirmoq
+sore - og'riyotgan; yara
+straw - somon, poxol; trubochka
+polite - xushmuomala
+weigh - tortmoq (vaznini), o'lchamoq
+absent - yo'q, qatnashmagan
+bump - urilmoq; do'nglik
+cart - arava, savatcha
+crowded - gavjum, odam ko'p
+jaw - jag'
+lawn - maysazor
+needle - igna
+oval - oval, tuxumsimon
+pond - hovuz, ko'lmak
+ruby - yoqut
+whale - kit
+ankle - to'piq
+bullying - bezorilik, tazyiq
+poker - poker
+rub - ishqalamoq, surtmoq
+scout - razvedkachi, skaut; izlamoq
+slap - shapaloq; shapaloq urmoq
+steak - steyk, bifshteks
+cheek - yonoq
+comedian - komik aktyor, masxaraboz
+curry - karri
+flu - gripp
+pirate - qaroqchi
+hard-working - mehnatkash
+polar - qutb, qutbiy
+spike - tikan; keskin o'sish
+sprint - sprint, tez yugurish
+theirs - ularniki
+toast - qovurilgan non; qadah so'zi
+underwear - ichki kiyim
+waist - bel
+annoyed - g'ashi kelgan, jahli chiqqan
+ballet - balet
+brake - tormoz; tormozlamoq
+cab - taksi
+cough - yo'tal; yo'talmoq
+drank - ichdi (drink)
+elevator - lift
+frost - ayoz, qirov
+hike - piyoda sayohat; (narx) oshishi
+lame - cho'loq; bema'ni, zerikarli
+lily - savsan, liliya
+locker - shkafcha, qulflanadigan javon
+messenger - xabarchi, messenjer
+purse - hamyon, ayollar sumkasi
+quarterback - kvoterbek (amerika futboli)
+vegan - vegan
+translator - tarjimon
+automobile - avtomobil
+dull - zerikarli; xira, o'tmas
+fare - yo'l haqi, kira haqi
+float - suzmoq, qalqib turmoq
+gum - saqich; (tish) milki
+spice - ziravor
+squeeze - siqmoq
+trio - trio, uchlik
+zombie - zombi
+acre - akr (yer o'lchovi)
+desktop - ish stoli, stol kompyuteri
+dial - raqam termoq; siferblat
+ginger - zanjabil; malla (soch)
+jar - banka, idish
+monk - rohib
+pistol - to'pponcha
+printer - printer
+sleeve - yeng
+triangle - uchburchak
+wizard - sehrgar
+crane - kran; turna
+hail - do'l; olqishlamoq
+hooked - ilinib qolgan, mukkasidan ketgan
+lounge - dam olish xonasi, zal

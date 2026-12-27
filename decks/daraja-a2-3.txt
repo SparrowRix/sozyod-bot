@@ -1,0 +1,253 @@
+# A2 daraja, 3-qism
+## Asosiy daraja, A2 words, part 3
+#@ level A2
+download - yuklab olmoq
+ending - oxiri, yakun
+hero - qahramon
+planet - sayyora
+stuck - tiqilib qolgan (stick)
+taught - o'rgatdi (teach)
+transport - transport
+feed - boqmoq, ovqatlantirmoq
+golden - oltin, tilla
+mistake - xato
+pool - hovuz
+smoke - tutun; chekmoq
+comfortable - qulay
+everywhere - hamma joyda
+ant - chumoli
+hole - teshik, chuqur
+italian - italyan, italyancha
+pack - quti, to'plam; joylamoq
+payment - to'lov
+perform - bajarmoq, ijro etmoq
+strike - zarba, ish tashlash; urmoq
+studio - studiya
+chain - zanjir
+chapter - bob
+fake - soxta
+journey - sayohat, safar
+fill - to'ldirmoq
+mixed - aralash
+sat - o'tirdi (sit)
+temperature - harorat
+truck - yuk mashinasi
+ah - oh, voy
+besides - bundan tashqari, -dan tashqari
+bowl - kosa, piyola
+dying - o'layotgan (die)
+forgot - unutdi (forget)
+stadium - stadion
+worried - xavotirlangan, tashvishli
+zero - nol
+elbow - tirsak
+champion - chempion, g'olib
+cream - qaymoq, krem
+wave - to'lqin; qo'l silkitmoq
+alcohol - spirtli ichimlik, alkogol
+customer - mijoz, xaridor
+drunk - mast; ichgan (drink)
+fail - uddalay olmamoq, muvaffaqiyatsiz bo'lmoq, (imtihondan) yiqilmoq
+perfectly - mukammal, a'lo darajada
+solo - yakka, solo
+spoke - gapirdi (speak)
+wing - qanot
+bomb - bomba
+hang - osmoq, ilmoq
+painting - rasm, surat; bo'yash
+row - qator; eshkak eshmoq
+scared - qo'rqqan, cho'chigan
+danger - xavf
+mile - mil (masofa o'lchovi)
+spain - Ispaniya
+universe - koinot, olam
+warning - ogohlantirish
+frame - ramka, rom; karkas
+guest - mehmon
+sneakers - krossovka
+heaven - jannat, osmon
+rent - ijara haqi; ijaraga olmoq
+bunch - dasta, to'da, bir talay
+detail - tafsilot, detal
+diet - parhez, ovqatlanish tartibi
+index - indeks, ko'rsatkich
+lane - tor ko'cha, yo'lak, (yo'l) qatori
+mess - tartibsizlik, chalkashlik
+normally - odatda, normal holda
+pleasure - zavq, rohat, mamnuniyat
+prefer - afzal ko'rmoq
+programme - dastur
+stood - turdi (stand)
+tank - bak, idish; tank
+weekly - haftalik
+anybody - har kim, hech kim
+describe - tasvirlamoq, ta'riflamoq
+excuse - bahona; kechirmoq
+hopefully - umid qilamanki
+pregnant - homilador
+tool - asbob, vosita
+turkey - Turkiya; kurka
+chose - tanladi (choose)
+circle - doira, aylana
+slippers - shippak
+concert - konsert
+crash - avariya, halokat; urilmoq
+error - xato
+joy - shodlik, quvonch
+mate - o'rtoq, do'st, sherik
+nearby - yaqin atrofda, yaqindagi
+noise - shovqin
+prepare - tayyorlamoq, tayyorlanmoq
+shame - uyat, sharmandalik, afsus
+tip - uch, maslahat, choychaqa
+baseball - beysbol
+calm - sokin, xotirjam; tinchlantirmoq
+dumb - ahmoq; soqov
+exciting - hayajonli, qiziqarli
+hide - yashirmoq, yashirinmoq
+manage - boshqarmoq, uddalamoq
+print - chop etmoq, bosmoq
+quit - tashlamoq, (ishdan) ketmoq
+sight - ko'rish, manzara
+weapon - qurol
+broad - keng
+burn - yonmoq, yondirmoq; kuyik
+height - balandlik, bo'y
+wardrobe - shkaf
+loud - baland (ovoz), qattiq
+motor - motor, dvigatel
+blind - ko'r; parda
+breath - nafas
+chest - ko'krak, sandiq
+shipping - yuk tashish, jo'natish
+smoking - chekish
+survive - omon qolmoq
+theatre - teatr
+witness - guvoh; guvoh bo'lmoq
+childhood - bolalik
+comedy - komediya
+fee - to'lov, haq
+injured - jarohatlangan
+lock - qulf; qulflamoq
+plastic - plastik
+wise - dono, oqil
+inner - ichki
+lift - ko'tarmoq; lift
+reply - javob; javob bermoq
+tower - minora
+wheel - g'ildirak
+bush - buta, changalzor
+celebrate - nishonlamoq
+curtain - parda
+coal - ko'mir
+gallery - galereya
+highway - katta yo'l, avtomagistral
+inch - dyuym
+jury - hakamlar hay'ati
+monster - maxluq, yalmog'iz
+repeat - takrorlamoq
+smell - hid; hidlamoq
+topic - mavzu
+auto - avtomobil; avtomatik
+earn - topmoq, ishlab topmoq
+pocket - cho'ntak
+rush - shoshilmoq; shoshilish
+sharp - o'tkir, keskin
+trick - hiyla, fokus
+bone - suyak
+chart - jadval, diagramma
+clothing - kiyim-kechak
+confused - sarosimaga tushgan, chalkash
+everyday - kundalik, har kungi
+fishing - baliq ovi
+gate - darvoza
+killer - qotil
+washing machine - kir yuvish mashinasi
+parking - avtoturargoh, mashina qo'yish
+thin - ingichka, ozg'in, yupqa
+adventure - sarguzasht
+awful - dahshatli, juda yomon
+carefully - ehtiyotkorlik bilan, diqqat bilan
+drew - chizdi, tortdi (draw)
+hip - son, bel
+loose - bo'sh, erkin, yechilgan
+soldier - askar
+thick - qalin, quyuq
+threw - otdi, tashladi (throw)
+actress - aktrisa
+compare - solishtirmoq, taqqoslamoq
+flash - chaqnash, yorqin nur
+fort - qal'a, istehkom
+hungry - och, qorni och
+mystery - sir, jumboq
+palace - saroy
+spoken - aytilgan, og'zaki (speak)
+temple - ibodatxona, ma'bad; chakka
+happiness - baxt
+horrible - dahshatli, qo'rqinchli
+mini - kichik, mini
+pleased - mamnun, xursand
+teapot - choynak
+sand - qum
+tape - lenta, skotch
+avenue - prospekt, xiyobon
+helpful - foydali, yordam beradigan
+label - yorliq, belgi
+romantic - romantik
+wire - sim
+worker - ishchi, xodim
+alright - mayli, yaxshi
+ceremony - marosim
+comic - komiks; kulgili
+designer - dizayner
+diamond - olmos
+disappointed - hafsalasi pir bo'lgan
+flower - gul
+kit - to'plam, jamlanma
+nervous - asabiy, hayajonlangan
+newly - yangi, yaqinda
+odd - g'alati; toq
+ordinary - oddiy, odatiy
+prayer - ibodat, duo, namoz
+soil - tuproq
+solve - hal qilmoq, yechmoq
+kettle - qumg'on
+struck - urdi, zarba berdi (strike)
+trash - axlat, chiqindi
+virus - virus
+whoever - kim bo'lsa ham
+dragon - ajdaho
+dust - chang
+rail - rels, panjara
+repair - ta'mirlamoq; ta'mir
+saint - avliyo, aziz
+steal - o'g'irlamoq
+stolen - o'g'irlangan (steal)
+buddy - do'st, oshna
+downtown - shahar markazi
+forgotten - unutilgan (forget)
+hire - ishga olmoq, ijaraga olmoq
+nowhere - hech qayerda, hech qayerga
+poetry - she'riyat, she'r
+pot - qozon, tuvak
+pray - ibodat qilmoq, duo qilmoq
+sake - (for the sake of) uchun, xatiri uchun
+sheet - varaq, choyshab
+string - ip, tor, satr
+vacation - ta'til, dam olish
+abroad - chet elda, chet elga
+lid - qopqoq
+bench - o'rindiq, skameyka
+bother - bezovta qilmoq, xalaqit bermoq
+cricket - kriket; chirildoq
+discover - kashf qilmoq, aniqlamoq
+entrance - kirish, kirish joyi
+makeup - pardoz, kosmetika
+medal - medal
+pan - tova, skovorodka
+silly - bema'ni, ahmoqona
+angle - burchak
+arrive - yetib kelmoq, kelmoq
+belong - tegishli bo'lmoq
+connect - ulamoq, bog'lamoq
+forum - forum

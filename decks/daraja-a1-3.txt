@@ -1,0 +1,225 @@
+# A1 daraja, 3-qism
+## Boshlang'ich daraja, A1 words, part 3
+#@ level A1
+quickly - tez, tezda
+travel - sayohat qilmoq; sayohat
+feet - oyoqlar (foot), fut
+kid - bola; hazillashmoq
+welcome - xush kelibsiz; kutib olmoq
+carrot - sabzi
+sell - sotmoq
+clean - toza; tozalamoq
+computer - kompyuter
+favorite - sevimli
+photo - surat, fotosurat
+sun - quyosh
+friday - juma
+train - poyezd; mashq qilmoq, o'rgatmoq
+dad - dada, ota
+hotel - mehmonxona
+letter - xat, harf
+cabbage - karam
+sister - opa, singil
+bar - bar; to'sin, bo'lak (shokolad)
+floor - pol, qavat
+dance - raqsga tushmoq; raqs
+russia - Rossiya
+weekend - dam olish kunlari
+beach - plyaj, sohil
+sunday - yakshanba
+wear - kiymoq, taqmoq
+address - manzil; murojaat qilmoq
+bought - sotib oldi (buy)
+yogurt - yogurt
+christmas - Rojdestvo
+color - rang
+dream - orzu, tush; orzu qilmoq
+easily - oson, osongina
+finish - tugatmoq, tugamoq
+rich - boy
+skin - teri
+sweet - shirin
+yesterday - kecha
+doctor - shifokor, doktor
+drink - ichmoq; ichimlik
+fish - baliq
+pasta - makaron
+germany - Germaniya
+grow - o'smoq, o'stirmoq
+sit - o'tirmoq
+trip - safar, sayohat
+japan - Yaponiya
+plant - o'simlik, zavod; ekmoq
+winter - qish
+shop - do'kon; xarid qilmoq
+camera - kamera, fotoapparat
+catch - ushlamoq, tutmoq
+nine - to'qqiz
+ice cream - muzqaymoq
+pop - pop (musiqa); yorilmoq, qarsillamoq
+saturday - shanba
+weather - ob-havo
+coffee - qahva
+evening - kechqurun, oqshom
+queen - qirolicha, malika
+fat - semiz; yog'
+glass - shisha, stakan
+slow - sekin
+tree - daraxt
+wonderful - ajoyib
+donkey - eshak
+airport - aeroport
+begin - boshlamoq, boshlanmoq
+famous - mashhur
+sad - g'amgin, xafa
+twice - ikki marta
+wind - shamol
+worry - tashvishlanmoq, xavotirlanmoq; tashvish
+bus - avtobus
+fourth - to'rtinchi
+fresh - yangi, toza, tetik
+lake - ko'l
+frog - qurbaqa
+mouth - og'iz
+wedding - to'y
+hill - tepalik, adir
+animal - hayvon
+draw - chizmoq, rasm solmoq
+japanese - yapon, yaponcha
+artist - rassom, san'atkor
+healthy - sog'lom
+monday - dushanba
+window - deraza, oyna
+winner - g'olib
+T-shirt - futbolka
+bag - sumka, xalta
+dangerous - xavfli
+television - televizor, televideniye
+cat - mushuk
+dinner - kechki ovqat
+fifth - beshinchi
+gift - sovg'a; iste'dod
+van - furgon
+bridge - ko'prik
+garden - bog'
+apple - olma
+birthday - tug'ilgan kun
+trousers - shim
+boss - xo'jayin, boshliq
+dress - ko'ylak; kiyinmoq
+horse - ot
+map - xarita
+busy - band
+conversation - suhbat
+corner - burchak
+driver - haydovchi
+farm - ferma, xo'jalik
+fix - tuzatmoq
+fly - uchmoq; pashsha
+sweater - sviter
+yours - sizniki, seniki
+magazine - jurnal
+arm - qo'l
+mountain - tog'
+sport - sport
+tea - choy
+afternoon - tushdan keyin
+clothes - kiyim, kiyim-kechak
+flat - yassi, tekis; kvartira
+hello - salom
+pair - juft
+scarf - sharf
+plane - samolyot
+prince - shahzoda
+sky - osmon
+useful - foydali
+bear - ayiq; chidamoq
+boat - qayiq
+hundred - yuz (100)
+museum - muzey
+tired - charchagan
+warm - iliq
+afraid - qo'rqqan
+gloves - qo'lqop
+beer - pivo
+forest - o'rmon
+moon - oy
+chair - stul
+writer - yozuvchi
+yellow - sariq
+email - elektron pochta
+exercise - mashq
+girlfriend - qiz do'st, sevgili
+joke - hazil
+restaurant - restoran
+socks - paypoq
+shopping - xarid qilish
+soft - yumshoq
+sugar - shakar
+surprised - hayron, ajablangan
+lawyer - advokat, yurist
+teach - o'rgatmoq, o'qitmoq
+angry - jahldor, g'azablangan
+fox - tulki
+holiday - bayram, ta'til
+laugh - kulmoq
+leg - oyoq
+lunch - tushlik
+shoes - tufli, oyoq kiyim
+milk - sut
+snow - qor
+weak - kuchsiz, zaif
+actor - aktyor
+apartment - kvartira
+cook - ovqat pishirmoq; oshpaz
+cute - yoqimtoy, shirin
+kitchen - oshxona
+quiet - jim, sokin
+twenty - yigirma
+friendly - do'stona, xushmuomala
+boots - etik
+smile - tabassum; jilmaymoq
+strange - g'alati, notanish
+thousand - ming
+bird - qush
+chicken - tovuq, jo'ja
+meat - go'sht
+neck - bo'yin
+shirt - ko'ylak
+tuesday - seshanba
+orange - apelsin; to'q sariq
+thursday - payshanba
+umbrella - soyabon
+usual - odatiy, odatdagi
+breakfast - nonushta
+bright - yorqin, yorug'; aqlli
+ticket - chipta, bilet
+cycle - sikl, davra; velosiped haydamoq
+newspaper - gazeta
+salt - tuz
+boyfriend - sevgili yigit, do'st yigit
+careful - ehtiyotkor, diqqatli
+cry - yig'lamoq; qichqirmoq
+dollar - dollar
+living room - mehmonxona (uyda)
+empty - bo'sh
+wednesday - chorshanba
+flag - bayroq
+kiss - o'pmoq; o'pich
+teeth - tishlar (tooth)
+bottle - shisha, butilka
+chat - suhbat, chat; suhbatlashmoq
+cheese - pishloq
+favourite - sevimli
+fruit - meva
+parent - ota yoki ona, ota-ona
+sofa - divan
+yard - hovli; yard (o'lchov)
+basketball - basketbol
+button - tugma
+golf - golf
+dirty - iflos, kir
+plate - tarelka, likopcha
+rice - guruch, sholi
+roof - tom
+bathroom - hammom, vannaxona

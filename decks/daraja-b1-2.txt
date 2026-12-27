@@ -1,0 +1,256 @@
+# B1 daraja, 2-qism
+## O'rta daraja, B1 words, part 2
+#@ level B1
+effective - samarali
+fully - to'liq
+highly - juda, yuqori darajada
+male - erkak, erkak (jins)
+reality - haqiqat, voqelik
+agreement - kelishuv, shartnoma
+award - mukofot; taqdirlamoq
+challenge - qiyinchilik, sinov; chaqiriq
+christian - xristian, nasroniy
+equipment - jihoz, uskuna
+eventually - oxir-oqibat, nihoyat
+nation - millat, xalq, davlat
+otherwise - aks holda, bo'lmasa
+primary - asosiy, birlamchi, boshlang'ich
+purpose - maqsad
+responsible - mas'ul, javobgar
+cell - hujayra, kamera (qamoq); uyali telefon
+coast - qirg'oq, sohil
+economy - iqtisodiyot
+environment - atrof-muhit, muhit
+mass - massa, ommaviy; ko'pchilik
+meaning - ma'no
+mission - vazifa, missiya
+politics - siyosat
+status - maqom, holat
+therefore - shuning uchun, demak
+trial - sud jarayoni, sinov
+truly - chindan, haqiqatan
+application - ariza, ilova (dastur)
+complex - murakkab; majmua
+condition - holat, shart
+division - bo'linma, bo'lish
+freedom - erkinlik, ozodlik
+library - kutubxona
+located - joylashgan
+location - joy, joylashuv
+standing - tik turgan, doimiy; mavqe
+actual - haqiqiy, amaldagi
+appear - paydo bo'lmoq, ko'rinmoq
+attempt - urinish; urinmoq
+channel - kanal
+distance - masofa
+exchange - almashish, ayirboshlash; almashtirmoq
+mobile - mobil, ko'chma; mobil telefon
+northern - shimoliy
+powerful - kuchli, qudratli
+prior - oldingi; (prior to) -dan oldin
+protection - himoya
+receive - olmoq, qabul qilmoq
+persimmon - xurmo (meva)
+religious - diniy, dindor
+royal - qirollik, shohona
+species - tur (biologiya)
+speech - nutq
+demand - talab; talab qilmoq
+engine - dvigatel, motor
+investment - investitsiya, sarmoya
+lie - yolg'on; yolg'on gapirmoq, yotmoq
+solution - yechim, eritma
+traditional - an'anaviy
+brand - brend, marka
+critical - tanqidiy, hal qiluvchi
+digital - raqamli
+mental - ruhiy, aqliy
+previously - ilgari, avval
+separate - alohida; ajratmoq
+surface - sirt, yuza
+totally - butunlay, mutlaqo
+acting - aktyorlik; vaqtincha bajaruvchi
+african - afrikalik, Afrika
+benefit - foyda, naf; foyda keltirmoq
+click - bosmoq, chertmoq; chertish
+faith - ishonch, e'tiqod, imon
+feature - xususiyat, belgi
+generation - avlod
+hearing - eshitish, tinglov
+metal - metall
+mid - o'rta, o'rtasi
+profile - profil
+understanding - tushunish, tushuncha
+agent - agent, vakil
+authority - hokimiyat, vakolat
+basis - asos
+gain - erishmoq, qo'lga kiritmoq; foyda
+prime - asosiy, bosh
+rise - ko'tarilmoq; o'sish
+soul - jon, ruh
+spread - tarqalmoq, yoymoq
+supply - ta'minot; ta'minlamoq
+waste - chiqindi, isrof; isrof qilmoq
+apparently - aftidan, shekilli
+chairman - rais
+engineering - muhandislik
+method - usul, metod
+obviously - aniqki, shubhasiz
+option - variant, tanlov
+strength - kuch, quvvat
+extremely - nihoyatda, juda
+firm - firma, kompaniya; qattiq, mustahkam
+handle - tutqich, dasta; uddalamoq
+negative - salbiy
+prevent - oldini olmoq
+spirit - ruh, kayfiyat
+advantage - afzallik, ustunlik
+apart - alohida, bir-biridan uzoq
+herself - o'zi (ayol)
+impossible - imkonsiz
+influence - ta'sir; ta'sir qilmoq
+marketing - marketing
+nor - ham ... emas
+produce - ishlab chiqarmoq
+proud - faxrlangan, g'ururli
+require - talab qilmoq
+background - fon, kelib chiqish
+concept - tushuncha, konsepsiya
+housing - uy-joy
+journal - jurnal, kundalik
+leadership - rahbarlik, yetakchilik
+neither - hech biri; ham ... emas
+patient - bemor; sabrli
+possibly - ehtimol, balki
+rare - kamyob, noyob
+setting - sozlama; muhit, joy
+software - dasturiy ta'minot
+balance - muvozanat, balans
+connection - aloqa, ulanish
+fellow - hamkasb, o'rtoq
+magic - sehr; sehrli
+net - to'r; sof (daromad)
+request - so'rov; so'ramoq
+volume - hajm; ovoz balandligi
+aid - yordam
+criminal - jinoyatchi; jinoiy
+cultural - madaniy
+develop - rivojlantirmoq, rivojlanmoq
+existing - mavjud
+frank - samimiy, ochiq
+responsibility - mas'uliyat
+roll - dumalamoq; rulon
+slightly - biroz, sal
+suggest - taklif qilmoq
+technical - texnik
+treat - muomala qilmoq, davolamoq
+unique - noyob, yagona
+variety - xilma-xillik
+violence - zo'ravonlik
+appreciate - qadrlamoq, minnatdor bo'lmoq
+edge - chet, qirra
+evil - yovuz; yovuzlik
+injury - jarohat
+iron - temir; dazmol
+mulberry - tut
+mad - jinni; jahli chiqqan
+reference - havola, ma'lumotnoma
+religion - din
+audience - tomoshabinlar, auditoriya
+bay - ko'rfaz
+democratic - demokratik
+description - tavsif
+exist - mavjud bo'lmoq
+guard - qo'riqchi; qo'riqlamoq
+mention - tilga olmoq, eslatib o'tmoq
+port - port, bandargoh
+reaction - reaksiya, munosabat
+reduce - kamaytirmoq
+solid - qattiq, mustahkam
+stress - stress, zo'riqish; urg'u
+assistant - yordamchi
+classic - klassik
+emergency - favqulodda holat
+entirely - butunlay
+failure - muvaffaqiyatsizlik
+festival - festival, bayram
+fuel - yoqilg'i
+massive - ulkan, juda katta
+proper - to'g'ri, munosib
+regional - mintaqaviy
+teaching - o'qitish, ta'lim
+toward - tomon, sari
+upper - yuqori, ustki
+willing - tayyor, rozi
+zone - zona, hudud
+advanced - ilg'or, rivojlangan
+alternative - muqobil
+climate - iqlim
+discussion - muhokama
+duty - burch, vazifa
+mix - aralashtirmoq; aralashma
+remove - olib tashlamoq
+spending - xarajat, sarflash
+border - chegara
+canadian - kanadalik
+crew - ekipaj, jamoa
+crowd - olomon
+environmental - ekologik, atrof-muhitga oid
+fixed - belgilangan, qat'iy
+intelligence - aql, zakovat; razvedka
+limit - chegara, cheklov; cheklamoq
+profit - foyda
+proof - isbot, dalil
+suit - kostyum; mos kelmoq
+appearance - tashqi ko'rinish; paydo bo'lish
+behavior - xulq-atvor
+domestic - ichki, maishiy
+expensive - qimmat
+historical - tarixiy
+honor - sharaf, hurmat
+minimum - minimum, eng kam
+native - mahalliy, ona (tili)
+ray - nur
+survey - so'rovnoma
+ancient - qadimiy
+communication - aloqa, muloqot
+express - ifoda etmoq; tezkor
+flow - oqim; oqmoq
+illegal - noqonuniy
+loan - qarz, kredit
+device - qurilma
+drama - drama
+entry - kirish, yozuv
+grant - grant; bermoq
+grown - o'sgan (grow)
+muslim - musulmon
+route - yo'nalish, marshrut
+schedule - jadval
+scientific - ilmiy
+candidate - nomzod
+concern - tashvish; tegishli bo'lmoq
+discuss - muhokama qilmoq
+emotional - hissiy
+internal - ichki
+relatively - nisbatan
+storm - bo'ron
+advance - oldinga siljish, avans; oldinga siljimoq
+committed - sodiq, berilgan
+confidence - ishonch
+equal - teng
+finance - moliya
+maintain - saqlamoq, qo'llab-quvvatlamoq
+measure - o'lchamoq; chora
+specifically - aynan, ayniqsa
+split - bo'lmoq, ajratmoq
+task - vazifa
+aircraft - samolyot, havo kemasi
+argument - bahs, dalil
+conflict - nizo, mojaro
+debate - munozara, bahs
+escape - qochmoq; qochish
+fault - ayb, nuqson
+lay - qo'ymoq, yotqizmoq; yotdi (lie)
+properly - to'g'ri, lozim darajada
+pure - toza, sof
+zucchini - qovoqcha

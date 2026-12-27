@@ -1,0 +1,257 @@
+# B1 daraja, 3-qism
+## O'rta daraja, B1 words, part 3
+#@ level B1
+secure - xavfsiz; ta'minlamoq
+talent - iste'dod
+basically - asosan, aslida
+blame - ayblamoq; ayb
+determine - aniqlamoq, belgilamoq
+display - ko'rsatmoq, namoyish qilmoq; displey, ekran
+experienced - tajribali
+false - yolg'on, noto'g'ri
+incredible - aql bovar qilmaydigan, ajoyib
+inspired - ilhomlangan (inspire)
+novel - roman; yangi, original
+obvious - aniq, ravshan, ochiq-oydin
+remaining - qolgan, qoldiq
+slowly - sekin, asta-sekin
+surgery - jarrohlik, operatsiya
+trading - savdo, tijorat
+vision - ko'rish qobiliyati, tasavvur, maqsad
+whenever - har safar, qachon bo'lsa ham
+crisis - inqiroz
+editor - muharrir, tahrirchi
+giant - gigant, dev; ulkan
+jail - qamoqxona, turma
+kingdom - qirollik, shohlik
+literature - adabiyot
+mayor - shahar hokimi, mer
+minor - kichik, ahamiyatsiz; voyaga yetmagan
+opposite - qarama-qarshi; qarshisida
+ourselves - o'zimiz
+signal - signal, ishora
+stream - oqim, soy, jilg'a
+struggle - kurash; kurashmoq
+tiny - juda kichik, mitti
+typically - odatda
+unfortunately - afsuski
+capable - qodir, qobiliyatli
+chosen - tanlangan (choose)
+draft - qoralama, loyiha; harbiy chaqiruv
+essential - muhim, zarur, asosiy
+familiar - tanish, ma'lum
+guilty - aybdor, gunohkor
+medium - o'rtacha; vosita
+recommend - tavsiya qilmoq
+seek - izlamoq, qidirmoq
+unable - qodir emas, uddalay olmaydigan
+creative - ijodiy, kreativ
+educational - ta'limiy, o'quv
+entertainment - ko'ngilochar, o'yin-kulgi
+extreme - haddan tashqari, o'ta; ekstremal
+goods - tovarlar, mollar
+mainly - asosan
+maximum - maksimal, eng ko'p
+republic - respublika
+statistics - statistika
+switch - o'chirgich, kalit; almashtirmoq
+territory - hudud, territoriya
+threat - tahdid, xavf
+affect - ta'sir qilmoq
+armed - qurollangan
+aside - chetga, bir chetda
+bell - qo'ng'iroq
+blow - puflamoq, esmoq; zarba
+delivery - yetkazib berish
+deserve - loyiq bo'lmoq, munosib bo'lmoq
+instance - misol, holat
+prize - mukofot, sovrin
+reasonable - oqilona, maqbul
+register - ro'yxatdan o'tmoq; ro'yxat
+rural - qishloq, qishloqqa oid
+typical - odatiy, tipik
+attitude - munosabat, nuqtai nazar
+branch - shox, novda; filial
+definition - ta'rif
+drawing - rasm, chizma
+favor - yaxshilik, iltifot; qo'llab-quvvatlamoq
+independence - mustaqillik
+plot - syujet, yer uchastkasi, fitna
+possibility - imkoniyat, ehtimol
+random - tasodifiy
+recovery - tiklanish, sog'ayish
+replace - almashtirmoq, o'rnini egallamoq
+represent - vakillik qilmoq, ifodalamoq
+sentence - gap, jumla; hukm
+accurate - aniq, to'g'ri
+achieve - erishmoq
+afford - qurbi yetmoq, imkoni bo'lmoq
+category - toifa, kategoriya
+chemical - kimyoviy; kimyoviy modda
+item - buyum, narsa, band
+permanent - doimiy
+personally - shaxsan
+representative - vakil
+shift - smena; siljitmoq, o'zgartirmoq
+tight - tor, qattiq, siqiq
+transportation - transport, tashish
+unlike - -dan farqli o'laroq
+creation - yaratish, ijod
+crown - toj
+expert - mutaxassis, ekspert
+frequently - tez-tez
+grace - nafosat, inoyat
+identify - aniqlamoq, tanimoq
+radish - rediska
+importance - ahamiyat, muhimlik
+mining - kon qazish, konchilik
+object - narsa, buyum, ob'ekt; e'tiroz bildirmoq
+pattern - naqsh, andoza, qolip
+revolution - inqilob
+suppose - taxmin qilmoq, faraz qilmoq
+victim - qurbon, jabrlanuvchi
+arrest - hibsga olmoq; hibs
+attend - qatnashmoq, borib turmoq
+brilliant - ajoyib, zo'r, porloq
+catholic - katolik
+deliver - yetkazib bermoq
+depth - chuqurlik
+electronic - elektron
+expression - ifoda, ibora
+factory - zavod, fabrika
+interior - ichki; interyer
+personality - shaxsiyat, xarakter
+surely - albatta, shubhasiz
+absolute - mutlaq, to'liq
+advertising - reklama
+bible - Bibliya, Injil
+cable - kabel, sim
+championship - chempionat
+client - mijoz
+constant - doimiy, o'zgarmas
+driven - haydalgan (drive); g'ayratli
+widely - keng, keng miqyosda
+worldwide - butun dunyo bo'ylab, jahon
+anniversary - yubiley, yillik
+attractive - jozibali, chiroyli
+closely - yaqindan, diqqat bilan
+constantly - doimo, to'xtovsiz
+drawn - chizilgan (draw)
+hardly - zo'rg'a, deyarli ... emas
+hidden - yashirin (hide)
+protein - oqsil, protein
+raw - xom
+respond - javob bermoq, munosabat bildirmoq
+retirement - nafaqa, nafaqaga chiqish
+sample - namuna
+solar - quyosh, quyoshga oid
+somehow - qandaydir yo'l bilan, negadir
+unknown - noma'lum
+automatically - avtomatik ravishda
+battery - batareya, akkumulyator
+brief - qisqa
+decade - o'n yillik
+destroy - yo'q qilmoq, buzmoq
+fantasy - xayol, fantaziya
+grab - ushlamoq, changallamoq
+immediate - zudlik bilan, darhol, bevosita
+introduction - kirish, tanishtirish
+recognize - tanimoq, tan olmoq
+regularly - muntazam
+steam - bug'
+aim - maqsad; mo'ljallamoq
+campus - kampus, universitet hududi
+comparison - taqqoslash
+democracy - demokratiya
+detailed - batafsil
+exact - aniq
+musical - musiqiy; myuzikl
+organized - uyushgan, tartibli
+quote - iqtibos; iqtibos keltirmoq
+recording - yozuv
+tie - galstuk, durang; bog'lamoq
+trend - tendensiya, trend
+valuable - qimmatli
+wealth - boylik
+aged - ... yoshdagi, keksa
+approval - ma'qullash, tasdiq
+contain - o'z ichiga olmoq, saqlamoq
+document - hujjat
+employee - xodim
+gang - to'da, guruh
+graduate - bitiruvchi; o'qishni bitirmoq
+monthly - oylik, har oylik
+neighborhood - mahalla, atrof
+operate - ishlamoq, boshqarmoq, operatsiya qilmoq
+permission - ruxsat
+racing - poyga
+tradition - an'ana
+visual - vizual, ko'rish
+appointment - uchrashuv, qabul (vrachga), tayinlash
+barely - zo'rg'a, arang
+cabinet - shkaf; vazirlar mahkamasi
+colour - rang
+fought - jang qildi (fight)
+historic - tarixiy
+hunt - ov qilmoq; ov
+improvement - yaxshilanish
+junior - kichik, yosh
+philosophy - falsafa
+rough - g'adir-budur, qo'pol, taxminiy
+speaker - so'zlovchi, ma'ruzachi, karnay
+tone - ohang, ovoz tusi
+universal - umumiy, universal
+heading - sarlavha
+ignore - e'tibor bermaslik, e'tiborsiz qoldirmoq
+turnip - sholg'om
+meanwhile - shu orada, ayni paytda
+naturally - tabiiyki, tabiiy ravishda
+percentage - foiz, ulush
+practical - amaliy, foydali
+rescue - qutqarmoq; qutqarish
+temporary - vaqtinchalik
+audio - audio, ovozli
+chamber - xona, palata
+complicated - murakkab, chigal
+defend - himoya qilmoq
+format - format, shakl
+gap - bo'shliq, oraliq, farq
+household - xonadon, uy xo'jaligi
+impressive - ta'sirli, hayratlanarli
+loving - mehribon, sevuvchi
+membership - a'zolik
+proposal - taklif
+shortly - tez orada, qisqa qilib
+technique - usul, texnika
+argue - bahslashmoq, tortishmoq
+atmosphere - atmosfera, muhit
+belief - ishonch, e'tiqod
+element - element, unsur
+elsewhere - boshqa joyda
+establish - tashkil etmoq, o'rnatmoq
+founder - asoschi
+gear - jihoz, uzatma (mashina)
+moral - axloqiy; axloq
+package - paket, posilka
+railway - temir yo'l
+ridiculous - kulgili, bema'ni
+server - server
+shock - zarba, shok
+silence - sukunat, jimlik
+bonus - mukofot, bonus
+charity - xayriya
+curious - qiziquvchan, qiziq
+discovery - kashfiyot
+encourage - rag'batlantirmoq, dalda bermoq
+formal - rasmiy
+formula - formula
+innocent - aybsiz, begunoh
+photography - fotografiya, suratga olish
+protest - norozilik; norozilik bildirmoq
+publication - nashr
+select - tanlamoq
+silent - jim, sokin
+successfully - muvaffaqiyatli
+suffer - azoblanmoq, jabr ko'rmoq
+trail - iz, so'qmoq
+unusual - g'ayrioddiy, odatdan tashqari

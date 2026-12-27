@@ -12,7 +12,8 @@ Mini App (`web/`, kutubxonasiz): bosh sahifa (bugungi reja, qutilar, aniqlik), t
   `decks/en-uz-top-*.txt` — 5000 ta eng ko'p ishlatiladigan inglizcha so'z (10 × 500), chastota ro'yxati
   [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0), o'zbekcha tarjima — AI.
   `decks/mavzu-*.txt` — 22 mavzu (Mevalar, Hayvonlar, Oila...), A1–A2, 600 dan ortiq so'z; daraja va tarjima — AI, taxminiy.
-  Obuna bo'lingan mavzuning yangi so'zlari navbatda birinchi chiqadi.
+  `decks/daraja-*.txt` — A1–C1 darajalar, 4800 ga yaqin so'z, 185–254 tadan 20 qism (daraja — AI bahosi, rasmiy ro'yxat emas).
+  Obuna bo'lingan mavzuning, keyin darajaning yangi so'zlari navbatda birinchi chiqadi.
 - Leitner: 5 quti (1, 2, 4, 8, 16 kun), 5-qutidan keyin «o'zlashtirilgan» (30 kun). Xato → 1-quti.
   Sessiyada xato qilingan so'z oxirida yana bir marta so'raladi (jadvalga ta'sir qilmaydi).
 - Test turlari: kartochka, 4 variant, yozish, aralash. Yozishda tarjima ko'rsatiladi, so'zning o'zi (masalan inglizchasi)
